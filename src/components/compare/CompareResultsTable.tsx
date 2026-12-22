@@ -66,7 +66,7 @@ export function CompareResultsTable({
                 Region
               </th>
               <th scope="col" className="px-2.5 py-3 text-right">
-                Kosten p. a.
+                Kosten pro Jahr
                 <span className="block pt-0.5 text-[10px] font-normal leading-tight">
                   (TER)
                 </span>
@@ -74,7 +74,7 @@ export function CompareResultsTable({
               <th scope="col" className="px-2.5 py-3 text-right">
                 Rendite 5J
                 <span className="block pt-0.5 text-[10px] font-normal leading-tight">
-                  Ø p. a., historisch
+                  Ø pro Jahr, historisch
                 </span>
               </th>
               <th scope="col" className="px-2.5 py-3 text-right">

@@ -32,7 +32,7 @@ export interface OnboardingAnswers {
  */
 export async function waitForHydration(page: Page) {
   await expect(
-    page.locator('[data-testid="dashboard-loading"], [data-testid="learn-loading"], [data-testid="profile-loading"], [data-testid="lesson-loading"]'),
+    page.locator('[data-testid="dashboard-loading"], [data-testid="learn-loading"], [data-testid="profile-loading"], [data-testid="lesson-loading"], [data-testid="quiz-loading"], [data-testid="compare-loading"], [data-testid="watchlist-loading"], [data-testid="search-loading"]'),
   ).toHaveCount(0, { timeout: 15_000 });
 }
 

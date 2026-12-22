@@ -413,6 +413,20 @@ export function EtfDetailView({ etf }: { etf: Etf }) {
               </div>
             ))}
           </dl>
+          <p
+            className="mt-5 border-t border-border/60 pt-3 text-xs leading-relaxed text-muted-foreground"
+            data-testid="detail-abbreviations"
+          >
+            <span className="font-semibold text-foreground">
+              Abkürzungen im Fondsnamen:
+            </span>{" "}
+            UCITS ist ein EU-weiter Standard für Investmentfonds. (Acc) steht
+            für eine thesaurierende Anteilsklasse, (DE) für einen in Deutschland
+            aufgelegten Fonds. SRI bedeutet Socially Responsible Investment –
+            der Fonds wählt Unternehmen nach sozialen und ökologischen Kriterien
+            aus. ISIN und WKN sind Kennnummern, mit denen du ein Wertpapier
+            eindeutig identifizierst.
+          </p>
         </div>
       </section>
 

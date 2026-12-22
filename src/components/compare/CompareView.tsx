@@ -91,9 +91,9 @@ function CompareHero() {
             ETF-Vergleich
           </h1>
           <p className="mt-3 max-w-2xl text-pretty text-[15px] leading-relaxed text-muted-foreground sm:text-base">
-            Finde passende ETFs, stelle bis zu vier davon nebeneinander und
-            vergleiche Kosten, Region, Risiko und historische Wertentwicklung –
-            in einfacher Sprache.
+            Finde passende ETFs (börsengehandelte Indexfonds), stelle bis zu
+            vier davon nebeneinander und vergleiche Kosten, Region, Risiko und
+            historische Wertentwicklung – in einfacher Sprache.
           </p>
 
           <div className="mt-4 flex flex-wrap gap-2">

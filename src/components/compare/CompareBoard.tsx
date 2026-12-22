@@ -352,6 +352,19 @@ export function CompareBoard({ etfs, onRemove, onBack }: CompareBoardProps) {
             </div>
           ))}
         </dl>
+        <p
+          className="mt-4 border-t border-border/60 pt-3 text-[11px] leading-relaxed text-muted-foreground"
+          data-testid="compare-abbreviations"
+        >
+          <span className="font-semibold text-foreground">
+            Abkürzungen im Überblick:
+          </span>{" "}
+          ISIN = internationale Wertpapierkennnummer · WKN = deutsche
+          Wertpapierkennnummer · UCITS = EU-weiter Standard für Investmentfonds
+          · SRI = Socially Responsible Investment, also eine Auswahl nach
+          sozialen und ökologischen Kriterien · (Acc) = thesaurierende
+          Anteilsklasse · (DE) = in Deutschland aufgelegter Fonds.
+        </p>
       </section>
 
       <div

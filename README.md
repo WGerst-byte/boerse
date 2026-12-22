@@ -173,27 +173,67 @@ Das Theme wird von `next-themes` unter dem Key `theme` gespeichert. Die Stores w
 
 ## Akzeptanzkriterien
 
-_Wird nach dem finalen Selbsttest ausgefüllt. Die endgültige Checkliste mit Belegen steht zusätzlich in der Abschlussantwort._
+Alle Punkte wurden am finalen Stand (Commit „Schritt 12“) selbst geprüft. Details und Rohbefehle stehen in [`docs/QA_REPORT.md`](docs/QA_REPORT.md).
 
-- [ ] `npm run build` läuft fehlerfrei durch
-- [ ] `npm run lint` ohne Errors
-- [ ] Keine TypeScript-Fehler (`tsc --noEmit`)
-- [ ] Jede Seite auf 375 px Breite nutzbar, Touch-Ziele ≥ 44 px
-- [ ] Dark Mode auf allen Seiten funktioniert
-- [ ] Onboarding-Antworten ändern Dashboard-Empfehlungen sichtbar
-- [ ] Suche findet „ETF“ mit Tippfehler „ETV“ (Fuse.js)
-- [ ] Suche findet Synonyme (z. B. „Börsenfonds“ → „ETF“)
-- [ ] Watchlist persistiert nach Page-Reload
-- [ ] Lernfortschritt persistiert nach Page-Reload
-- [ ] Disclaimer auf jeder Seite sichtbar
-- [ ] Keine Fachbegriffe ohne Erklärung im sichtbaren Text
-- [ ] Alle 30 Lexikon-Begriffe haben Kurz-, Lang-Erklärung + Beispiel
-- [ ] Vergleich zeigt 2–4 Produkte nebeneinander
-- [ ] Quiz zeigt Erklärung nach Antwort
+- [x] **`npm run build` läuft fehlerfrei durch** – 63/63 Seiten generiert, keine Fehler oder Warnungen; Kompilierung, Lint und Typprüfung im Build grün.
+- [x] **`npm run lint` ohne Errors** – „No ESLint warnings or errors“.
+- [x] **Keine TypeScript-Fehler (`tsc --noEmit`)** – `npm run typecheck` ohne Ausgabe/Fehler.
+- [x] **Jede Seite auf 375 px Breite nutzbar, Touch-Ziele ≥ 44 px** – Playwright-Audit über alle 12 Kernrouten im hellen Modus sowie 10 zusätzliche, befüllte Zustände (Profil, 3 gemerkte ETFs, 3/15 Lernen, 4er-Vergleich, Suche, Quiz, Profil, Onboarding) im dunklen Modus: kein horizontales Überlaufen, kein sichtbares interaktives Ziel unter 44 × 44 px. Versteckte `sr-only`-Inputs/der Skip-Link sind ausgenommen; die zugehörigen Labels/Buttons sind ≥ 44 px. Zusätzlich manuelle Sichtprüfung bei 375 px.
+- [x] **Dark Mode auf allen Seiten funktioniert** – E2E wechselt per Theme-Toggle auf dunkel, prüft `html.dark` und dunklen Body-Hintergrund auf allen 12 Kernrouten, prüft Persistenz nach Reload und den Wechsel zurück auf hell. Zusätzlich Screenshots von Dashboard, Vergleich, Suche, Lexikon, Lektion, Profil und Mobile-Ansicht im dunklen Modus.
+- [x] **Onboarding-Antworten ändern Dashboard-Empfehlungen sichtbar** – E2E: Niedriges Risiko → ausschließlich 5 Anleihen-ETFs (kein Aktien-ETF); danach Profil auf nachhaltig/hoch ändern → „iShares MSCI World SRI“ wird Platz 1, Headline und Profilkarte ändern sich, die Top-5-IDs unterscheiden sich. Zusätzlich Logiktests für Nachhaltigkeit, Kosten, Horizont, Ausschüttungen, Streuung und Schwellenländer.
+- [x] **Suche findet „ETF“ mit Tippfehler „ETV“ (Fuse.js)** – Unit-Test und E2E: „ETV“ liefert 50 Treffer, darunter alle 15 ETFs; Top-Treffer ist der iShares Core MSCI World UCITS ETF. Der ETF-Filter zeigt ausschließlich ETFs.
+- [x] **Suche findet Synonyme (z. B. „Börsenfonds“ → „ETF“)** – Unit-Test und E2E: „Börsenfonds“ liefert 61 Treffer, Top-Treffer ist das Lexikon „ETF“; Banner „Synonym erkannt: ‚Börsenfonds‘ wird als ‚ETF‘ gesucht.“ Deep-Link `/suchen?q=Börsenfonds` funktioniert. 19 Synonymgruppen, u. a. Risikostreuung → Diversifikation, Geldentwertung → Inflation.
+- [x] **Watchlist persistiert nach Page-Reload** – E2E: zwei ETFs über Detailseiten merken, zur Watchlist wechseln, Reload → weiterhin 2 Einträge; Entfernen und „Alle entfernen“ mit Dialog werden ebenfalls geprüft.
+- [x] **Lernfortschritt persistiert nach Page-Reload** – E2E: Lektion als gelernt markieren, Reload → weiterhin erledigt; `/lernen` zeigt „1 von 15 Lektionen“. Zusätzlich Unit-Tests für Fortschrittslogik und ein persistenter Quiz-Bestwert.
+- [x] **Disclaimer auf jeder Seite sichtbar** – Root-Layout-Footer mit exaktem Text; E2E prüft den Footer-Disclaimer auf allen 12 Kernrouten. Im Onboarding erscheint er zusätzlich im Hauptbereich (Desktop in der Seitenleiste, mobil unter dem Formular) – insgesamt drei DOM-Vorkommen, davon jeweils eines sichtbar im Main und eines im Footer.
+- [x] **Keine Fachbegriffe ohne Erklärung im sichtbaren Text** – Kennzahlen werden auf Dashboard, Vergleich und Detailseite in Klartext-Legenden erklärt; Abkürzungen (TER, ISIN, WKN, UCITS, SRI, Acc, DE, p. a.) sind in Vergleichslegende und Detailseite aufgeschlüsselt. Lektionen zeigen „Wichtige Begriffe“ mit sichtbarer Kurzdefinition und Lexikon-Link. Onboarding erklärt Ziel, Horizont, Risiko, Prioritäten und Sparrate in Hilfetexten. Manuelle Sichtprüfung aller Seiten; kein unerklärter Fachjargon in den Kernflows gefunden.
+- [x] **Alle 30 Lexikon-Begriffe haben Kurz-, Lang-Erklärung + Beispiel** – Datenvalidierung: 30 Einträge, `kurz` genau 1 Satz, `lang` 3–5 Sätze, `beispiel` und `stolperfalle` nicht leer, 2–4 gültige verwandte Slugs; alle 30 Detailseiten werden im Build statisch erzeugt und im Lexikon angezeigt.
+- [x] **Vergleich zeigt 2–4 Produkte nebeneinander** – E2E: 4 per Tabelle auf Desktop (5 Kopfzellen inkl. Kennzahlenspalte, 64 Kennzahlenzellen), 2 und 4 als horizontal wischbare Karten auf 375 px; fünfte Auswahl ist deaktiviert; 2–4-Auswahl wird erzwungen; `?ids=`-Deep-Link und Reload funktionieren. Mobile: zwei Karten vollständig nebeneinander sichtbar, bei 3–4 horizontaler Scroll-Snap.
+- [x] **Quiz zeigt Erklärung nach Antwort** – E2E beantwortet alle 20 Fragen, prüft sofortiges Feedback mit Erklärung nach der ersten falschen Antwort, gesperrte Optionen, „Nächste Frage“/„Ergebnis ansehen“, 5 Kategorieauswertungen, 14 Review-Einträge bei 6/20, Bestwert-Persistenz nach Reload. Zusätzlich 7 Quiz-Logiktests.
 
 ## Tests & Qualitätssicherung
 
-_Wird nach dem finalen Selbsttest ausgefüllt._
+Letzter vollständiger Lauf auf dem finalen Build:
+
+| Prüfung | Befehl | Ergebnis |
+|---|---|---|
+| Production-Build inkl. Lint & Typprüfung | `npm run build` | ✅ 63/63 Seiten, 0 Fehler |
+| ESLint | `npm run lint` | ✅ „No ESLint warnings or errors“ |
+| TypeScript strict | `npm run typecheck` | ✅ keine Fehler |
+| Unit-, Daten-, Empfehlungs-, Such-, Lern-, Vergleichs- & Quizlogik | `npm test` | ✅ **67/67** Tests |
+| Browser-Akzeptanz (Playwright/Chromium 131, Production-Server) | `npm run test:e2e` | ✅ **15/15** Tests, 0 Retries |
+| Mobiles Audit (375 × 812) | Playwright-Zusatzskript | ✅ 12 Kernrouten hell + 10 befüllte Zustände dunkel: 0 Overflow, 0 Touch-Ziele < 44 px |
+| Visuelle Prüfung | Screenshots | ✅ Desktop 1440 px & Mobile 375 px, hell & dunkel; alle Kernseiten gesichtet |
+
+Die E2E-Suite deckt ab: Onboarding & Empfehlungswechsel, Onboarding-Pflichtauswahl, Dark Mode inkl. Reload, Profil-Reset, Disclaimer auf allen Kernrouten, Mobile-Overflow & Touch-Ziele, drei Suchfälle, Vergleich (4er-Tabelle, 2er/4er-Mobile, Deep-Link, fünfte Auswahl gesperrt), ETF-Detail, Lernfortschritt, vollständiges Quiz, Watchlist-Persistenz/Entfernen/Leeren.
+
+**Datenvalidierung** (in `npm test` enthalten): 15 ETFs mit allen Pflichtfeldern und Wertebereichen, geforderte Beispiele, genau 5 Anleihen-ETFs mit Risiko ≤ 2, genau 2 nachhaltige ETFs; 30 Lexikon-Einträge mit gültigen Verweisen; 5 Module mit 15 Lektionen, 241–318 Wörter je Lektion (alle im Korridor 200–400); 20 Quizfragen mit 4 Optionen und gültigem Antwortindex, 4 pro Kategorie; 5 Aktien nur als Phase-2-Daten.
+
+Die manuelle Prüfung umfasste außerdem: Tastaturfokus sichtbar, `aria-current` in der Navigation, `aria-pressed` an Filtern/Merkbuttons, Dialog-Fokus (Radix), Kontraste über semantische Tokens, keine kaputten Links in den Kernflows, keine Konsolen-/Seitenfehler in den E2E-Läufen.
+
+### Screenshots
+
+Ausgewählte Eindrücke aus dem finalen Build (weitere unter [`docs/screenshots/`](docs/screenshots/)):
+
+**Dashboard – hell**
+![Dashboard im hellen Modus mit Profil, Fortschritt und Top-5-Empfehlungen](docs/screenshots/dashboard-desktop-light.webp)
+
+**Dashboard – dunkel**
+![Dashboard im dunklen Modus](docs/screenshots/dashboard-desktop-dark.webp)
+
+**ETF-Vergleich – Desktop (4 Produkte)**
+![Vergleichstabelle mit vier ETFs und erklärten Kennzahlen](docs/screenshots/vergleich-board-desktop-light.webp)
+
+**ETF-Vergleich – Mobile (4 Produkte, wischbare Karten)**
+<img src="docs/screenshots/vergleich-board-mobile-light.webp" width="320" alt="Mobiler ETF-Vergleich mit vier Karten" />
+
+**Quiz – Feedback und Erklärung nach Antwort**
+![Quizfrage mit rot markierter falscher Antwort, grüner richtiger Antwort und Erklärung](docs/screenshots/quiz-feedback-desktop-light.webp)
+
+**Onboarding – Mobile**
+<img src="docs/screenshots/onboarding-mobile-light.webp" width="320" alt="Onboarding auf 375 px: erste Frage mit Antwortoptionen" />
+
+Weitere Screenshots: [Suche](docs/screenshots/suche-desktop-light.webp) · [Watchlist](docs/screenshots/watchlist-desktop-light.webp) · [ETF-Detail](docs/screenshots/etf-detail-desktop-light.webp) · [Dashboard mobil](docs/screenshots/dashboard-mobile-light.webp)
 
 ## Bewusst nicht gebaut (Phase 2)
 
@@ -223,4 +263,4 @@ Die folgenden Themen sind bewusst **nicht** implementiert und im Code als `TODO 
 
 ## Entwicklungsverlauf
 
-Die Entwicklung erfolgte in kleinen, thematisch getrennten Commits. Der vollständige Verlauf inklusive Build-Prüfungen steht in [`docs/BUILD_LOG.md`](docs/BUILD_LOG.md). Die Feature-Teams arbeiteten in isolierten Git-Worktrees; die Integration erfolgte schrittweise per Cherry-Pick mit anschließendem Build.
+Die Entwicklung erfolgte in kleinen, thematisch getrennten Commits. Der vollständige Verlauf inklusive Build-Prüfungen steht in [`docs/BUILD_LOG.md`](docs/BUILD_LOG.md). Die Feature-Teams arbeiteten in isolierten Git-Worktrees; die Integration erfolgte schrittweise per Cherry-Pick mit anschließendem Build. Die zwölf Lieferstufen sind vollständig umgesetzt; Profil/Einstellungen (Bereich 9) kamen als eigener Commit `5f7dcd5` hinzu, QA-Infrastruktur und Fehlerseiten als `f390f11`. Der finale QA-Commit dokumentiert Tests, fachliche Klarstellungen und Screenshots.

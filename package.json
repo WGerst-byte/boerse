@@ -9,7 +9,7 @@
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test tests/data.test.ts tests/recommendations.test.ts tests/search.test.ts",
+    "test": "tsx --test tests/data.test.ts tests/recommendations.test.ts tests/search.test.ts tests/learn-logic.test.ts tests/compare-logic.test.ts tests/quiz-logic.test.ts",
     "test:e2e": "playwright test",
     "verify": "npm run lint && npm run typecheck && npm run test"
   },
@@ -49,4 +49,3 @@
     "node": ">=18.17.0"
   }
 }
-
