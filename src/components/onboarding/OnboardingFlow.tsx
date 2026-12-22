@@ -265,7 +265,9 @@ export function OnboardingFlow() {
   const [step, setStep] = useState(0);
   const [answers, setAnswers] = useState<Answers>(INITIAL_ANSWERS);
   const [initialized, setInitialized] = useState(false);
+  const [hasNavigated, setHasNavigated] = useState(false);
   const headingRef = useRef<HTMLHeadingElement>(null);
+  const sectionRef = useRef<HTMLElement>(null);
 
   // Vorhandenes Profil nur einmal beim Start übernehmen.
   useEffect(() => {
@@ -286,7 +288,16 @@ export function OnboardingFlow() {
   useEffect(() => {
     if (!initialized) return;
     headingRef.current?.focus({ preventScroll: true });
-  }, [step, initialized]);
+    if (hasNavigated) {
+      const reduce = window.matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches;
+      sectionRef.current?.scrollIntoView({
+        behavior: reduce ? "auto" : "smooth",
+        block: "start",
+      });
+    }
+  }, [step, initialized, hasNavigated]);
 
   if (!hydrated || !initialized) {
     return <OnboardingSkeleton />;
@@ -307,20 +318,15 @@ export function OnboardingFlow() {
             ? answers.risiko !== null
             : true;
 
-  function scrollToTop() {
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
-  }
-
   function goNext() {
     if (!canContinue || step >= LAST_STEP) return;
+    setHasNavigated(true);
     setStep((current) => Math.min(LAST_STEP, current + 1));
-    scrollToTop();
   }
 
   function goBack() {
+    setHasNavigated(true);
     setStep((current) => Math.max(0, current - 1));
-    scrollToTop();
   }
 
   function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
@@ -384,14 +390,17 @@ export function OnboardingFlow() {
 
       <div className="grid gap-6 lg:grid-cols-[0.85fr_1.15fr] lg:gap-8">
         <aside className="flex flex-col">
-          <span className="inline-flex w-fit items-center gap-2 rounded-full border border-blue-200/70 bg-blue-50 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-blue-700 dark:border-blue-500/20 dark:bg-blue-500/10 dark:text-blue-300">
+          <span className="hidden w-fit items-center gap-2 rounded-full border border-blue-200/70 bg-blue-50 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-blue-700 dark:border-blue-500/20 dark:bg-blue-500/10 dark:text-blue-300 lg:inline-flex">
             <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
             Dein Anlegerprofil
           </span>
-          <h1 className="mt-4 text-balance text-3xl font-bold leading-tight tracking-tight sm:text-4xl">
-            Finanzwissen, das zu dir passt.
+          <h1 className="mt-3 text-balance text-2xl font-bold leading-tight tracking-tight lg:mt-4 lg:text-3xl xl:text-4xl">
+            <span className="lg:hidden">Dein Anlegerprofil</span>
+            <span className="hidden lg:inline">
+              Finanzwissen, das zu dir passt.
+            </span>
           </h1>
-          <p className="mt-3 max-w-md text-[15px] leading-relaxed text-muted-foreground">
+          <p className="mt-3 hidden max-w-md text-[15px] leading-relaxed text-muted-foreground lg:block">
             Beantworte ein paar Fragen zu deinen Zielen und deinem Umgang mit
             Risiko. Daraus entsteht dein persönlicher Startpunkt – ohne
             richtig oder falsch.
@@ -471,8 +480,9 @@ export function OnboardingFlow() {
         </aside>
 
         <section
+          ref={sectionRef}
           aria-labelledby="onboarding-frage"
-          className="rounded-xl border border-border/80 bg-card p-5 shadow-card sm:p-7"
+          className="scroll-mt-20 rounded-xl border border-border/80 bg-card p-5 shadow-card sm:p-7 lg:scroll-mt-6"
         >
           <form onSubmit={handleSubmit} noValidate>
             <div key={step} className="animate-rise-in">
@@ -774,4 +784,3 @@ export function OnboardingFlow() {
     </div>
   );
 }
-
