@@ -15,6 +15,13 @@
     "typescript",
     "tailwindcss"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WGerst-byte/boerse.git"
+  },
+  "bugs": {
+    "url": "https://github.com/WGerst-byte/boerse/issues"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

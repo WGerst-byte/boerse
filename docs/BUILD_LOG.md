@@ -108,6 +108,30 @@ vorbereitet:
 - **Git-Housekeeping:** Feature-Worktrees und -Branches nach der Integration
   entfernt; `main` ist der einzige Branch; Tag `v1.0.0`.
 
-Die GitHub-Veröffentlichung selbst (Remote, Push, Branch-Schutz, Vercel) ist
-im Leitfaden [`GITHUB_VEROEFFENTLICHUNG.md`](GITHUB_VEROEFFENTLICHUNG.md)
-beschrieben. Ein Remote ist bewusst noch nicht gesetzt.
+Die GitHub-Veröffentlichung wurde anschließend durchgeführt; der aktuelle
+Stand und die noch offenen Einstellungen stehen im Leitfaden
+[`GITHUB_VEROEFFENTLICHUNG.md`](GITHUB_VEROEFFENTLICHUNG.md).
+
+## Veröffentlichung auf GitHub
+
+- **Repository:** <https://github.com/WGerst-byte/boerse> (öffentlich,
+  Standardbranch `main`, GitHub Pages bewusst nicht aktiviert).
+- **Remote:** `origin` ist lokal verbunden; der erste Push erfolgte über
+  GitHub Desktop.
+- **Besonderheit:** Beim ersten Veröffentlichungsversuch wurde versehentlich
+  das leere Ersatz-Repository unter dem Namen `boerse` angelegt. Der
+  vollständige Stand wurde anschließend lokal mit dem Initial-Commit
+  `a2f2de0` des Online-Repositories zusammengeführt (Merge-Commit `28c3b5d`);
+  es wurde kein Force-Push verwendet. Der alte leere Ordner liegt als Backup
+  unter `C:\Users\Walter\Downloads\boerse-leer-backup` (nicht Teil des Repos).
+- **Erster CI-Lauf auf `main`:** [Lauf #51169780081](https://github.com/WGerst-byte/boerse/actions/runs/51169780081)
+  – alle Schritte erfolgreich: Lint, TypeScript, 67 Unit-Tests, Build,
+  Chromium-Installation, 15 E2E-Tests und Report-Upload.
+- **Dependabot:** aktiv; vier PRs (GitHub-Actions-Gruppe sowie je ein
+  Major-Update für `lucide-react`, `tailwind-merge` und `@types/node`) wurden
+  angelegt; die CI-Läufe dazu waren ebenfalls erfolgreich.
+- **Tag/Release:** `v1.0.0` ist lokal vorhanden; das GitHub-Release wird nach
+  dem Doku-Push über die Weboberfläche angelegt (siehe Leitfaden).
+- **Social Preview & Branch-Schutz:** vorbereitet; die Datei
+  `docs/github-social-preview.png` wird in den Repository-Einstellungen
+  hochgeladen. Die empfohlenen Einstellungen stehen im Leitfaden.

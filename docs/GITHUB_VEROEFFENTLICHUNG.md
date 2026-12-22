@@ -1,115 +1,119 @@
 # GitHub-Veröffentlichung & Deployment
 
-Dieses Repository ist lokal vollständig für GitHub vorbereitet: `main` ist sauber, die zwölf Lieferstufen sind committet, `v1.0.0` ist getaggt, und die üblichen Community-, CI- und Sicherheitsdateien sind vorhanden. Ein Remote ist bewusst noch nicht gesetzt – die Veröffentlichung unter deinem GitHub-Konto bleibt dein Schritt.
+## Aktueller Stand
 
-## 1. Vor dem ersten Push prüfen
+| Punkt | Status |
+|---|---|
+| Repository | [WGerst-byte/boerse](https://github.com/WGerst-byte/boerse) – **öffentlich**, Standardbranch `main` |
+| Code auf GitHub | ✅ vollständig (134 Dateien, README, CI, Doku, Screenshots) |
+| Remote lokal | ✅ `origin` → `https://github.com/WGerst-byte/boerse.git` |
+| Erster CI-Lauf auf `main` | ✅ erfolgreich – [Lauf #51169780081](https://github.com/WGerst-byte/boerse/actions/runs/51169780081) |
+| CI-Badge in README | ✅ eingebunden |
+| GitHub Pages | bewusst **nicht** aktiviert (die App ist kein statischer Export) |
+| Tag/Release `v1.0.0` | lokal vorhanden; GitHub-Release noch anzulegen (Schritt 2) |
+| About / Topics / Social Preview | noch einzurichten (Schritt 3) |
+| Branch-Schutz / Security-Optionen | empfohlen, noch einzurichten (Schritte 4–5) |
+| Vercel-Deployment | optional (Schritt 6) |
 
-```powershell
-git status
-git log --oneline -15
-git tag -n
-```
+**Hinweis zur Entstehung:** Beim ersten Veröffentlichungsversuch wurde versehentlich das leere Ersatz-Repository als `boerse` veröffentlicht. Der vollständige Stand wurde danach lokal mit dem Initial-Commit des Online-Repositories zusammengeführt (Merge-Commit `28c3b5d`) und per normalem Push – **ohne Force-Push** – übertragen. Der alte leere Ordner liegt als Backup unter `C:\Users\Walter\Downloads\boerse-leer-backup`.
 
-- Es dürfen **keine** Secrets, `.env`-Dateien, persönlichen Finanzdaten oder lokalen Pfade im Diff sein. `.tools/`, `node_modules/`, `.next/`, Reports und `.env*.local` sind ignoriert.
-- Die Commits verwenden deine lokale Git-Identität (Name/E-Mail aus `git config`). GitHub zeigt die E-Mail abhängig von deinen Kontoeinstellungen. Prüfe vor dem Push, ob du sie öffentlich zeigen möchtest:
+## 1. Doku-Update hochladen
 
-  ```powershell
-  git log -1 --format="%an <%ae>"
-  ```
+Nach diesem Doku-Update gibt es lokal einen weiteren Commit (README mit CI-Badge, echte Repository-URLs, package.json-Metadaten).
 
-  Für mehr Privatsphäre kannst du in GitHub eine Noreply-Adresse aktivieren und deine E-Mail-Einstellungen anpassen. Die bestehende Historie müsste für eine nachträgliche Änderung umgeschrieben werden – lieber **vor** dem ersten Push entscheiden.
-- Die enthaltenen Screenshots zeigen nur fiktive Profildaten („Anfänger“, 150 € Sparrate) und keine personenbezogenen Informationen.
+1. **GitHub Desktop** öffnen. Falls das Repository nicht ausgewählt ist: oben links **Current repository → Boerse** wählen.
+2. Unter **Changes** sollte der neue Commit `docs: Repository-URLs, CI-Badge …` erscheinen (falls schon committed: unter History).
+3. Oben rechts auf **Push origin** klicken. Warte, bis der Button wieder **Fetch origin** anzeigt.
 
-## 2. Repository auf GitHub anlegen
+Kontrolle: Auf [github.com/WGerst-byte/boerse](https://github.com/WGerst-byte/boerse) steht im README oben jetzt der CI-Badge.
 
-1. Auf GitHub **New repository** wählen.
-2. Name z. B. `finanzpfad`, Sichtbarkeit **Public** (oder privat), **kein** README, **keine** `.gitignore`, **keine** Lizenz automatisch hinzufügen – diese Dateien sind bereits vorhanden.
-3. Repository anlegen und die angezeigte URL kopieren.
+## 2. Release `v1.0.0` anlegen
 
-### Empfohlene Angaben im „About“-Bereich
+Der lokale Tag `v1.0.0` zeigt auf den finalen Doku-Commit. Der Online-Tag wird beim Anlegen des Releases erzeugt.
 
-**Description**
+1. Diese Seite öffnen: <https://github.com/WGerst-byte/boerse/releases/new>
+2. Bei **Choose a tag** `v1.0.0` eintippen und **Create new tag: v1.0.0 on publish** wählen.
+3. **Target:** `main`.
+4. **Release title:** `Finanzpfad v1.0.0 – MVP`
+5. Beschreibung (kannst du so einfügen):
 
-> Finanzpfad – deutschsprachige Finanzbildungs-App für Anfänger:innen: Onboarding, Lernbereich, ETF-Vergleich, Lexikon, Suche, Quiz und Watchlist. Next.js 14, TypeScript, Tailwind, Zustand, Fuse.js.
+   ```markdown
+   Erste vollständige MVP-Iteration von Finanzpfad – der deutschsprachigen Finanzbildungs-App für Anfänger:innen.
 
-**Topics**
+   - Onboarding mit sechs Fragen und personalisierten Top-5-ETF-Empfehlungen
+   - Dashboard, Lernbereich (5 Module, 15 Lektionen), ETF-Vergleich (15 ETFs), Finanzlexikon (30 Begriffe)
+   - Fuse.js-Suche mit Tippfehlertoleranz und Synonymen, Quiz (20 Fragen), Watchlist, Profil & Einstellungen
+   - Dark Mode, responsive Mobile-Ansicht, 44-px-Touch-Ziele, Disclaimer auf jeder Seite
+   - 67 Unit-Tests, 15 Playwright-E2E-Tests, CI mit Lint, Typprüfung, Build und E2E
 
-`nextjs` · `typescript` · `tailwindcss` · `shadcn-ui` · `zustand` · `fusejs` · `finance-education` · `finanzbildung` · `etf` · `german`
+   Alle ETF-Kennzahlen sind illustrative Beispieldaten – keine Anlageberatung. Details und bekannte Abhängigkeits-Advisories: siehe README und SECURITY.md.
+   ```
 
-**Website:** nach dem Deployment die Vercel-URL eintragen (siehe Abschnitt 5).
+6. **Publish release** klicken.
+7. Kontrolle: Auf der Repository-Seite rechts unter **Releases** erscheint `Finanzpfad v1.0.0 – MVP`, oben unter **Tags** steht `v1.0.0`.
 
-**Social Preview:** unter *Settings → General → Social preview* die Datei [`github-social-preview.png`](github-social-preview.png) (1280 × 640) hochladen.
+> Bitte Schritt 2 erst ausführen, **nachdem** der Doku-Commit aus Schritt 1 gepusht wurde – sonst zeigt der Tag auf einen älteren Stand.
 
-## 3. Remote verbinden und pushen
+## 3. About-Bereich und Social Preview
 
-```powershell
-git remote add origin https://github.com/<DEIN-GITHUB-NAME>/finanzpfad.git
-git push -u origin main
-git push origin v1.0.0
-```
+### Beschreibung und Themen
 
-Alternativ per SSH:
+1. Repository-Startseite öffnen.
+2. Rechts oben im **About**-Bereich auf das **Zahnrad** klicken.
+3. **Description** einfügen:
 
-```powershell
-git remote add origin git@github.com:<DEIN-GITHUB-NAME>/finanzpfad.git
-git push -u origin main
-git push origin v1.0.0
-```
+   ```text
+   Finanzpfad – deutschsprachige Finanzbildungs-App für Anfänger:innen: Onboarding, Lernbereich, ETF-Vergleich, Lexikon, Suche, Quiz und Watchlist. Next.js 14, TypeScript, Tailwind, Zustand, Fuse.js.
+   ```
 
-> Bitte nur `main` und die Tags pushen – nicht `git push --all`. Die ursprünglichen Feature-Branches wurden nach der Integration bewusst entfernt; die Historie auf `main` enthält alle Änderungen.
+4. **Topics** (einzeln eintippen, jeweils Enter):
+   `nextjs`, `typescript`, `tailwindcss`, `shadcn-ui`, `zustand`, `fusejs`, `finance-education`, `finanzbildung`, `etf`, `german`
+5. **Save changes** klicken.
+6. Die **Website** trägst du erst ein, wenn die App deployed ist (Schritt 6).
 
-Nach dem ersten Push:
+### Social Preview
 
-- Unter **Actions** prüfen, ob der Workflow „CI“ (Job „Qualität & E2E“) grün durchläuft.
-- Optional den CI-Badge oben in die README aufnehmen:
+1. GitHub-Repository → **Settings** → links **General**.
+2. Im Bereich **Social preview** auf **Edit** klicken.
+3. Die Datei `C:\Users\Walter\Downloads\Boerse\docs\github-social-preview.png` hochladen.
+4. **Save** klicken.
 
-  ```markdown
-  [![CI](https://github.com/<DEIN-GITHUB-NAME>/finanzpfad/actions/workflows/ci.yml/badge.svg)](https://github.com/<DEIN-GITHUB-NAME>/finanzpfad/actions/workflows/ci.yml)
-  ```
+## 4. Branch-Schutz für `main` (empfohlen)
 
-- Unter **Releases → Draft a new release** den Tag `v1.0.0` auswählen und die passende Sektion aus [CHANGELOG.md](../CHANGELOG.md) einfügen.
+1. Repository → **Settings** → links **Branches**.
+2. Bei **Branch protection rules** auf **Add branch protection rule** (bzw. **Add classic branch protection rule**) klicken.
+3. **Branch name pattern:** `main`
+4. Empfohlene Optionen:
+   - **Require a pull request before merging** – nur nötig, wenn weitere Personen mitschreiben; als Einzelentwickler:in kannst du das leer lassen.
+   - **Require status checks to pass before merging** → in der Suche `Qualität & E2E` suchen und den Check auswählen.
+   - **Do not allow force pushes** aktivieren.
+   - **Do not allow deletions** aktivieren.
+5. **Create** / **Save changes** klicken.
 
-## 4. Empfohlene Repository-Einstellungen
+## 5. Security-Optionen
 
-### Branches schützen
+1. Repository → **Settings** → **Security and quality**.
+2. **Private vulnerability reporting** aktivieren (falls dort vorhanden; alternativ unter **Advanced Security** / **Code security**).
+3. **Dependabot alerts** und **Dependabot security updates** aktivieren.
+4. **Secret scanning** und **Push protection** sind bei öffentlichen Repositories sinnvoll und oft bereits aktiv.
 
-*Settings → Branches → Add branch protection rule* für `main`:
+**Dependabot-PRs:** Dependabot hat vier PRs angelegt; die CI-Läufe waren erfolgreich. Empfehlung:
 
-- Require a pull request before merging (mind. 1 Review, sobald mehrere Personen mitwirken)
-- Require status checks to pass: **`Qualität & E2E`** auswählen
-- Require conversation resolution
-- Do not allow force pushes / deletions
+- PR #1 (GitHub-Actions-Gruppe) ist ein unkritisches Update und kann über **Merge pull request** übernommen werden.
+- PR #2–#4 sind Major-Updates (`tailwind-merge`, `lucide-react`, `@types/node`). Sie können warten, geprüft oder geschlossen werden – für diese MVP nicht erforderlich.
 
-Der Check-Name entspricht dem Job in [`.github/workflows/ci.yml`](../.github/workflows/ci.yml). Der Workflow läuft bei Push auf `main`, bei Pull Requests gegen `main` und manuell per `workflow_dispatch`.
+**Wichtig:** Die bekannten Next.js-14-Advisories sind in [SECURITY.md](../SECURITY.md) dokumentiert. Vor einem öffentlichen Produktivbetrieb mit fremden Nutzer:innen sollte ein Upgrade auf eine unterstützte Next.js-Major-Version erfolgen.
 
-### Security
+## 6. Deployment mit Vercel (optional)
 
-*Settings → Security* bzw. *Code security*:
+1. Auf [vercel.com/new](https://vercel.com/new) mit GitHub anmelden und das Repository `WGerst-byte/boerse` importieren.
+2. Framework Preset: **Next.js**; Build Command `npm run build`; Install Command `npm ci`; Output `.next`.
+3. Node.js-Version: **22.x**.
+4. **Keine Environment Variables** nötig – es gibt kein Backend, keine Datenbank, keine Secrets.
+5. **Deploy** klicken.
+6. Nach erfolgreichem Deploy die Vercel-URL im GitHub-**About**-Bereich als **Website** eintragen.
 
-- **Private vulnerability reporting** aktivieren (für [SECURITY.md](../SECURITY.md))
-- **Dependabot alerts** und **Dependabot security updates** aktivieren
-- **Secret scanning** und **Push protection** aktivieren (öffentliche Repositories)
-- Dependabot-Version-Updates sind über [`.github/dependabot.yml`](../.github/dependabot.yml) monatlich eingerichtet; Major-Sprünge von Next.js, React, Tailwind, TypeScript und ESLint werden bewusst nicht automatisch als PR erzeugt, weil der Stack festgelegt ist.
-
-### Weitere Einstellungen
-
-- **Issues:** aktiviert; Bug- und Feature-Formulare liegen unter `.github/ISSUE_TEMPLATE/`.
-- **Discussions:** optional; für Fragen und Ideen sinnvoll.
-- **Wiki / Projects:** nicht erforderlich; Dokumentation liegt im Repository.
-- **Actions → General:** Workflow-Berechtigungen auf „Read repository contents“ belassen (im Workflow selbst ist `contents: read` gesetzt); keine Drittanbieter-Actions außer den offiziellen `actions/*`.
-- **Pages:** nicht aktivieren – die App nutzt serverseitiges Rendering für `/suchen` und ist kein statischer Export.
-
-## 5. Deployment
-
-### Empfohlen: Vercel (ohne Umgebungsvariablen)
-
-1. In Vercel **Add New → Project** und das GitHub-Repository importieren.
-2. Framework Preset: **Next.js** (wird automatisch erkannt). Build Command `npm run build`, Install Command `npm ci`, Output `.next`.
-3. Node.js-Version: **22.x** (passend zu `.nvmrc`).
-4. Keine Environment Variables nötig – es gibt kein Backend, keine Datenbank, keine Secrets.
-5. Deploy starten und anschließend die URL im GitHub-About-Bereich als Website eintragen.
-
-### Anderer Node-Host
+Alternativer Node-Host:
 
 ```bash
 npm ci --no-audit --no-fund
@@ -117,16 +121,24 @@ npm run build
 npm run start -- -p "$PORT"
 ```
 
-Erforderlich ist Node.js ≥ 20.19 (empfohlen 22 LTS). Die App speichert alle Nutzerdaten nur im Browser; es gibt keine persistente Serverkomponente.
+Hinweis: Die App speichert Profil, Watchlist und Fortschritt nur im Browser (localStorage). Es werden keine Nutzerdaten an einen Server übertragen.
 
-### Wichtig vor öffentlichem Produktivbetrieb
+## 7. Täglicher Workflow & optionale Umbenennung
 
-Next.js 14.2.35 ist die letzte 14.x-Version und hat weiterhin bekannte Advisories; siehe [SECURITY.md](../SECURITY.md). Für eine öffentliche Demo mit fiktiven Daten ist das Risiko überschaubar, für einen Produktivbetrieb mit fremden Nutzer:innen sollte zuerst ein Upgrade auf eine aktuell unterstützte Next.js-Major-Version erfolgen (nach aktuellem Audit Next.js 16.x). Das Projekt ist ein Bildungsangebot, keine Anlageberatung.
+- **Änderungen:** In GitHub Desktop das Repository **Boerse** wählen → Dateien bearbeiten → unten links Beschreibung eingeben → **Commit to main** → oben rechts **Push origin**.
+- **Neue Features/größere Änderungen:** Branch anlegen → Pull Request → CI abwarten → mergen.
+- **Repository umbenennen:** Falls du `boerse` lieber `finanzpfad` nennen möchtest:
+  1. GitHub → **Settings** → **General** → **Repository name** → `finanzpfad` → **Rename**.
+  2. Danach die Remote-URL anpassen (GitHub leitet die alte URL zwar weiter, aber sauberer ist):
 
-## 6. Nach der Veröffentlichung
+     ```powershell
+     cd C:\Users\Walter\Downloads\Boerse
+     git remote set-url origin https://github.com/WGerst-byte/finanzpfad.git
+     ```
 
-- CI-Lauf und Badge prüfen.
-- Release `v1.0.0` veröffentlichen.
-- Social Preview kontrollieren.
-- Optional: Repository-Beschreibung, Topics und Website im About-Bereich ergänzen.
-- Bei Änderungen: Branch von `main`, PR mit ausgefüllter Checkliste, grüne CI abwarten.
+  3. README-Links, Badge-URL und `package.json` (`repository`, `bugs`) müssten dann von `boerse` auf `finanzpfad` angepasst werden. Sag Bescheid, dann übernehme ich das.
+
+## 8. Hinweise zu Git-Identität und Backups
+
+- Die Commits verwenden deine lokale Git-Identität (Name/E-Mail aus `git config`). Da das Repository jetzt öffentlich ist, ist die E-Mail-Adresse in der Commit-Historie sichtbar. Falls du das nicht möchtest, sag Bescheid – eine nachträgliche Änderung erfordert ein Umschreiben der Historie und einen abgestimmten Push.
+- Backups auf deinem Rechner: `C:\Users\Walter\Downloads\boerse-leer-backup` (altes leeres Ersatz-Repo) und `C:\Users\Walter\Downloads\boerse-repo-backup-20261222-220017.bundle` (vollständiges Git-Bundle vor dem Merge). Beide kannst du löschen, sobald du mit dem Online-Stand zufrieden bist.

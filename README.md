@@ -5,10 +5,13 @@
 [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-2563EB.svg)](LICENSE)
 ![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A520.19%20%C2%B7%2022%20LTS-339933?logo=nodedotjs&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-14.2-000000?logo=nextdotjs&logoColor=white)
+[![CI](https://github.com/WGerst-byte/boerse/actions/workflows/ci.yml/badge.svg)](https://github.com/WGerst-byte/boerse/actions/workflows/ci.yml)
 
 **Finanzwissen, das Schritt für Schritt trägt.**
 
 Finanzpfad ist eine deutschsprachige Web-App zur Finanzbildung für Anfänger:innen. Sie verbindet ein persönliches Anlegerprofil mit verständlichen Lerninhalten, einem nachvollziehbaren ETF-Vergleich, einem Finanzlexikon, einem Quiz und einer lokalen Watchlist. Es gibt kein Backend, keine Anmeldung, keine Analytics und keine echten Marktdaten.
+
+**Repository:** [github.com/WGerst-byte/boerse](https://github.com/WGerst-byte/boerse) (öffentlich)
 
 > **Wichtig:** Inhalte dienen ausschließlich Bildungszwecken. Dies ist keine Finanzberatung und keine Empfehlung zum Kauf oder Verkauf von Wertpapieren. Investitionen sind mit Risiken verbunden – bis hin zum Totalverlust. Entscheidungen triffst du eigenverantwortlich.
 
@@ -275,13 +278,13 @@ Die folgenden Themen sind bewusst **nicht** implementiert und im Code als `TODO 
 
 Das Repository ist für eine Veröffentlichung auf GitHub vorbereitet:
 
-- **CI:** [`.github/workflows/ci.yml`](.github/workflows/ci.yml) führt auf Ubuntu mit Node 22 LTS Lint, Typprüfung, 67 Unit-Tests, Production-Build, Playwright-Installation und die 15 E2E-Tests aus; der Playwright-Report wird als Artifact hochgeladen. Der Workflow läuft bei Push/PR gegen `main` und manuell. Den Status-Badge kannst du nach dem ersten Push ergänzen – die fertige Zeile steht im [Veröffentlichungsleitfaden](docs/GITHUB_VEROEFFENTLICHUNG.md).
+- **CI:** [`.github/workflows/ci.yml`](.github/workflows/ci.yml) führt auf Ubuntu mit Node 22 LTS Lint, Typprüfung, 67 Unit-Tests, Production-Build, Playwright-Installation und die 15 E2E-Tests aus; der Playwright-Report wird als Artifact hochgeladen. Der Workflow läuft bei Push/PR gegen `main` und manuell. Der erste Lauf auf `main` war erfolgreich; der Status-Badge ist oben eingebunden.
 - **Automatische Updates:** [`.github/dependabot.yml`](.github/dependabot.yml) schlägt monatlich gebündelte npm-Minor-/Patch-Updates und GitHub-Actions-Updates vor; Major-Sprünge des festgelegten Stacks werden bewusst nicht automatisch als PR erzeugt.
 - **Community:** [CONTRIBUTING.md](CONTRIBUTING.md) (Setup, Qualitätsregeln, Finanzethik, PR-Workflow), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), [SECURITY.md](SECURITY.md) (vertrauliche Meldung, Geltungsbereich, bekannte Abhängigkeits-Advisories), Bug-/Feature-Formulare unter `.github/ISSUE_TEMPLATE/` und ein Pull-Request-Template.
-- **Veröffentlichung & Deployment:** Der Leitfaden [docs/GITHUB_VEROEFFENTLICHUNG.md](docs/GITHUB_VEROEFFENTLICHUNG.md) beschreibt Repo-Anlage, Remote/Push, Branch-Schutz, Security-Einstellungen, Release `v1.0.0`, Social Preview und Vercel-Deployment (ohne Umgebungsvariablen). Ein Remote ist bewusst noch nicht gesetzt.
+- **Veröffentlichung & Deployment:** Das Repository ist öffentlich unter [WGerst-byte/boerse](https://github.com/WGerst-byte/boerse) verfügbar. Der Leitfaden [docs/GITHUB_VEROEFFENTLICHUNG.md](docs/GITHUB_VEROEFFENTLICHUNG.md) beschreibt die noch offenen Einstellungen (Release `v1.0.0`, Branch-Schutz, Security-Einstellungen, Social Preview) sowie das Vercel-Deployment (ohne Umgebungsvariablen).
 - **Lizenz:** Der Code und die selbst erstellten Inhalte stehen unter der [MIT-Lizenz](LICENSE). Marken und Produktnamen Dritter sind davon ausgenommen (siehe oben).
 - **Sicherheitsstatus:** Bitte vor einem öffentlichen Produktivbetrieb die Hinweise in [SECURITY.md](SECURITY.md) beachten. Das Projekt ist als Bildungsangebot, Portfolio-Demo und lokal betriebene App geeignet; es ist keine Anlageberatung.
 
 ## Entwicklungsverlauf
 
-Die Entwicklung erfolgte in kleinen, thematisch getrennten Commits. Der vollständige Verlauf inklusive Build-Prüfungen steht in [`docs/BUILD_LOG.md`](docs/BUILD_LOG.md). Die Feature-Teams arbeiteten in isolierten Git-Worktrees; die Integration erfolgte schrittweise per Cherry-Pick mit anschließendem Build. Die zwölf Lieferstufen sind vollständig umgesetzt; Profil/Einstellungen (Bereich 9) kamen als eigener Commit `5f7dcd5` hinzu, QA-Infrastruktur und Fehlerseiten als `f390f11`. Der finale QA-Commit `e7aff02` dokumentiert Tests, fachliche Klarstellungen und Screenshots. Der anschließende Repository-Vorbereitungscommit ergänzt CI, Community-Dateien, Lizenz, Social Preview und aktualisiert Playwright; Details stehen im [Build-Protokoll](docs/BUILD_LOG.md).
+Die Entwicklung erfolgte in kleinen, thematisch getrennten Commits. Der vollständige Verlauf inklusive Build-Prüfungen steht in [`docs/BUILD_LOG.md`](docs/BUILD_LOG.md). Die Feature-Teams arbeiteten in isolierten Git-Worktrees; die Integration erfolgte schrittweise per Cherry-Pick mit anschließendem Build. Die zwölf Lieferstufen sind vollständig umgesetzt; Profil/Einstellungen (Bereich 9) kamen als eigener Commit `5f7dcd5` hinzu, QA-Infrastruktur und Fehlerseiten als `f390f11`. Der finale QA-Commit `e7aff02` dokumentiert Tests, fachliche Klarstellungen und Screenshots. Der anschließende Repository-Vorbereitungscommit ergänzt CI, Community-Dateien, Lizenz, Social Preview und aktualisiert Playwright; Details stehen im [Build-Protokoll](docs/BUILD_LOG.md). Nach der Veröffentlichung wurde der versehentliche Initial-Commit des Online-Repositories per Merge zusammengeführt und der Stand auf `main` gepusht; der erste CI-Lauf war grün.
