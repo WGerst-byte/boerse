@@ -1,0 +1,262 @@
+[
+  {
+    "id": "quiz-01",
+    "frage": "Du gibst eine Kauf-Limit-Order für eine Aktie auf. Was legt das Limit fest?",
+    "optionen": [
+      "Den frühesten Zeitpunkt, zu dem der Auftrag ausgeführt werden soll.",
+      "Die Mindestanzahl an Aktien, die du kaufen musst.",
+      "Den höchsten Preis, den du für die Aktie zu zahlen bereit bist.",
+      "Den niedrigsten Kurs, zu dem du die Aktie verkaufen musst."
+    ],
+    "korrekt": 2,
+    "erklaerung": "Mit einer Kauf-Limit-Order legst du einen Höchstpreis fest, zu dem du kaufen möchtest. Liegt der Kurs darüber, wartet die Order, bis der Preis erreicht ist. So behältst du die Kontrolle über den Preis, musst aber damit leben, dass der Kauf vielleicht nicht zustande kommt.",
+    "kategorie": "Börse Basics"
+  },
+  {
+    "id": "quiz-02",
+    "frage": "Was ist ein Wertpapierdepot?",
+    "optionen": [
+      "Ein Konto, in dem Wertpapiere wie Aktien und Fonds verwahrt werden.",
+      "Ein Sparkonto mit fest vereinbarter Verzinsung.",
+      "Die Zentrale der Börse, in der die Kurse festgelegt werden.",
+      "Ein Kredit, mit dem du Aktien auf Pump kaufst."
+    ],
+    "korrekt": 0,
+    "erklaerung": "Ein Depot ist die Verwahrstelle für deine Wertpapiere, ähnlich wie ein Konto für dein Geld. Die Wertpapiere gehören weiterhin dir, die Bank verwahrt sie nur. Ohne Depot kannst du Aktien und Fonds nicht an der Börse kaufen.",
+    "kategorie": "Börse Basics"
+  },
+  {
+    "id": "quiz-03",
+    "frage": "Welche Aussage über den Kurs einer Aktie ist richtig?",
+    "optionen": [
+      "Der Kurs wird jeden Morgen von der Europäischen Zentralbank für jedes Unternehmen festgelegt.",
+      "Der Kurs eines Unternehmens bleibt während eines Handelstags immer unverändert.",
+      "Der Kurs entspricht immer genau dem Gewinn, den das Unternehmen im Vorjahr erzielt hat.",
+      "Der Kurs entsteht aus Angebot und Nachfrage und kann sich laufend ändern."
+    ],
+    "korrekt": 3,
+    "erklaerung": "An der Börse treffen Kauf- und Verkaufsaufträge aufeinander. Der Kurs ist der Preis, bei dem beide Seiten bereit sind, zu handeln. Ändern sich Angebot oder Nachfrage, bewegt sich auch der Kurs.",
+    "kategorie": "Börse Basics"
+  },
+  {
+    "id": "quiz-04",
+    "frage": "Eine Aktie notiert bei 50 Euro. Du gibst eine Kauf-Limit-Order bei 45 Euro auf. Was geschieht, solange der Kurs über 45 Euro liegt?",
+    "optionen": [
+      "Die Order wird sofort zum nächstbesten Preis ausgeführt, auch wenn er über 45 Euro liegt.",
+      "Die Order bleibt unausgeführt, solange der Kurs nicht auf 45 Euro oder darunter fällt.",
+      "Die Order wird automatisch zu 50 Euro ausgeführt, weil das der aktuelle Kurs ist.",
+      "Die Order wird in eine Market-Order umgewandelt und sofort ausgeführt."
+    ],
+    "korrekt": 1,
+    "erklaerung": "Eine Limit-Order wird erst ausgeführt, wenn der Kurs dein Limit erreicht oder darunterliegt. Solange die Aktie bei 50 Euro notiert, ist dein Kaufpreis von höchstens 45 Euro nicht erfüllbar. Du wartest also auf einen niedrigeren Kurs, ohne zu einem höheren Preis kaufen zu müssen.",
+    "kategorie": "Börse Basics"
+  },
+  {
+    "id": "quiz-05",
+    "frage": "Was erwirbst du, wenn du eine Aktie kaufst?",
+    "optionen": [
+      "Ein verzinstes Darlehen, das du dem Unternehmen gibst.",
+      "Eine Garantie auf eine feste jährliche Auszahlung.",
+      "Einen Anteil am Eigenkapital des Unternehmens.",
+      "Einen Anspruch auf eine feste monatliche Rente."
+    ],
+    "korrekt": 2,
+    "erklaerung": "Mit einer Aktie beteiligst du dich am Eigenkapital eines Unternehmens und wirst Miteigentümer. Du hast Anspruch auf einen Anteil am Gewinn, aber keine feste Verzinsung. Bei Zahlungsproblemen werden Gläubiger zuerst bedient.",
+    "kategorie": "Aktien"
+  },
+  {
+    "id": "quiz-06",
+    "frage": "Wie entsteht eine Dividende?",
+    "optionen": [
+      "Das Unternehmen beschließt, einen Teil seines Gewinns an die Aktionäre auszuschütten.",
+      "Die Börse legt jeden Monat automatisch einen Betrag fest.",
+      "Sie ist ein fester Zins, den jede Aktie jedes Jahr garantiert zahlt.",
+      "Sie ist der Gewinn, den du beim Verkauf einer Aktie immer erzielst."
+    ],
+    "korrekt": 0,
+    "erklaerung": "Dividenden sind Gewinnausschüttungen an die Aktionäre. Wie hoch sie ausfallen, schlägt der Vorstand der Hauptversammlung vor; die Aktionäre stimmen darüber ab. Verluste oder geringe Gewinne können dazu führen, dass die Dividende gekürzt wird oder ganz ausfällt.",
+    "kategorie": "Aktien"
+  },
+  {
+    "id": "quiz-07",
+    "frage": "Was passiert mit deinen Aktien, wenn das Unternehmen Insolvenz anmeldet?",
+    "optionen": [
+      "Du bekommst deine Aktien automatisch zum ursprünglichen Kaufpreis zurück.",
+      "Deine Forderung wird vor allen anderen Gläubigern bezahlt.",
+      "Du musst zusätzlich für die Schulden des Unternehmens haften.",
+      "Als Miteigentümer stehst du nach den Gläubigern zurück – im schlimmsten Fall ist dein Geld verloren."
+    ],
+    "korrekt": 3,
+    "erklaerung": "Aktien sind Eigenkapital, du haftest also nicht mit deinem Privatvermögen für die Schulden des Unternehmens. Im Insolvenzfall werden zuerst Gläubiger und andere Forderungen bedient, für Aktionäre bleibt nur, was danach übrig ist – oft nichts. Deshalb kann eine einzelne Aktie im Extremfall komplett an Wert verlieren.",
+    "kategorie": "Aktien"
+  },
+  {
+    "id": "quiz-08",
+    "frage": "Welche Aussage über das Risiko einer einzelnen Aktie ist richtig?",
+    "optionen": [
+      "Der Kurs einer einzelnen Aktie kann stark schwanken und im Extremfall bis auf null fallen.",
+      "Aktienkurse steigen bei jedem Unternehmen langfristig garantiert.",
+      "Eine einzelne Aktie ist genauso breit gestreut wie ein weltweiter Aktienfonds.",
+      "Kursverluste werden von der Börse automatisch ausgeglichen."
+    ],
+    "korrekt": 0,
+    "erklaerung": "Einzelne Unternehmen können in Schwierigkeiten geraten, und schon schlechte Nachrichten lassen den Kurs manchmal kräftig fallen. Anders als bei einem breit gestreuten Fonds hängt dein Erfolg hier stark von einem einzigen Unternehmen ab. Eine Garantie gegen Verluste gibt es an der Börse nicht – im Extremfall droht Totalverlust.",
+    "kategorie": "Aktien"
+  },
+  {
+    "id": "quiz-09",
+    "frage": "Was ist ein ETF?",
+    "optionen": [
+      "Eine einzelne Aktie eines großen Unternehmens.",
+      "Ein Festgeldkonto mit tagesaktueller Verzinsung.",
+      "Ein Fonds, der einen Index nachbildet und an der Börse gehandelt wird.",
+      "Ein staatliches Förderprogramm für den Aktienkauf."
+    ],
+    "korrekt": 2,
+    "erklaerung": "ETF steht für Exchange Traded Fund, also einen börsengehandelten Fonds. Ein ETF bildet nach festen Regeln einen Index nach und enthält deshalb viele verschiedene Wertpapiere. Seine Anteile kannst du während der Handelszeiten wie Aktien kaufen und verkaufen.",
+    "kategorie": "ETFs"
+  },
+  {
+    "id": "quiz-10",
+    "frage": "Was ist ein Aktienindex wie der MSCI World?",
+    "optionen": [
+      "Eine Kennzahl, die die Wertentwicklung einer Gruppe von Aktien abbildet.",
+      "Ein Gesetz, das die Höchstkurse an der Börse festlegt.",
+      "Ein Konto, auf dem Anleger ihre Dividenden sammeln.",
+      "Eine Gebühr, die Börsen für jeden Handel erheben."
+    ],
+    "korrekt": 0,
+    "erklaerung": "Ein Index fasst viele Aktien nach festen Regeln zu einer Kennzahl zusammen. Der MSCI World zum Beispiel enthält große und mittlere Unternehmen aus entwickelten Ländern. Der Index selbst ist nicht handelbar, dient aber als Vorbild für ETFs, die ihn nachbilden.",
+    "kategorie": "ETFs"
+  },
+  {
+    "id": "quiz-11",
+    "frage": "Was beschreibt die TER eines ETFs?",
+    "optionen": [
+      "Die Gebühr, die du einmalig beim Kauf eines ETFs an der Börse zahlst.",
+      "Die durchschnittliche Wertentwicklung der letzten fünf Jahre.",
+      "Den Anteil des Fonds, der in nachhaltige Unternehmen investiert.",
+      "Die laufenden Kosten pro Jahr, die dem Fondsvermögen entnommen werden."
+    ],
+    "korrekt": 3,
+    "erklaerung": "Die TER, die Total Expense Ratio, fasst die laufenden Kosten eines ETFs pro Jahr zusammen. Sie wird nicht separat abgebucht, sondern täglich aus dem Fondsvermögen entnommen und mindert so den Anteilswert. Ordergebühren deiner Bank und Steuern kommen zusätzlich dazu.",
+    "kategorie": "ETFs"
+  },
+  {
+    "id": "quiz-12",
+    "frage": "Was sagt die Tracking Difference eines ETFs aus?",
+    "optionen": [
+      "Wie viele verschiedene Aktien der ETF enthält.",
+      "Wie stark die Wertentwicklung des ETFs von der seines Index abweicht.",
+      "Wie hoch der Ausgabeaufschlag beim Kauf über die Bank ist.",
+      "Wie lange der ETF bereits am Markt ist."
+    ],
+    "korrekt": 1,
+    "erklaerung": "Die Tracking Difference misst, wie weit die Wertentwicklung eines ETFs über einen Zeitraum von der seines Index abweicht. Ursachen sind unter anderem Kosten, Steuern oder die Art der Nachbildung. Je kleiner die Abweichung, desto enger folgt der ETF seinem Index.",
+    "kategorie": "ETFs"
+  },
+  {
+    "id": "quiz-13",
+    "frage": "Was ist ein Investmentfonds?",
+    "optionen": [
+      "Eine einzelne Aktie, die an mehreren Börsen gehandelt wird.",
+      "Ein staatliches Sparprogramm für den Vermögensaufbau.",
+      "Eine gemeinsame Geldanlage, bei der viele Anleger in einen Korb aus verschiedenen Wertpapieren einzahlen.",
+      "Ein Konto, das ausschließlich für Notfälle gedacht ist."
+    ],
+    "korrekt": 2,
+    "erklaerung": "Bei einem Investmentfonds legen viele Anleger ihr Geld zusammen. Die Fondsgesellschaft kauft davon einen Korb aus Wertpapieren und verwaltet ihn professionell. Du erwirbst Anteile an diesem Korb und beteiligst dich an seinen Erträgen und Wertschwankungen.",
+    "kategorie": "Fonds"
+  },
+  {
+    "id": "quiz-14",
+    "frage": "Was ist der Hauptunterschied zwischen einem aktiv gemanagten Fonds und einem ETF?",
+    "optionen": [
+      "Ein aktiver Fonds versucht, den Index zu übertreffen; ein ETF bildet ihn nach.",
+      "Ein aktiver Fonds ist immer risikofrei; ein ETF ist es nie.",
+      "Ein ETF wird nur einmal im Jahr gehandelt; ein aktiver Fonds täglich.",
+      "Ein aktiver Fonds gehört immer einer Bank; ein ETF immer dem Staat."
+    ],
+    "korrekt": 0,
+    "erklaerung": "Ein aktiver Fonds wird von einem Management gesteuert, das mithilfe eigener Analysen versucht, besser abzuschneiden als der Markt. Ein ETF ist dagegen passiv und bildet einen Index nach, ohne einzelne Aktien auszuwählen. Aktive Fonds sind meist teurer, und ob sie den Index übertreffen, ist nicht garantiert.",
+    "kategorie": "Fonds"
+  },
+  {
+    "id": "quiz-15",
+    "frage": "Was ist ein Ausgabeaufschlag?",
+    "optionen": [
+      "Die jährliche Verwaltungsgebühr eines Fonds.",
+      "Die Steuer, die beim Verkauf von Fondsanteilen anfällt.",
+      "Ein Aufschlag, den du beim Kauf eines Fonds über die Bank zusätzlich zahlen kannst.",
+      "Der Betrag, den der Fonds für jede Aktie im Index ausgibt."
+    ],
+    "korrekt": 2,
+    "erklaerung": "Der Ausgabeaufschlag ist ein einmaliger Aufschlag beim Kauf von Fondsanteilen, der vor allem bei aktiv verwalteten Fonds über die Bank anfällt. Von deinem Anlagebetrag gelangt dadurch weniger in den Fonds. Bei ETFs, die du an der Börse kaufst, fällt normalerweise kein Ausgabeaufschlag an, dafür können Ordergebühren anfallen.",
+    "kategorie": "Fonds"
+  },
+  {
+    "id": "quiz-16",
+    "frage": "Ein Fonds erwirtschaftet vor Kosten 6 Prozent pro Jahr. Wie viel bleibt ungefähr übrig, wenn jährlich 2 Prozent Kosten anfallen?",
+    "optionen": [
+      "Etwa 8 Prozent pro Jahr.",
+      "Etwa 6 Prozent pro Jahr, weil Kosten erst beim Verkauf fällig werden.",
+      "Etwa 2 Prozent pro Jahr.",
+      "Etwa 4 Prozent pro Jahr."
+    ],
+    "korrekt": 3,
+    "erklaerung": "Kosten werden dem Fondsvermögen entnommen, bevor die Rendite bei dir ankommt. Aus 6 Prozent vor Kosten werden bei 2 Prozent jährlichen Kosten ungefähr 4 Prozent, die für dich übrig bleiben. Über viele Jahre kann dieser Unterschied durch den Zinseszinseffekt deutlich wachsen.",
+    "kategorie": "Fonds"
+  },
+  {
+    "id": "quiz-17",
+    "frage": "Zwei Fonds haben über fünf Jahre im Schnitt dieselbe Rendite erzielt. Fonds A schwankte dabei stark, Fonds B kaum. Wie lässt sich das beschreiben?",
+    "optionen": [
+      "Fonds A ist automatisch sicherer, weil er sich stärker bewegt hat.",
+      "Fonds A hatte eine höhere Volatilität – sein Weg war mit größeren Aufs und Abs verbunden.",
+      "Fonds B hatte eine höhere Volatilität, weil er sich weniger bewegt hat.",
+      "Beide Fonds haben zwangsläufig die gleiche Volatilität, weil die Durchschnittsrendite gleich ist."
+    ],
+    "korrekt": 1,
+    "erklaerung": "Volatilität beschreibt, wie stark der Wert eines Investments um seinen Durchschnitt schwankt. Eine gleiche Durchschnittsrendite bedeutet nicht, dass der Weg dorthin gleich war: Fonds A hat größere Aufs und Abs erlebt. Wer stärkere Schwankungen aushalten kann, ohne panisch zu verkaufen, kommt mit solchen Investments oft besser zurecht.",
+    "kategorie": "Risiko & Diversifikation"
+  },
+  {
+    "id": "quiz-18",
+    "frage": "Was bedeutet Diversifikation bei der Geldanlage?",
+    "optionen": [
+      "Das gesamte Geld in eine besonders vielversprechende Aktie zu stecken.",
+      "Die Erträge regelmäßig vollständig zu entnehmen, statt sie anzulegen.",
+      "Das Risiko auf viele verschiedene Anlagen, Branchen und Regionen zu verteilen.",
+      "Nur bei einer einzigen Bank anzulegen."
+    ],
+    "korrekt": 2,
+    "erklaerung": "Wenn ein Unternehmen oder eine Branche schwächelt, fällt das bei breiter Streuung weniger stark ins Gewicht. Deshalb gelten breit gestreute Welt-ETFs als eine Möglichkeit, das Risiko zu verteilen. Eine Garantie gegen Verluste ist Diversifikation allerdings nicht.",
+    "kategorie": "Risiko & Diversifikation"
+  },
+  {
+    "id": "quiz-19",
+    "frage": "Wofür ist ein Notgroschen gedacht?",
+    "optionen": [
+      "Als feste Absicherung gegen Kursverluste an der Börse.",
+      "Für unerwartete Ausgaben, damit du nicht im ungünstigen Moment deine Geldanlage verkaufen musst.",
+      "Nur für geplante Urlaubsreisen.",
+      "Für den Kauf besonders riskanter Wertpapiere."
+    ],
+    "korrekt": 1,
+    "erklaerung": "Der Notgroschen ist ein Puffer für unerwartete Ausgaben wie eine kaputte Waschmaschine oder eine Reparatur. Er liegt am besten dort, wo du schnell und ohne Kursrisiko an ihn herankommst, etwa auf einem Tagesgeldkonto. So musst du deine langfristige Geldanlage nicht in einem ungünstigen Moment verkaufen.",
+    "kategorie": "Risiko & Diversifikation"
+  },
+  {
+    "id": "quiz-20",
+    "frage": "Was gilt für den Anlagehorizont bei einer Aktienanlage?",
+    "optionen": [
+      "Je länger du investiert bleiben kannst, desto mehr Zeit hast du, kurzfristige Kursschwankungen abzuwarten.",
+      "Aktien eignen sich nur für Anlagen unter drei Monaten.",
+      "Verluste werden nach spätestens einem Jahr automatisch erstattet.",
+      "Der Anlagehorizont spielt keine Rolle, weil Aktienkurse nur steigen."
+    ],
+    "korrekt": 0,
+    "erklaerung": "Aktienkurse können kurzfristig stark schwanken. Je länger du investiert bleiben kannst, desto mehr Zeit hast du, einen zwischenzeitlichen Rückgang abzuwarten. Geld, das du in den nächsten Jahren brauchst, sollte deshalb nicht in schwankungsanfälligen Anlagen stecken.",
+    "kategorie": "Risiko & Diversifikation"
+  }
+]

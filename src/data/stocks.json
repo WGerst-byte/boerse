@@ -1,0 +1,52 @@
+[
+  {
+    "id": "sap",
+    "name": "SAP SE",
+    "ticker": "SAP",
+    "isin": "DE0007164600",
+    "wkn": "716460",
+    "sektor": "Software",
+    "land": "Deutschland",
+    "waehrung": "EUR"
+  },
+  {
+    "id": "siemens",
+    "name": "Siemens AG",
+    "ticker": "SIE",
+    "isin": "DE0007236101",
+    "wkn": "723610",
+    "sektor": "Industrie",
+    "land": "Deutschland",
+    "waehrung": "EUR"
+  },
+  {
+    "id": "allianz",
+    "name": "Allianz SE",
+    "ticker": "ALV",
+    "isin": "DE0008404005",
+    "wkn": "840400",
+    "sektor": "Versicherungen",
+    "land": "Deutschland",
+    "waehrung": "EUR"
+  },
+  {
+    "id": "basf",
+    "name": "BASF SE",
+    "ticker": "BAS",
+    "isin": "DE000BASF111",
+    "wkn": "BASF11",
+    "sektor": "Chemie",
+    "land": "Deutschland",
+    "waehrung": "EUR"
+  },
+  {
+    "id": "deutsche-telekom",
+    "name": "Deutsche Telekom AG",
+    "ticker": "DTE",
+    "isin": "DE0005557508",
+    "wkn": "555750",
+    "sektor": "Telekommunikation",
+    "land": "Deutschland",
+    "waehrung": "EUR"
+  }
+]
