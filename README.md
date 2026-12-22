@@ -6,6 +6,7 @@
 ![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A520.19%20%C2%B7%2022%20LTS-339933?logo=nodedotjs&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-14.2-000000?logo=nextdotjs&logoColor=white)
 [![CI](https://github.com/WGerst-byte/boerse/actions/workflows/ci.yml/badge.svg)](https://github.com/WGerst-byte/boerse/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/WGerst-byte/boerse?display_name=tag&sort=semver)](https://github.com/WGerst-byte/boerse/releases/tag/v1.0.0)
 
 **Finanzwissen, das Schritt für Schritt trägt.**
 
@@ -281,7 +282,7 @@ Das Repository ist für eine Veröffentlichung auf GitHub vorbereitet:
 - **CI:** [`.github/workflows/ci.yml`](.github/workflows/ci.yml) führt auf Ubuntu mit Node 22 LTS Lint, Typprüfung, 67 Unit-Tests, Production-Build, Playwright-Installation und die 15 E2E-Tests aus; der Playwright-Report wird als Artifact hochgeladen. Der Workflow läuft bei Push/PR gegen `main` und manuell. Der erste Lauf auf `main` war erfolgreich; der Status-Badge ist oben eingebunden.
 - **Automatische Updates:** [`.github/dependabot.yml`](.github/dependabot.yml) schlägt monatlich gebündelte npm-Minor-/Patch-Updates und GitHub-Actions-Updates vor; Major-Sprünge des festgelegten Stacks werden bewusst nicht automatisch als PR erzeugt.
 - **Community:** [CONTRIBUTING.md](CONTRIBUTING.md) (Setup, Qualitätsregeln, Finanzethik, PR-Workflow), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), [SECURITY.md](SECURITY.md) (vertrauliche Meldung, Geltungsbereich, bekannte Abhängigkeits-Advisories), Bug-/Feature-Formulare unter `.github/ISSUE_TEMPLATE/` und ein Pull-Request-Template.
-- **Veröffentlichung & Deployment:** Das Repository ist öffentlich unter [WGerst-byte/boerse](https://github.com/WGerst-byte/boerse) verfügbar. Der Leitfaden [docs/GITHUB_VEROEFFENTLICHUNG.md](docs/GITHUB_VEROEFFENTLICHUNG.md) beschreibt die noch offenen Einstellungen (Release `v1.0.0`, Branch-Schutz, Security-Einstellungen, Social Preview) sowie das Vercel-Deployment (ohne Umgebungsvariablen).
+- **Veröffentlichung & Deployment:** Das Repository ist öffentlich unter [WGerst-byte/boerse](https://github.com/WGerst-byte/boerse) verfügbar. Release [`v1.0.0`](https://github.com/WGerst-byte/boerse/releases/tag/v1.0.0) ist veröffentlicht; `main` ist per Branch-Protection-Regel geschützt und Private Vulnerability Reporting ist aktiviert. Der Leitfaden [docs/GITHUB_VEROEFFENTLICHUNG.md](docs/GITHUB_VEROEFFENTLICHUNG.md) dokumentiert die Einrichtung und die noch optionalen Schritte (Vercel-Deployment, Umgang mit Dependabot-PRs, optionale Umbenennung).
 - **Lizenz:** Der Code und die selbst erstellten Inhalte stehen unter der [MIT-Lizenz](LICENSE). Marken und Produktnamen Dritter sind davon ausgenommen (siehe oben).
 - **Sicherheitsstatus:** Bitte vor einem öffentlichen Produktivbetrieb die Hinweise in [SECURITY.md](SECURITY.md) beachten. Das Projekt ist als Bildungsangebot, Portfolio-Demo und lokal betriebene App geeignet; es ist keine Anlageberatung.
 

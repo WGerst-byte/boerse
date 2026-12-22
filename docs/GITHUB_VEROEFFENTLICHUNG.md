@@ -10,12 +10,18 @@
 | Erster CI-Lauf auf `main` | ✅ erfolgreich – [Lauf #51169780081](https://github.com/WGerst-byte/boerse/actions/runs/51169780081) |
 | CI-Badge in README | ✅ eingebunden |
 | GitHub Pages | bewusst **nicht** aktiviert (die App ist kein statischer Export) |
-| Tag/Release `v1.0.0` | lokal vorhanden; GitHub-Release noch anzulegen (Schritt 2) |
-| About / Topics / Social Preview | noch einzurichten (Schritt 3) |
-| Branch-Schutz / Security-Optionen | empfohlen, noch einzurichten (Schritte 4–5) |
+| Tag/Release `v1.0.0` | ✅ [Release veröffentlicht](https://github.com/WGerst-byte/boerse/releases/tag/v1.0.0); Tag zeigt auf `6f64174` |
+| About / Topics / Social Preview | ✅ Beschreibung, 10 Topics und eigenes Vorschaubild aktiv |
+| Branch-Schutz | ✅ Regel für `main` aktiv (`protected: true`) |
+| Security-Optionen | ✅ Private Vulnerability Reporting aktiviert; Dependabot alerts/security updates aktiv |
 | Vercel-Deployment | optional (Schritt 6) |
 
 **Hinweis zur Entstehung:** Beim ersten Veröffentlichungsversuch wurde versehentlich das leere Ersatz-Repository als `boerse` veröffentlicht. Der vollständige Stand wurde danach lokal mit dem Initial-Commit des Online-Repositories zusammengeführt (Merge-Commit `28c3b5d`) und per normalem Push – **ohne Force-Push** – übertragen. Der alte leere Ordner liegt als Backup unter `C:\Users\Walter\Downloads\boerse-leer-backup`.
+
+> **Hinweis:** Die Schritte 1–5 sind bereits durchgeführt und bleiben hier als
+> Referenz bzw. für eine spätere Wiederholung dokumentiert. Aktuell optional
+> sind nur noch das Vercel-Deployment (Schritt 6) und der Umgang mit den
+> Dependabot-PRs.
 
 ## 1. Doku-Update hochladen
 
@@ -27,7 +33,7 @@ Nach diesem Doku-Update gibt es lokal einen weiteren Commit (README mit CI-Badge
 
 Kontrolle: Auf [github.com/WGerst-byte/boerse](https://github.com/WGerst-byte/boerse) steht im README oben jetzt der CI-Badge.
 
-## 2. Release `v1.0.0` anlegen
+## 2. Release `v1.0.0` anlegen – ✅ erledigt
 
 Der lokale Tag `v1.0.0` zeigt auf den finalen Doku-Commit. Der Online-Tag wird beim Anlegen des Releases erzeugt.
 
@@ -54,7 +60,7 @@ Der lokale Tag `v1.0.0` zeigt auf den finalen Doku-Commit. Der Online-Tag wird b
 
 > Bitte Schritt 2 erst ausführen, **nachdem** der Doku-Commit aus Schritt 1 gepusht wurde – sonst zeigt der Tag auf einen älteren Stand.
 
-## 3. About-Bereich und Social Preview
+## 3. About-Bereich und Social Preview – ✅ erledigt
 
 ### Beschreibung und Themen
 
@@ -78,7 +84,7 @@ Der lokale Tag `v1.0.0` zeigt auf den finalen Doku-Commit. Der Online-Tag wird b
 3. Die Datei `C:\Users\Walter\Downloads\Boerse\docs\github-social-preview.png` hochladen.
 4. **Save** klicken.
 
-## 4. Branch-Schutz für `main` (empfohlen)
+## 4. Branch-Schutz für `main` – ✅ erledigt
 
 1. Repository → **Settings** → links **Branches**.
 2. Bei **Branch protection rules** auf **Add branch protection rule** (bzw. **Add classic branch protection rule**) klicken.
@@ -90,7 +96,7 @@ Der lokale Tag `v1.0.0` zeigt auf den finalen Doku-Commit. Der Online-Tag wird b
    - **Do not allow deletions** aktivieren.
 5. **Create** / **Save changes** klicken.
 
-## 5. Security-Optionen
+## 5. Security-Optionen – ✅ erledigt
 
 1. Repository → **Settings** → **Security and quality**.
 2. **Private vulnerability reporting** aktivieren (falls dort vorhanden; alternativ unter **Advanced Security** / **Code security**).

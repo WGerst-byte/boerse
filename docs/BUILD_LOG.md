@@ -130,8 +130,16 @@ Stand und die noch offenen Einstellungen stehen im Leitfaden
 - **Dependabot:** aktiv; vier PRs (GitHub-Actions-Gruppe sowie je ein
   Major-Update für `lucide-react`, `tailwind-merge` und `@types/node`) wurden
   angelegt; die CI-Läufe dazu waren ebenfalls erfolgreich.
-- **Tag/Release:** `v1.0.0` ist lokal vorhanden; das GitHub-Release wird nach
-  dem Doku-Push über die Weboberfläche angelegt (siehe Leitfaden).
-- **Social Preview & Branch-Schutz:** vorbereitet; die Datei
-  `docs/github-social-preview.png` wird in den Repository-Einstellungen
-  hochgeladen. Die empfohlenen Einstellungen stehen im Leitfaden.
+- **Doku-Commit & CI:** Der Doku-Commit `6f64174` (CI-Badge, echte
+  Repository-URLs, Metadaten) wurde gepusht; [CI-Lauf #51172897790](https://github.com/WGerst-byte/boerse/actions/runs/51172897790)
+  war erfolgreich.
+- **Tag/Release:** GitHub-Release [`v1.0.0`](https://github.com/WGerst-byte/boerse/releases/tag/v1.0.0)
+  („Finanzpfad v1.0.0 – MVP“) ist veröffentlicht; der Tag zeigt auf `6f64174`.
+- **About & Social Preview:** Beschreibung und 10 Topics gesetzt; das eigene
+  Social-Preview-Bild (`docs/github-social-preview.png`) ist aktiv.
+- **Branch-Schutz & Security:** Branch-Protection-Regel für `main` aktiv
+  (`protected: true`); Private Vulnerability Reporting aktiviert; Dependabot
+  alerts/security updates aktiv (vier PRs offen, CI jeweils grün).
+- **Noch optional:** Vercel-Deployment, Umgang mit den Dependabot-PRs und
+  optionale Umbenennung des Repositories. Die Anleitung dazu steht im
+  Leitfaden.
