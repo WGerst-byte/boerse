@@ -3,6 +3,18 @@
   "version": "1.0.0",
   "private": true,
   "description": "Finanzpfad – deutschsprachige Web-App zur Finanzbildung für Anfänger",
+  "license": "MIT",
+  "author": "Finanzpfad contributors",
+  "keywords": [
+    "finanzbildung",
+    "finanzwissen",
+    "etf",
+    "aktien",
+    "boerse",
+    "nextjs",
+    "typescript",
+    "tailwindcss"
+  ],
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -33,7 +45,7 @@
     "zustand": "^5.0.2"
   },
   "devDependencies": {
-    "@playwright/test": "1.49.1",
+    "@playwright/test": "1.66.1",
     "@types/node": "^20.17.10",
     "@types/react": "^18.3.18",
     "@types/react-dom": "^18.3.5",
@@ -46,6 +58,7 @@
     "typescript": "^5.7.2"
   },
   "engines": {
-    "node": ">=18.17.0"
+    "node": ">=20.19.0",
+    "npm": ">=10"
   }
 }

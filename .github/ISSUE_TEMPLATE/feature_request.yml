@@ -1,0 +1,61 @@
+name: Feature vorschlagen
+description: Eine Idee für ein neues Feature oder eine Verbesserung.
+title: "[Feature] "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für deinen Vorschlag! Finanzpfad ist ein Bildungsangebot – keine Anlageberatung. Bitte beschreibe den Nutzen für Anfänger:innen.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Welches Problem soll gelöst werden?
+      description: Was ist heute schwierig oder fehlt?
+    validations:
+      required: true
+
+  - type: textarea
+    id: loesung
+    attributes:
+      label: Dein Vorschlag
+      description: Wie könnte eine gute Lösung aussehen?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: bereich
+    attributes:
+      label: Betroffener Bereich
+      options:
+        - Onboarding
+        - Dashboard
+        - Lernbereich
+        - ETF-Vergleich
+        - Finanzlexikon
+        - Suche
+        - Quiz
+        - Watchlist
+        - Profil & Einstellungen
+        - Barrierefreiheit / Design
+        - Technik / Dokumentation
+        - Neuer Bereich (Phase 2)
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternativen
+    attributes:
+      label: Alternativen oder Bedenken
+      description: Gibt es einfachere Wege, Risiken oder bewusst ausgeschlossene Funktionen?
+
+  - type: checkboxes
+    id: beitrag
+    attributes:
+      label: Mitarbeit
+      options:
+        - label: Ich wäre bereit, bei einem Pull Request mitzuwirken.
+          required: false
+

@@ -1,7 +1,7 @@
 # QA-Abschlussbericht – Finanzpfad MVP
 
 **Prüfstand:** finaler Stand nach Schritt 12, Dezember 2026
-**Umgebung:** Windows, Node.js 20.18.3, npm 10.8.2, Next.js 14.2.35, React 18.3.1, TypeScript 5.9.3, Playwright 1.49.1 mit Chromium 131 (headless)
+**Umgebung:** Windows; Erstlauf mit Node.js 20.18.3/npm 10.8.2, finale CI-Paritätsprüfung mit **Node.js 22.24.0/npm 10.9.9**; Next.js 14.2.35, React 18.3.1, TypeScript 5.9.3, **Playwright 1.66.1 mit Chromium 161.0.8219.4** (headless)
 **Daten:** 15 illustrative ETFs, 30 Lexikon-Begriffe, 5 Module mit 15 Lektionen, 20 Quizfragen, 5 Aktien (nur Phase 2). Keine echten Marktdaten.
 
 ## 1. Automatisierte Prüfungen
@@ -16,6 +16,8 @@
 | Mobiles Audit hell (12 Kernrouten, 375 × 812) | Playwright-Zusatzskript | ✅ 0 horizontales Überlaufen, 0 sichtbare Touch-Ziele < 44 px |
 | Mobiles Audit dunkel (10 befüllte Zustände, 375 × 812) | Playwright-Zusatzskript | ✅ 0 Overflow, 0 Touch-Ziele < 44 px; `html.dark` aktiv |
 | Browser-Konsole/Seitenfehler | Playwright-Zusatzskript | ✅ 0 `pageerror`/Console-Errors auf den Kernrouten (Stand finaler Build) |
+
+**CI-Paritätslauf (Node 22.24.0, Playwright 1.66.1):** Lint, Typecheck, 67/67 Unit-Tests, Build (63/63 Seiten) und 15/15 E2E-Tests erneut grün. Der CI-Workflow selbst ist mit actionlint 1.7.12 validiert; der erste GitHub-Actions-Lauf erfolgt nach dem Push.
 
 ### Testumfang nach Dateien
 
@@ -118,7 +120,7 @@
 
 ## 3. Bewusste Grenzen der Prüfung
 
-- E2E läuft in Chromium (Playwright 1.49.1); Firefox/WebKit sind nicht eingerichtet. Edge wurde zusätzlich für manuelle Screenshots genutzt (gleiche Chromium-Engine).
+- E2E läuft in Chromium 161 (Playwright 1.66.1); Firefox/WebKit sind nicht eingerichtet. Edge wurde zusätzlich für manuelle Screenshots genutzt (gleiche Chromium-Engine).
 - Ein vollständiger Screenreader-Test (NVDA/VoiceOver) und ein externes WCAG-Audit wurden nicht durchgeführt; geprüft wurden Semantik, Fokus, ARIA-Zustände, Kontraste über Tokens und Touch-Ziele.
 - „Keine Fachbegriffe ohne Erklärung“ ist eine inhaltliche Qualitätsprüfung; sie wurde durch sichtbare Legenden, Abkürzungsblöcke, Begriffsboxen und manuelle Durchsicht belegt, nicht durch einen vollständig formalen Terminologie-Test.
 - Die Beispieldaten sind fiktiv/illustrativ. Es wurden keine echten Marktdaten oder Anbieter-APIs abgefragt.

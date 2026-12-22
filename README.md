@@ -1,4 +1,10 @@
+![Finanzpfad – Finanzwissen, das Schritt für Schritt trägt.](docs/github-social-preview.png)
+
 # Finanzpfad
+
+[![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-2563EB.svg)](LICENSE)
+![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A520.19%20%C2%B7%2022%20LTS-339933?logo=nodedotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-14.2-000000?logo=nextdotjs&logoColor=white)
 
 **Finanzwissen, das Schritt für Schritt trägt.**
 
@@ -17,7 +23,8 @@ Finanzpfad ist eine deutschsprachige Web-App zur Finanzbildung für Anfänger:in
 7. [Tests & Qualitätssicherung](#tests--qualitätssicherung)
 8. [Bewusst nicht gebaut (Phase 2)](#bewusst-nicht-gebaut-phase-2)
 9. [Bekannte Limitierungen & nächste Schritte](#bekannte-limitierungen--nächste-schritte)
-10. [Entwicklungsverlauf](#entwicklungsverlauf)
+10. [GitHub, Beitragen & Lizenz](#github-beitragen--lizenz)
+11. [Entwicklungsverlauf](#entwicklungsverlauf)
 
 ## Features
 
@@ -51,10 +58,11 @@ Zusätzlich: responsives App-Shell mit Sidebar (≥ 768 px) und Bottom-Navigatio
 
 ## Schnellstart
 
-Voraussetzungen: **Node.js ≥ 20** und **npm ≥ 10**.
+Voraussetzungen: **Node.js ≥ 20.19** (empfohlen und in der CI getestet: **22 LTS**, gepinnt auf `22.24.0` in `.nvmrc`) und **npm ≥ 10**.
 
 ```bash
-npm install
+nvm use            # optional; .nvmrc pinnt Node 22.24.0
+npm ci
 npm run dev
 ```
 
@@ -73,7 +81,7 @@ npm run verify      # lint + typecheck + tests
 
 ```bash
 npm run build
-npx playwright install chromium
+npx playwright install chromium   # einmalig; Playwright 1.66.1
 npm run test:e2e
 ```
 
@@ -138,6 +146,7 @@ e2e/                           # Playwright-Akzeptanztests
 
 - **Alle Inhalte sind illustrative Beispieldaten** (Stand: Dezember 2026), keine echten Marktdaten oder Kurse. Das wird an mehreren Stellen in der UI und im Footer transparent gemacht.
 - **ETF-Daten:** 15 Produkte (10 Aktien-ETFs, 5 Anleihen-ETFs), alle physisch replizierend; genau zwei nachhaltige Produkte (MSCI World SRI, € Green Bond); alle fünf Anleihen-ETFs haben Risikostufe ≤ 2. Das ermöglicht ein konsistentes Top-5 auch für das niedrige Risikoprofil.
+- **Marken & Produktnamen:** Die genannten ETF-Bezeichnungen, ISINs und Anbieter sind Beispiele; Marken und Produktnamen gehören den jeweiligen Anbietern. Die Nennung ist rein illustrativ und stellt keine Empfehlung oder Partnerschaft dar.
 - **Renditen:** `rendite_5j_pa` ist die historische Wertentwicklung pro Jahr über fünf Jahre. Sie wird immer als historischer Wert und nie als Prognose bezeichnet.
 - **Tracking-Differenz:** positive Abweichung zum Index in Prozentpunkten pro Jahr; je kleiner, desto näher am Index.
 - **Mini-Quizze:** je Lektion eine Frage mit vier Optionen und Erklärung. Die korrekten Antworten sind über die Daten definiert; die Oberfläche verrät sie nicht vor der Auswahl.
@@ -201,7 +210,7 @@ Letzter vollständiger Lauf auf dem finalen Build:
 | ESLint | `npm run lint` | ✅ „No ESLint warnings or errors“ |
 | TypeScript strict | `npm run typecheck` | ✅ keine Fehler |
 | Unit-, Daten-, Empfehlungs-, Such-, Lern-, Vergleichs- & Quizlogik | `npm test` | ✅ **67/67** Tests |
-| Browser-Akzeptanz (Playwright/Chromium 131, Production-Server) | `npm run test:e2e` | ✅ **15/15** Tests, 0 Retries |
+| Browser-Akzeptanz (Playwright 1.66.1 / Chromium 161, Production-Server) | `npm run test:e2e` | ✅ **15/15** Tests, 0 Retries |
 | Mobiles Audit (375 × 812) | Playwright-Zusatzskript | ✅ 12 Kernrouten hell + 10 befüllte Zustände dunkel: 0 Overflow, 0 Touch-Ziele < 44 px |
 | Visuelle Prüfung | Screenshots | ✅ Desktop 1440 px & Mobile 375 px, hell & dunkel; alle Kernseiten gesichtet |
 
@@ -258,9 +267,21 @@ Die folgenden Themen sind bewusst **nicht** implementiert und im Code als `TODO 
 - **Sprache:** nur Deutsch; keine Internationalisierung.
 - **Barrierefreiheit:** Semantic HTML, Fokusringe, 44-px-Ziele, Kontraste über Tokens und `aria`-Attribute wurden umgesetzt und automatisiert geprüft. Ein vollständiger Screenreader-Test und externes WCAG-Audit stehen noch aus.
 - **E2E-Tests:** decken die Akzeptanzkriterien im Chromium/Edge-Browser ab; weitere Browser (Firefox, Safari/WebKit) sind nicht eingerichtet.
+- **Abhängigkeiten / Sicherheit:** Next.js 14.2.35 ist die letzte 14.x-Version; `npm audit` meldet weiterhin Advisories für Next.js 14 und das Dev-Tooling. Playwright wurde auf 1.66.1 aktualisiert. Vor einem öffentlichen Produktivbetrieb mit fremden Nutzer:innen wird ein Upgrade auf eine unterstützte Next.js-Major-Version empfohlen; Details und Kompensationen stehen in [SECURITY.md](SECURITY.md).
 - **„Einzelaktien“:** Das Ziel ist wählbar, aber Aktienanalyse ist bewusst Phase 2. Die App erklärt diesen Umstand im Onboarding und in der Empfehlungslogik.
 - **Weiterentwicklung:** fachliche Prüfung der Inhalte durch Finanzpädagog:innen, Usability-Tests mit Anfänger:innen, Ausbau der Lernpfade und ein Aktienmodul.
 
+## GitHub, Beitragen & Lizenz
+
+Das Repository ist für eine Veröffentlichung auf GitHub vorbereitet:
+
+- **CI:** [`.github/workflows/ci.yml`](.github/workflows/ci.yml) führt auf Ubuntu mit Node 22 LTS Lint, Typprüfung, 67 Unit-Tests, Production-Build, Playwright-Installation und die 15 E2E-Tests aus; der Playwright-Report wird als Artifact hochgeladen. Der Workflow läuft bei Push/PR gegen `main` und manuell. Den Status-Badge kannst du nach dem ersten Push ergänzen – die fertige Zeile steht im [Veröffentlichungsleitfaden](docs/GITHUB_VEROEFFENTLICHUNG.md).
+- **Automatische Updates:** [`.github/dependabot.yml`](.github/dependabot.yml) schlägt monatlich gebündelte npm-Minor-/Patch-Updates und GitHub-Actions-Updates vor; Major-Sprünge des festgelegten Stacks werden bewusst nicht automatisch als PR erzeugt.
+- **Community:** [CONTRIBUTING.md](CONTRIBUTING.md) (Setup, Qualitätsregeln, Finanzethik, PR-Workflow), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), [SECURITY.md](SECURITY.md) (vertrauliche Meldung, Geltungsbereich, bekannte Abhängigkeits-Advisories), Bug-/Feature-Formulare unter `.github/ISSUE_TEMPLATE/` und ein Pull-Request-Template.
+- **Veröffentlichung & Deployment:** Der Leitfaden [docs/GITHUB_VEROEFFENTLICHUNG.md](docs/GITHUB_VEROEFFENTLICHUNG.md) beschreibt Repo-Anlage, Remote/Push, Branch-Schutz, Security-Einstellungen, Release `v1.0.0`, Social Preview und Vercel-Deployment (ohne Umgebungsvariablen). Ein Remote ist bewusst noch nicht gesetzt.
+- **Lizenz:** Der Code und die selbst erstellten Inhalte stehen unter der [MIT-Lizenz](LICENSE). Marken und Produktnamen Dritter sind davon ausgenommen (siehe oben).
+- **Sicherheitsstatus:** Bitte vor einem öffentlichen Produktivbetrieb die Hinweise in [SECURITY.md](SECURITY.md) beachten. Das Projekt ist als Bildungsangebot, Portfolio-Demo und lokal betriebene App geeignet; es ist keine Anlageberatung.
+
 ## Entwicklungsverlauf
 
-Die Entwicklung erfolgte in kleinen, thematisch getrennten Commits. Der vollständige Verlauf inklusive Build-Prüfungen steht in [`docs/BUILD_LOG.md`](docs/BUILD_LOG.md). Die Feature-Teams arbeiteten in isolierten Git-Worktrees; die Integration erfolgte schrittweise per Cherry-Pick mit anschließendem Build. Die zwölf Lieferstufen sind vollständig umgesetzt; Profil/Einstellungen (Bereich 9) kamen als eigener Commit `5f7dcd5` hinzu, QA-Infrastruktur und Fehlerseiten als `f390f11`. Der finale QA-Commit dokumentiert Tests, fachliche Klarstellungen und Screenshots.
+Die Entwicklung erfolgte in kleinen, thematisch getrennten Commits. Der vollständige Verlauf inklusive Build-Prüfungen steht in [`docs/BUILD_LOG.md`](docs/BUILD_LOG.md). Die Feature-Teams arbeiteten in isolierten Git-Worktrees; die Integration erfolgte schrittweise per Cherry-Pick mit anschließendem Build. Die zwölf Lieferstufen sind vollständig umgesetzt; Profil/Einstellungen (Bereich 9) kamen als eigener Commit `5f7dcd5` hinzu, QA-Infrastruktur und Fehlerseiten als `f390f11`. Der finale QA-Commit `e7aff02` dokumentiert Tests, fachliche Klarstellungen und Screenshots. Der anschließende Repository-Vorbereitungscommit ergänzt CI, Community-Dateien, Lizenz, Social Preview und aktualisiert Playwright; Details stehen im [Build-Protokoll](docs/BUILD_LOG.md).

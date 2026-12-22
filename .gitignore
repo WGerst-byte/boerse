@@ -1,6 +1,11 @@
 # dependencies
 node_modules/
 
+# environment
+.env
+.env.*
+!.env.example
+
 # next.js
 .next/
 out/
@@ -12,9 +17,13 @@ out/
 playwright-report/
 test-results/
 blob-report/
+coverage/
 
 # misc
 .DS_Store
 Thumbs.db
 *.tsbuildinfo
-.env*.local
+.eslintcache
+.idea/
+.vscode/
+.vercel/

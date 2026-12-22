@@ -9,7 +9,7 @@ gebaut.
 
 ## Umgebung
 
-- Windows, Node.js 20.18.3, npm 10.8.2 (portabel unter `.tools/`, nicht versioniert)
+- Windows; Entwicklung ursprünglich mit Node.js 20.18.3/npm 10.8.2; finale CI-Paritätsprüfung mit **Node.js 22.24.0/npm 10.9.9** (portable Runtimes unter `.tools/`, nicht versioniert)
 - Git 2.56.1 (MinGit, portabel unter `.tools/`, nicht versioniert)
 - Next.js 14.2.35, React 18.3.1, TypeScript 5.9.3, Tailwind CSS 3.4.19
 - Datenstand der Beispieldaten: Dezember 2026; alle Werte illustrativ
@@ -24,13 +24,13 @@ gebaut.
 | 4 | Onboarding (6 Schritte) + Empfehlungslogik | `3dbb7cd` | ✅ | 20/20 Tests (Empfehlungen) grün |
 | 5 | Personalisiertes Dashboard | `36b1a0d` | ✅ | Top-5, Profilzusammenfassung, Methodenerklärung, Suche |
 | 5b | Profil & Einstellungen (Bereich 9) | `5f7dcd5` | ✅ | Profil-Reset, Theme-Auswahl, lokale Datenverwaltung |
-| 6 | Lernbereich + persistenter Fortschritt | `a8ea2ed` | ✅ | Cherry-Pick aus `feature/lernen-lexikon-quiz` (`642dbb8`); 13 Seiten zum Integrationszeitpunkt; 15 Lektionen, 5 Module |
-| 7 | ETF-Vergleich + ETF-Detailseite | `722ae66` | ✅ | Cherry-Pick aus `feature/vergleich-watchlist` (`3a96b77`); 15 Detailseiten, 16 Kennzahlen |
-| 8 | Finanzlexikon | `fa4e1b4` | ✅ | Cherry-Pick (`2b348fc`); 30 Detailseiten; enthält den QA-Fix für doppelte Satzpunkte im Quiz-Feedback |
-| 9 | Suche (Fuse.js, Synonyme) | `eaf9791` | ✅ | Cherry-Pick (`1d36a59`); 80 indexierte Inhalte, 19 Synonymgruppen, 15 Tests |
-| 10 | Quiz | `1dddec1` | ✅ | Cherry-Pick (`6841c66`); 20 Fragen, 5 Kategorien, Auswertung, Review |
-| 11 | Watchlist | `b0c1918` | ✅ | Cherry-Pick (`c3108f5`); leer/gefüllt, Reload-Persistenz, Entfernen, Alle-entfernen-Dialog |
-| 12 | QA, E2E, visuelle Prüfung, Doku | `HEAD` (finaler Commit) | ✅ | 63/63 Seiten; 67/67 Unit-Tests; 15/15 E2E; Mobile- und Dark-Mode-Audit; Screenshots; Doku |
+| 6 | Lernbereich + persistenter Fortschritt | `a8ea2ed` | ✅ | Cherry-Pick aus dem Feature-Worktree; 13 Seiten zum Integrationszeitpunkt; 15 Lektionen, 5 Module |
+| 7 | ETF-Vergleich + ETF-Detailseite | `722ae66` | ✅ | Cherry-Pick aus dem Feature-Worktree; 15 Detailseiten, 16 Kennzahlen |
+| 8 | Finanzlexikon | `fa4e1b4` | ✅ | Cherry-Pick; 30 Detailseiten; enthält den QA-Fix für doppelte Satzpunkte im Quiz-Feedback |
+| 9 | Suche (Fuse.js, Synonyme) | `eaf9791` | ✅ | Cherry-Pick; 80 indexierte Inhalte, 19 Synonymgruppen, 15 Tests |
+| 10 | Quiz | `1dddec1` | ✅ | Cherry-Pick; 20 Fragen, 5 Kategorien, Auswertung, Review |
+| 11 | Watchlist | `b0c1918` | ✅ | Cherry-Pick; leer/gefüllt, Reload-Persistenz, Entfernen, Alle-entfernen-Dialog |
+| 12 | QA, E2E, visuelle Prüfung, Doku | `e7aff02` | ✅ | 63/63 Seiten; 67/67 Unit-Tests; 15/15 E2E; Mobile- und Dark-Mode-Audit; Screenshots; Doku |
 
 ## Hinweise zur Nachvollziehbarkeit
 
@@ -55,7 +55,10 @@ Integration in `main` erfolgte per Cherry-Pick in dieser Reihenfolge:
 Tatsächliche Commit-Reihenfolge in `main`: Schritt 6 → Schritt 8 → Schritt 7 →
 Schritt 9 → Schritt 10 → Schritt 11. Jeder Cherry-Pick wurde einzeln gebaut;
 alle sechs Integrations-Builds waren grün. Die inhaltliche Lieferreihenfolge
-(6, 7, 8, 9, 10, 11) ist vollständig abgedeckt.
+(6, 7, 8, 9, 10, 11) ist vollständig abgedeckt. Die ursprünglichen
+Feature-Branches und -Worktrees wurden nach der Integration entfernt; die
+veröffentlichte Historie auf `main` enthält alle Änderungen. Alle in diesem
+Protokoll genannten Commit-Hashes beziehen sich auf `main`.
 
 ## Abschlussprüfung (Schritt 12)
 
@@ -74,3 +77,37 @@ alle sechs Integrations-Builds waren grün. Die inhaltliche Lieferreihenfolge
 Details: [`QA_REPORT.md`](QA_REPORT.md). Der finale QA-Commit enthält die
 zusätzlichen E2E-Tests, die fachlichen Klarstellungen zu Abkürzungen und
 Tabellenüberschriften, die Screenshots sowie diese Dokumentation.
+
+## Repository-Vorbereitung für GitHub
+
+Anschließend wurde das Repository für eine Veröffentlichung auf GitHub
+vorbereitet:
+
+- **Lizenz & Metadaten:** MIT-Lizenz, `license`/`engines`/`keywords` in
+  `package.json`, `.nvmrc` auf Node 22.24.0, `.editorconfig`, `.gitattributes`,
+  `CHANGELOG.md`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`,
+  Issue-Formulare, PR-Template, Dependabot-Konfiguration.
+- **CI:** `.github/workflows/ci.yml` führt auf Ubuntu mit Node 22.24.0
+  `npm ci`, Lint, Typprüfung, 67 Unit-Tests, Build, Playwright-Installation und
+  15 E2E-Tests aus. Der Workflow wurde mit **actionlint 1.7.12** geprüft
+  (0 Befunde); alle YAML-Dateien wurden zusätzlich per PyYAML geparst.
+  Der erste echte Actions-Lauf erfolgt nach dem Push auf GitHub.
+- **Playwright:** von 1.49.1 auf **1.66.1** aktualisiert (behebt eine bekannte
+  Advisory); Chromium 161.0.8219.4 installiert. Alle 15 E2E-Tests laufen mit
+  der neuen Version grün.
+- **CI-Paritätslauf mit Node 22.24.0/npm 10.9.9:** Lint ✅, Typecheck ✅,
+  67/67 Unit-Tests ✅, Build ✅ (63/63 Seiten), 15/15 E2E ✅.
+- **Lockfile:** mit npm 10.9.9 synchronisiert; `npm ci`-Kompatibilität geprüft.
+- **Sicherheitsaudit:** `npm audit --omit=dev` meldet weiterhin Next.js 14 und
+  das darunter gebündelte PostCSS als zwei Einträge (High/Critical). Ein Fix
+  erfordert laut Audit einen Next.js-Major-Sprung und ist wegen der
+  Stack-Vorgabe „Next.js 14“ bewusst nicht Teil dieses Commits. Der Stand ist
+  in `SECURITY.md` dokumentiert; für öffentlichen Produktivbetrieb wird das
+  Upgrade vor dem Deployment empfohlen.
+- **Social Preview:** `docs/github-social-preview.png` (1280 × 640) erzeugt.
+- **Git-Housekeeping:** Feature-Worktrees und -Branches nach der Integration
+  entfernt; `main` ist der einzige Branch; Tag `v1.0.0`.
+
+Die GitHub-Veröffentlichung selbst (Remote, Push, Branch-Schutz, Vercel) ist
+im Leitfaden [`GITHUB_VEROEFFENTLICHUNG.md`](GITHUB_VEROEFFENTLICHUNG.md)
+beschrieben. Ein Remote ist bewusst noch nicht gesetzt.
