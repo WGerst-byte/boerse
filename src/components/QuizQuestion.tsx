@@ -54,6 +54,9 @@ export function QuizQuestion({
   const hatFortschritt =
     frageNummer !== undefined && gesamt !== undefined && gesamt > 0;
   const richtigeOption = optionen[korrekt] ?? "";
+  const richtigeOptionMitSatzende = /[.!?]$/.test(richtigeOption.trim())
+    ? richtigeOption.trim()
+    : `${richtigeOption.trim()}.`;
   const richtigerBuchstabe =
     BUCHSTABEN[korrekt] ?? String(korrekt + 1);
   const zeigtKopf = !istMini && (hatFortschritt || Boolean(kategorie));
@@ -226,7 +229,7 @@ export function QuizQuestion({
                   {istRichtig
                     ? "Du hast die richtige Antwort gewählt."
                     : richtigeOption
-                      ? `Richtig wäre Antwort ${richtigerBuchstabe}: ${richtigeOption}.`
+                      ? `Richtig wäre Antwort ${richtigerBuchstabe}: ${richtigeOptionMitSatzende}`
                       : "Sieh dir die Erklärung noch einmal an."}
                 </p>
               </div>
