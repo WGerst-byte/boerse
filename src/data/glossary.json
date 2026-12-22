@@ -1,0 +1,446 @@
+[
+  {
+    "slug": "aktie",
+    "begriff": "Aktie",
+    "kategorie": "Grundlagen",
+    "kurz": "Eine Aktie ist ein Anteil am Eigentum eines Unternehmens.",
+    "lang": "Wenn du eine Aktie kaufst, gehört dir ein kleiner Teil des Unternehmens, ähnlich wie ein Stück eines großen Kuchens. Als Eigentümerin oder Eigentümer hast du Anspruch auf einen Teil des Gewinns und darfst auf der Hauptversammlung, dem Treffen der Eigentümer, mitbestimmen. Der Kurs der Aktie schwankt mit Angebot und Nachfrage und mit der Lage des Unternehmens. Im schlimmsten Fall kann das Unternehmen zahlungsunfähig werden und dein investiertes Geld ist verloren.",
+    "beispiel": "Du kaufst eine Aktie für 50 Euro und besitzt damit einen kleinen Anteil an einem Unternehmen. Steigt der Kurs auf 60 Euro, beträgt dein Gewinn 10 Euro, fällt er auf 40 Euro, beträgt dein Verlust 10 Euro, jeweils vor Kosten und Steuern.",
+    "verwandt": [
+      "dividende",
+      "marktkapitalisierung",
+      "boerse",
+      "etf"
+    ],
+    "stolperfalle": "Achtung: Eine Aktie ist kein Sparbrief, denn es gibt keine garantierte Rückzahlung und keine feste Verzinsung."
+  },
+  {
+    "slug": "anleihe",
+    "begriff": "Anleihe",
+    "kategorie": "Grundlagen",
+    "kurz": "Eine Anleihe ist ein Wertpapier, mit dem du einem Staat oder einem Unternehmen Geld leihst.",
+    "lang": "Wer eine Anleihe kauft, gibt dem Herausgeber für eine feste Laufzeit einen Kredit und erhält dafür regelmäßige Zinszahlungen, die man Kupon nennt. Am Ende der Laufzeit bekommst du den Betrag zurück, den du ursprünglich geliehen hast, sofern der Schuldner zahlungsfähig bleibt. Wird der Schuldner zahlungsunfähig, droht ein Verlust bis hin zum Totalverlust. Außerdem können Anleihen an Wert verlieren, wenn die Zinsen steigen, denn dann werden ältere, niedriger verzinste Anleihen weniger attraktiv.",
+    "beispiel": "Du leihst dem Staat für zehn Jahre 1000 Euro und erhältst dafür jedes Jahr 25 Euro Zinsen; nach zehn Jahren bekommst du die 1000 Euro zurück, sofern der Staat seine Schulden bedient.",
+    "verwandt": [
+      "rendite",
+      "risiko",
+      "inflation"
+    ],
+    "stolperfalle": "Achtung: Eine Anleihe ist nicht automatisch sicher, denn auch Staaten und Unternehmen können zahlungsunfähig werden."
+  },
+  {
+    "slug": "ausschuettung",
+    "begriff": "Ausschüttung",
+    "kategorie": "ETFs & Fonds",
+    "kurz": "Bei einer Ausschüttung werden Erträge eines Fonds an die Anlegerinnen und Anleger ausgezahlt.",
+    "lang": "Ausschüttende Fonds geben Erträge wie Dividenden oder Zinsen regelmäßig an die Anlegerinnen und Anleger weiter. Das kann einmal im Jahr oder in kürzeren Abständen geschehen. Das Geld landet auf deinem Verrechnungskonto und steht dir zur freien Verfügung. Bei thesaurierenden Fonds dagegen bleiben die Erträge im Fonds und werden automatisch wieder angelegt.",
+    "beispiel": "Ein ausschüttender ETF, also ein börsengehandelter Indexfonds, zahlt einmal im Jahr 1,50 Euro je Anteil aus; bei 50 Anteilen erhältst du 75 Euro auf dein Konto.",
+    "verwandt": [
+      "thesaurierung",
+      "dividende",
+      "fonds",
+      "etf"
+    ],
+    "stolperfalle": "Achtung: Eine Ausschüttung ist kein zusätzliches Geschenk, denn der Wert des Fondsanteils sinkt um den ausgeschütteten Betrag."
+  },
+  {
+    "slug": "bid-ask-spread",
+    "begriff": "Bid-Ask-Spread",
+    "kategorie": "Börse & Handel",
+    "kurz": "Der Bid-Ask-Spread ist die Spanne zwischen dem Preis, zu dem du an der Börse verkaufen kannst, und dem Preis, zu dem du kaufen kannst.",
+    "lang": "An der Börse gibt es zu jedem Wertpapier zwei Preise: den Geldkurs, den Käufer zu zahlen bereit sind, und den etwas höheren Briefkurs, den Verkäufer verlangen. Die Differenz zwischen beiden nennt man Bid-Ask-Spread, auf Deutsch Geld-Brief-Spanne. Kaufst du sofort zum Briefkurs und verkaufst sofort zum Geldkurs, verlierst du die Spanne, noch bevor sich der Kurs überhaupt bewegt. Bei breit gehandelten ETFs, also börsengehandelten Indexfonds, ist die Spanne meist klein, bei selten gehandelten Wertpapieren kann sie deutlich größer sein.",
+    "beispiel": "Steht der Geldkurs bei 100 Euro und der Briefkurs bei 100,10 Euro, kostet dich ein sofortiger Kauf und Verkauf 10 Cent je Anteil, auch wenn sich der Kurs nicht verändert.",
+    "verwandt": [
+      "order",
+      "boerse",
+      "volatilitaet"
+    ],
+    "stolperfalle": "Achtung: Der Spread wird oft übersehen, obwohl er bei jedem Kauf und Verkauf wie eine versteckte Gebühr wirkt."
+  },
+  {
+    "slug": "boerse",
+    "begriff": "Börse",
+    "kategorie": "Börse & Handel",
+    "kurz": "Eine Börse ist ein Marktplatz, an dem Wertpapiere wie Aktien, Anleihen und Fonds gehandelt werden.",
+    "lang": "An der Börse treffen Käufer und Verkäufer aufeinander, heute meist über elektronische Handelssysteme. Die Kurse entstehen aus Angebot und Nachfrage: Ist ein Wertpapier begehrt, steigt oft der Preis, ist es wenig gefragt, sinkt er. Eine Börse selbst verdient kein Geld mit Kursgewinnen, sondern stellt die Regeln und die Technik für den Handel bereit. Für dich ist wichtig, dass Börsenkurse schwanken und dass der Handel an der Börse keine Gewinne garantiert.",
+    "beispiel": "Wenn viele Anlegerinnen und Anleger eine Aktie kaufen wollen, aber nur wenige sie verkaufen möchten, steigt der Kurs meist so lange, bis sich Angebot und Nachfrage wieder treffen.",
+    "verwandt": [
+      "depot",
+      "order",
+      "index",
+      "aktie"
+    ],
+    "stolperfalle": "Achtung: An der Börse wird kein Geld garantiert vermehrt, sondern es werden lediglich Wertpapiere gehandelt."
+  },
+  {
+    "slug": "dax",
+    "begriff": "DAX",
+    "kategorie": "Börse & Handel",
+    "kurz": "Der DAX ist der wichtigste deutsche Aktienindex und umfasst 40 große Unternehmen, die an der Frankfurter Börse gehandelt werden.",
+    "lang": "Der DAX, dessen Abkürzung für Deutscher Aktienindex steht, bündelt die Aktien von 40 großen und stark gehandelten Unternehmen aus Deutschland. Er ist ein Performanceindex, also ein Index, bei dem die Dividenden der enthaltenen Unternehmen rechnerisch wieder angelegt werden. Der Indexstand zeigt also, wie sich dieser Korb insgesamt entwickelt, nicht wie sich eine einzelne Aktie entwickelt. Weil der DAX nur 40 Unternehmen enthält, bildet er den deutschen Aktienmarkt nicht vollständig ab.",
+    "beispiel": "Steigt der DAX von 18000 auf 18500 Punkte, hat der Index rechnerisch um rund 2,8 Prozent zugelegt, ohne dass damit eine Aussage über einzelne Unternehmen verbunden ist.",
+    "verwandt": [
+      "index",
+      "aktie",
+      "boerse",
+      "msci-world"
+    ],
+    "stolperfalle": "Achtung: Der DAX enthält nur 40 Unternehmen und bildet den gesamten deutschen Aktienmarkt daher nicht vollständig ab."
+  },
+  {
+    "slug": "depot",
+    "begriff": "Depot",
+    "kategorie": "Börse & Handel",
+    "kurz": "Ein Depot ist ein Verwahrkonto bei einer Bank oder einem Broker, in dem deine Wertpapiere liegen.",
+    "lang": "In einem Depot werden deine Aktien, ETFs (börsengehandelte Indexfonds) und andere Wertpapiere als Buchbestand verwahrt, du hältst sie also nicht als Papier in der Hand. Eröffnet wird es bei einer Bank oder einem Broker, also einem Vermittler für Wertpapiergeschäfte. Über das Depot gibst du Orders auf und siehst, welche Wertpapiere du besitzt und wie viel sie aktuell wert sind. Deine Wertpapiere gehören dir und werden getrennt vom Vermögen der Bank verwahrt.",
+    "beispiel": "Nach dem Kauf eines ETF siehst du im Depot, wie viele Anteile du besitzt und welchen aktuellen Wert sie haben; verkaufst du sie später, wird der Erlös deinem Verrechnungskonto gutgeschrieben.",
+    "verwandt": [
+      "boerse",
+      "order",
+      "portfolio"
+    ],
+    "stolperfalle": "Achtung: Ein Depot ist kein Sparkonto, denn Wertpapiere sind nicht durch die Einlagensicherung geschützt und ihr Wert kann fallen."
+  },
+  {
+    "slug": "derivat",
+    "begriff": "Derivat",
+    "kategorie": "Risiko",
+    "kurz": "Ein Derivat ist ein Finanzinstrument, dessen Wert von einem anderen Wert wie einer Aktie, einem Index oder einer Währung abhängt.",
+    "lang": "Derivate sind Verträge, deren Wert sich aus einem zugrunde liegenden Wert ergibt, etwa aus einer Aktie, einem Index, einer Währung oder einem Rohstoff. Bekannte Formen sind Termingeschäfte, Optionen und Zertifikate, die oft mit einem Hebel arbeiten, also mit geliehenem Geld. Sie können zur Absicherung von Risiken dienen, werden aber häufig für Spekulationen genutzt. Wegen ihrer Komplexität und der möglichen Hebelwirkung können Derivate schnell zu hohen Verlusten bis hin zum Totalverlust führen.",
+    "beispiel": "Ein Optionsschein auf eine Aktie kann an Wert gewinnen, wenn sich die Aktie in die erwartete Richtung bewegt, doch bei falscher Erwartung kann er fast wertlos werden.",
+    "verwandt": [
+      "hebel",
+      "risiko",
+      "volatilitaet"
+    ],
+    "stolperfalle": "Achtung: Ein Derivat ist kein einfaches Sparprodukt, sondern ein oft schwer zu durchschauender Vertrag mit hohem Verlustrisiko."
+  },
+  {
+    "slug": "diversifikation",
+    "begriff": "Diversifikation",
+    "kategorie": "Risiko",
+    "kurz": "Diversifikation bedeutet, Geld auf verschiedene Anlagen und Märkte zu verteilen, um das Risiko zu senken.",
+    "lang": "Diversifikation wird oft mit dem Bild vom Eierkorb erklärt: Wer alle Eier in einen Korb legt, verliert bei einem Sturz alles. Beim Anlegen heißt das, dein Geld nicht nur in eine einzige Aktie oder Branche zu stecken. Eine breite Streuung über verschiedene Unternehmen, Länder und Anlagearten verringert die Gefahr, dass ein einzelner Verlust dein ganzes Vermögen trifft. Streuung senkt die Schwankungen deines Depots, sie beseitigt aber nicht das Risiko, dass der gesamte Markt sinkt.",
+    "beispiel": "Statt 5000 Euro in eine einzige Aktie zu stecken, verteilst du das Geld auf einen weltweit gestreuten ETF (börsengehandelten Indexfonds) und einen Notgroschen auf dem Tagesgeldkonto.",
+    "verwandt": [
+      "risiko",
+      "portfolio",
+      "etf",
+      "rebalancing"
+    ],
+    "stolperfalle": "Achtung: Viele verschiedene Aktien aus derselben Branche sind noch keine echte Streuung."
+  },
+  {
+    "slug": "dividende",
+    "begriff": "Dividende",
+    "kategorie": "Börse & Handel",
+    "kurz": "Die Dividende ist der Teil des Gewinns, den ein Unternehmen an seine Aktionärinnen und Aktionäre ausschüttet.",
+    "lang": "Eine Dividende ist eine Gewinnausschüttung an die Eigentümerinnen und Eigentümer einer Aktie. Über die Höhe entscheidet die Hauptversammlung auf Vorschlag des Unternehmens, und sie wird meist einmal im Jahr gezahlt. Dividenden sind freiwillig und können ausfallen oder sinken, wenn es dem Unternehmen schlecht geht. Bei Indexfonds, sogenannten ETFs, werden Dividenden je nach Art des Fonds ausgeschüttet oder automatisch wieder angelegt.",
+    "beispiel": "Hältst du 20 Aktien eines Unternehmens, das 2 Euro Dividende je Aktie zahlt, erhältst du 40 Euro vor Steuern.",
+    "verwandt": [
+      "aktie",
+      "ausschuettung",
+      "rendite",
+      "thesaurierung"
+    ],
+    "stolperfalle": "Achtung: Eine hohe Dividende ist kein Freifahrtschein, denn die Aktie kann trotzdem an Wert verlieren und die Ausschüttung später gekürzt werden."
+  },
+  {
+    "slug": "etf",
+    "begriff": "ETF",
+    "kategorie": "ETFs & Fonds",
+    "kurz": "Ein ETF ist ein börsengehandelter Fonds, der meist einen Index nachbildet und dessen Anteile du wie Aktien kaufen und verkaufen kannst.",
+    "lang": "ETF steht für Exchange Traded Fund, auf Deutsch etwa börsengehandelter Fonds. Ein ETF sammelt Geld vieler Anlegerinnen und Anleger und bildet mit diesem Geld einen Index nach, etwa den MSCI World oder den DAX. Weil die Zusammensetzung meist automatisch dem Index folgt, spricht man von passivem Anlegen und geringen laufenden Kosten. ETF-Anteile werden an der Börse gehandelt, unterliegen aber wie jedes Wertpapier Kursschwankungen und dem Risiko eines Verlusts bis hin zum Totalverlust.",
+    "beispiel": "Mit einem Sparplan von 100 Euro im Monat kaufst du regelmäßig Anteile eines weltweit gestreuten ETFs, statt einzelne Aktien auszuwählen.",
+    "verwandt": [
+      "fonds",
+      "index",
+      "ter",
+      "sparplan"
+    ],
+    "stolperfalle": "Achtung: Ein ETF ist kein risikoloses Sparkonto, denn auch ein breit gestreuter ETF kann deutlich an Wert verlieren."
+  },
+  {
+    "slug": "fonds",
+    "begriff": "Fonds",
+    "kategorie": "ETFs & Fonds",
+    "kurz": "Ein Fonds sammelt Geld vieler Anlegerinnen und Anleger und legt es nach festen Regeln in Wertpapieren an.",
+    "lang": "Bei einem Fonds legen viele Menschen ihr Geld zusammen, und eine Fondsgesellschaft verwaltet es nach einem festgelegten Plan. Das Geld wird zum Beispiel in Aktien, Anleihen oder beides investiert; die Anteile am Fonds kannst du kaufen und später wieder verkaufen. Man unterscheidet aktive Fonds, bei denen ein Management die Auswahl trifft, und passive Fonds wie ETFs, also börsengehandelte Indexfonds, die einen Index nachbilden. Für die Verwaltung fallen Kosten an, die die Rendite schmälern; zudem tragen Anlegerinnen und Anleger das Marktrisiko bis hin zum Totalverlust.",
+    "beispiel": "Ein Aktienfonds sammelt das Geld von tausenden Anlegerinnen und Anlegern und kauft davon Aktien verschiedener Unternehmen, sodass du mit einem einzigen Fondsanteil an vielen Firmen beteiligt bist.",
+    "verwandt": [
+      "etf",
+      "ter",
+      "ausschuettung",
+      "thesaurierung"
+    ],
+    "stolperfalle": "Achtung: Ein Fonds ist keine Garantie für Gewinne, und die vergangene Wertentwicklung sagt nichts über die Zukunft aus."
+  },
+  {
+    "slug": "hebel",
+    "begriff": "Hebel",
+    "kategorie": "Risiko",
+    "kurz": "Ein Hebel bedeutet, mit einem kleinen Einsatz an Preisbewegungen eines größeren Betrags teilzuhaben.",
+    "lang": "Ein Hebel entsteht, wenn du nur einen Teil des gesamten Einsatzes selbst bezahlst und der Rest über einen Kredit finanziert wird. Dadurch wirken Kursbewegungen überproportional auf dein eingesetztes Geld: Gewinne fallen größer aus, Verluste aber genauso. Hebelprodukte sind Derivate, also Finanzinstrumente, deren Wert von einem anderen Wert abhängt, und können wegen des geliehenen Betrags sehr schnell zu einem Totalverlust führen. Sie sind komplex und für Anfängerinnen und Anfänger in der Regel nicht geeignet.",
+    "beispiel": "Mit einem Hebel von 10 steigt dein Gewinn bei einer Kurssteigerung von 1 Prozent rechnerisch um etwa 10 Prozent, bei einem Kursrückgang von 1 Prozent verlierst du aber ebenfalls rund 10 Prozent, hinzu kommen Kosten.",
+    "verwandt": [
+      "derivat",
+      "risiko",
+      "volatilitaet"
+    ],
+    "stolperfalle": "Achtung: Ein Hebel verstärkt Verluste genauso wie Gewinne und kann innerhalb kurzer Zeit zum Totalverlust führen."
+  },
+  {
+    "slug": "index",
+    "begriff": "Index",
+    "kategorie": "Börse & Handel",
+    "kurz": "Ein Index ist eine Kennzahl, die die Wertentwicklung eines Korbs von Wertpapieren zusammenfasst.",
+    "lang": "Ein Index bildet die Entwicklung einer bestimmten Gruppe von Aktien oder Anleihen in einer einzigen Zahl ab, dem Indexstand. Bekannte Beispiele sind der DAX für den deutschen Markt und der MSCI World für große Unternehmen aus entwickelten Ländern. Die Zusammensetzung folgt festen Regeln, etwa der Größe der Unternehmen gemessen an ihrer Marktkapitalisierung. Einen Index selbst kannst du nicht kaufen, wohl aber Fonds, die versuchen, seine Entwicklung nachzubilden.",
+    "beispiel": "Der MSCI World enthält mehr als tausend Unternehmen; steigt ihr Gesamtwert, steigt auch der Indexstand, und ein Indexfonds auf diesen Index soll sich ähnlich entwickeln.",
+    "verwandt": [
+      "etf",
+      "msci-world",
+      "dax",
+      "marktkapitalisierung"
+    ],
+    "stolperfalle": "Achtung: Einen Index selbst kannst du nicht kaufen, sondern nur Fonds, die ihn nachbilden."
+  },
+  {
+    "slug": "inflation",
+    "begriff": "Inflation",
+    "kategorie": "Grundlagen",
+    "kurz": "Inflation ist der allgemeine Anstieg der Preise, durch den dein Geld an Kaufkraft verliert.",
+    "lang": "Inflation bedeutet, dass Waren und Dienstleistungen im Durchschnitt teurer werden. Dadurch kannst du dir mit demselben Geldbetrag später weniger kaufen, dein Geld verliert also an Kaufkraft. Kleine Inflationsraten sind normal, doch über viele Jahre können sie Ersparnisse deutlich schmälern. Deshalb ist es wichtig, die Inflation bei der Planung der eigenen Finanzen einzubeziehen.",
+    "beispiel": "Steigen die Preise jährlich um 2 Prozent, kosten Dinge, die heute 100 Euro kosten, nach etwa zehn Jahren rund 122 Euro.",
+    "verwandt": [
+      "rendite",
+      "zinseszins",
+      "notgroschen"
+    ],
+    "stolperfalle": "Achtung: Ein hoher Zins auf dem Sparkonto ist nur dann ein realer Gewinn, wenn er über der Inflation liegt."
+  },
+  {
+    "slug": "marktkapitalisierung",
+    "begriff": "Marktkapitalisierung",
+    "kategorie": "Börse & Handel",
+    "kurz": "Die Marktkapitalisierung ist der Börsenwert eines Unternehmens und wird aus dem Aktienkurs mal der Anzahl aller ausgegebenen Aktien berechnet.",
+    "lang": "Die Marktkapitalisierung, auch Börsenwert genannt, zeigt, wie viel ein Unternehmen an der Börse insgesamt wert ist. Sie wird berechnet, indem man den aktuellen Aktienkurs mit der Anzahl aller ausgegebenen Aktien multipliziert. Ein hoher Wert bedeutet nicht automatisch, dass ein Unternehmen gut oder sicher ist, denn in den Kurs fließen auch die Erwartungen der Anlegerinnen und Anleger ein. Indizes wie der MSCI World gewichten Unternehmen oft nach ihrer Marktkapitalisierung, sodass große Firmen stärker ins Gewicht fallen.",
+    "beispiel": "Ein Unternehmen mit 100 Millionen Aktien zu 20 Euro je Aktie hat eine Marktkapitalisierung von 2 Milliarden Euro.",
+    "verwandt": [
+      "aktie",
+      "index",
+      "boerse",
+      "msci-world"
+    ],
+    "stolperfalle": "Achtung: Eine große Marktkapitalisierung macht eine Aktie nicht automatisch sicher, denn auch große Unternehmen können stark an Wert verlieren."
+  },
+  {
+    "slug": "msci-world",
+    "begriff": "MSCI World",
+    "kategorie": "ETFs & Fonds",
+    "kurz": "Der MSCI World ist ein Aktienindex mit Unternehmen aus rund 23 entwickelten Ländern und wird oft als Maßstab für weltweite Aktienanlagen genutzt.",
+    "lang": "Der MSCI World ist ein Index des Anbieters MSCI und enthält große und mittlere Unternehmen aus etwa 23 entwickelten Ländern. Er umfasst mehr als tausend Firmen, wobei Unternehmen aus den USA einen besonders großen Anteil ausmachen. Schwellenländer wie Indien oder Brasilien sind nicht enthalten, und auch kleine Unternehmen bleiben außen vor. Viele Indexfonds, sogenannte ETFs, bilden diesen Index nach, sodass Anlegerinnen und Anleger mit einem einzigen Fonds an über tausend Unternehmen weltweit beteiligt sein können.",
+    "beispiel": "Ein Indexfonds (ETF) auf den MSCI World verteilt dein Geld über mehr als tausend Unternehmen; allein weil viele davon in den USA sitzen, hängt ein großer Teil der Entwicklung vom US-Markt ab.",
+    "verwandt": [
+      "index",
+      "etf",
+      "diversifikation",
+      "marktkapitalisierung"
+    ],
+    "stolperfalle": "Achtung: Der Name MSCI World klingt nach ganzer Welt, doch Schwellenländer und kleine Unternehmen fehlen."
+  },
+  {
+    "slug": "nachhaltiges-investieren",
+    "begriff": "Nachhaltiges Investieren",
+    "kategorie": "Sparen & Anlegen",
+    "kurz": "Nachhaltiges Investieren bedeutet, Geld so anzulegen, dass neben der Rendite auch Umwelt, Soziales und gute Unternehmensführung beachtet werden.",
+    "lang": "Beim nachhaltigen Investieren wählst du Geldanlagen nach ökologischen und sozialen Kriterien aus und achtest auf eine verantwortungsvolle Unternehmensführung. SRI steht für Socially Responsible Investment, also für verantwortungsbewusstes Investieren; ESG steht für Environment, Social und Governance, auf Deutsch Umwelt, Soziales und Unternehmensführung. Diese Kriterien sollen zeigen, wie ein Unternehmen mit Umwelt, Menschen und Führung umgeht. Es gibt jedoch keine einheitliche Definition und keine Garantie auf bessere Erträge, und manche Fonds sind nachhaltiger als andere. Achte deshalb darauf, welche Kriterien ein Fonds tatsächlich anwendet und ob er Ausschlüsse oder Ziele konkret benennt.",
+    "beispiel": "Ein nachhaltiger ETF schließt etwa Unternehmen aus, die Kohle fördern oder Waffen herstellen, und bevorzugt Firmen mit niedrigen Treibhausgasemissionen.",
+    "verwandt": [
+      "etf",
+      "fonds",
+      "msci-world",
+      "risiko"
+    ],
+    "stolperfalle": "Achtung: Ein grünes Label allein garantiert nicht, dass ein Fonds streng nachhaltig ist, denn die Kriterien unterscheiden sich je nach Anbieter."
+  },
+  {
+    "slug": "notgroschen",
+    "begriff": "Notgroschen",
+    "kategorie": "Sparen & Anlegen",
+    "kurz": "Der Notgroschen ist eine Reserve für unerwartete Ausgaben, die schnell und ohne großes Risiko verfügbar sein sollte.",
+    "lang": "Ein Notgroschen ist Geld, das du für Notfälle wie eine kaputte Waschmaschine oder eine Autoreparatur zurücklegst. Er sollte auf einem leicht verfügbaren und sicheren Konto liegen, etwa einem Tagesgeldkonto. Als Orientierung gelten drei bis sechs Monatsausgaben, aber die genaue Höhe hängt von deiner Lebenssituation ab. Der Notgroschen gehört nicht in schwankungsanfällige Anlagen, weil du im Notfall nicht auf einen guten Kurs warten kannst.",
+    "beispiel": "Wenn du 1500 Euro im Monat brauchst, wären 4500 bis 9000 Euro ein möglicher Notgroschen.",
+    "verwandt": [
+      "risiko",
+      "portfolio",
+      "inflation",
+      "sparplan"
+    ],
+    "stolperfalle": "Achtung: Der Notgroschen ist keine Renditeanlage, sondern eine Reserve für unerwartete Ausgaben."
+  },
+  {
+    "slug": "order",
+    "begriff": "Order",
+    "kategorie": "Börse & Handel",
+    "kurz": "Eine Order ist der Auftrag, ein Wertpapier zu kaufen oder zu verkaufen.",
+    "lang": "Mit einer Order beauftragst du deine Bank oder deinen Broker, also einen Vermittler für Wertpapiergeschäfte, ein Wertpapier zu kaufen oder zu verkaufen. Bei einer Marketorder wird zum nächstmöglichen Kurs ausgeführt, bei einer Limitorder nur bis zu einem Preis, den du vorher festlegst. Eine Limitorder schützt dich vor einem unerwartet hohen Kaufpreis, kann aber auch unausgeführt bleiben, wenn der Kurs das Limit nie erreicht. Jede Order sollte deshalb gut überlegt sein, denn sie ist eine verbindliche Handelsanweisung.",
+    "beispiel": "Willst du einen Indexfonds höchstens zu 50 Euro kaufen, gibst du eine Limitorder über diesen Preis ein; wird er günstiger gehandelt, wird gekauft, bleibt er teurer, wird die Order nicht ausgeführt.",
+    "verwandt": [
+      "depot",
+      "bid-ask-spread",
+      "boerse",
+      "sparplan"
+    ],
+    "stolperfalle": "Achtung: Eine Marketorder garantiert nicht den Preis, den du auf dem Bildschirm gesehen hast, denn der Kurs kann sich bis zur Ausführung ändern."
+  },
+  {
+    "slug": "portfolio",
+    "begriff": "Portfolio",
+    "kategorie": "Sparen & Anlegen",
+    "kurz": "Dein Portfolio ist die Gesamtheit aller Geldanlagen, die du besitzt.",
+    "lang": "Ein Portfolio ist die Gesamtheit deiner Geldanlagen, zum Beispiel Aktien, ETFs, Anleihen und Bargeld. Man nennt es auch Depotbestand oder Anlagemix. Wie du die einzelnen Bausteine mischst, hängt von deinen Zielen, deinem Zeithorizont und deiner Risikobereitschaft ab. Ein durchdachtes Portfolio passt zu deiner Lebenssituation und ist so gestreut, dass ein einzelner Verlust nicht dein ganzes Vermögen trifft.",
+    "beispiel": "Ein Portfolio könnte zu 70 Prozent aus einem weltweiten Aktien-ETF, zu 20 Prozent aus einem Anleihen-ETF (beides börsengehandelte Indexfonds) und zu 10 Prozent aus Tagesgeld bestehen.",
+    "verwandt": [
+      "diversifikation",
+      "rebalancing",
+      "risiko",
+      "depot"
+    ],
+    "stolperfalle": "Achtung: Ein Portfolio ist keine Sammlung von Zufallskäufen, sondern sollte als Ganzes betrachtet werden."
+  },
+  {
+    "slug": "rebalancing",
+    "begriff": "Rebalancing",
+    "kategorie": "Sparen & Anlegen",
+    "kurz": "Rebalancing bedeutet, die Gewichte deines Portfolios in regelmäßigen Abständen wieder auf die ursprünglich geplante Aufteilung zu bringen.",
+    "lang": "Im Laufe der Zeit verändern sich die Kurse deiner Anlagen, sodass ihre Anteile im Portfolio auseinanderdriften. Beim Rebalancing kaufst du die zu leicht gewordenen Bausteine nach und verkaufst die zu schwer gewordenen Anteile zurück. So stellst du die Aufteilung wieder her, die du ursprünglich geplant hattest. Das kann helfen, das Risiko im Blick zu behalten; ob und wie oft du das tust, hängt von deiner Strategie ab.",
+    "beispiel": "Wenn dein Plan 70 Prozent Aktien und 30 Prozent Anleihen vorsieht, dein Depot nach einem guten Aktienjahr aber bei 80 zu 20 liegt, verkaufst du einen Teil der Aktien und kaufst Anleihen hinzu.",
+    "verwandt": [
+      "portfolio",
+      "diversifikation",
+      "risiko",
+      "sparplan"
+    ],
+    "stolperfalle": "Achtung: Rebalancing ist kein Werkzeug, um den Markt zu schlagen, sondern dient dazu, deine gewählte Risikoverteilung beizubehalten."
+  },
+  {
+    "slug": "rendite",
+    "begriff": "Rendite",
+    "kategorie": "Grundlagen",
+    "kurz": "Die Rendite ist der Ertrag einer Geldanlage, ausgedrückt in Prozent des eingesetzten Betrags.",
+    "lang": "Die Rendite zeigt, wie viel Ertrag eine Geldanlage über einen bestimmten Zeitraum gebracht hat, gemessen am eingesetzten Betrag. Sie setzt sich aus Kursgewinnen, Zinsen und Ausschüttungen zusammen, abzüglich der Kosten. Vergangene Renditen sind keine Garantie für die Zukunft, denn Kurse können fallen und Erträge schwanken. Deshalb gehören zu jeder Renditeerwartung immer auch das Risiko und die Frage, wie lange du dein Geld anlegen kannst.",
+    "beispiel": "Wenn aus 1000 Euro nach einem Jahr 1050 Euro werden, beträgt deine Rendite 5 Prozent, bevor Steuern und Gebühren abgezogen werden.",
+    "verwandt": [
+      "risiko",
+      "zinseszins",
+      "inflation",
+      "dividende"
+    ],
+    "stolperfalle": "Achtung: Eine hohe Rendite in der Vergangenheit ist keine Garantie für hohe Erträge in der Zukunft."
+  },
+  {
+    "slug": "risiko",
+    "begriff": "Risiko",
+    "kategorie": "Risiko",
+    "kurz": "Risiko ist die Möglichkeit, dass eine Geldanlage an Wert verliert oder sogar komplett verloren geht.",
+    "lang": "Risiko bedeutet bei einer Geldanlage, dass du dein eingesetztes Geld ganz oder teilweise verlieren kannst; im schlimmsten Fall droht ein Totalverlust. Es umfasst Kursschwankungen, die Gefahr, dass ein Unternehmen oder Staat zahlungsunfähig wird, und die Möglichkeit, dass du in einem ungünstigen Moment verkaufen musst. Zu jedem Risiko gehört eine Chance: Höhere erwartete Erträge gehen in der Regel mit höheren Risiken einher. Wie viel Risiko du tragen kannst, hängt von deiner Situation, deinem Anlagehorizont und deiner Nervenstärke ab.",
+    "beispiel": "Wer 5000 Euro in eine einzelne Aktie steckt, kann bei einem Kurssturz einen großen Teil des Geldes verlieren, im schlimmsten Fall sogar alles.",
+    "verwandt": [
+      "rendite",
+      "volatilitaet",
+      "diversifikation",
+      "notgroschen"
+    ],
+    "stolperfalle": "Achtung: Risiko betrifft nicht nur Spekulantinnen und Spekulanten, denn jede Geldanlage kann an Wert verlieren."
+  },
+  {
+    "slug": "sparplan",
+    "begriff": "Sparplan",
+    "kategorie": "Sparen & Anlegen",
+    "kurz": "Ein Sparplan ist eine Vereinbarung, regelmäßig einen festen Betrag in einen Fonds oder ETF zu investieren.",
+    "lang": "Mit einem Sparplan legst du automatisch jeden Monat oder in einem anderen festen Rhythmus einen gleichbleibenden Betrag an. Bei einem Sparplan auf einen ETF, also einen börsengehandelten Indexfonds, kaufst du damit regelmäßig Fondsanteile, ohne selbst eine Order aufzugeben. So verteilst du deine Käufe über die Zeit: Bei hohen Kursen kaufst du weniger Anteile, bei niedrigen Kursen mehr, wodurch sich ein Durchschnittspreis ergibt. Dieser Effekt senkt das Risiko, den richtigen Einstiegszeitpunkt zu verpassen, beseitigt aber nicht das Verlustrisiko, denn auch regelmäßige Käufe können in einen sinkenden Markt laufen.",
+    "beispiel": "Du richtest einen Sparplan über 100 Euro im Monat ein und kaufst so über ein Jahr verteilt zwölf Mal ETF-Anteile.",
+    "verwandt": [
+      "etf",
+      "order",
+      "zinseszins",
+      "portfolio"
+    ],
+    "stolperfalle": "Achtung: Ein Sparplan schützt nicht vor Verlusten, denn auch regelmäßige Käufe können in einen sinkenden Markt laufen."
+  },
+  {
+    "slug": "ter",
+    "begriff": "TER",
+    "kategorie": "ETFs & Fonds",
+    "kurz": "Die TER ist die jährliche Kostenquote eines Fonds und gibt an, welcher Anteil des Fondsvermögens pro Jahr für die Verwaltung abgezogen wird.",
+    "lang": "TER steht für Total Expense Ratio und beschreibt die laufenden Kosten eines Fonds pro Jahr in Prozent. Sie umfasst unter anderem die Verwaltungsgebühr und die Kosten für Verwahrung und Verwaltung des Fonds. Die TER wird dem Fondsvermögen entnommen und nicht extra von deinem Konto abgebucht, sodass sie die Wertentwicklung still mitbelastet. Eine niedrige TER ist ein wichtiger Kostenfaktor, sagt aber allein nichts über die Qualität oder das Risiko eines Fonds aus.",
+    "beispiel": "Bei einer TER von 0,20 Prozent und 1000 Euro angelegtem Geld fallen rechnerisch etwa 2 Euro laufende Kosten im Jahr an.",
+    "verwandt": [
+      "etf",
+      "tracking-difference",
+      "fonds",
+      "rendite"
+    ],
+    "stolperfalle": "Achtung: Die TER ist nicht die einzige Kostenart, denn Handelsgebühren und ein möglicher Ausgabeaufschlag beim Kauf kommen hinzu."
+  },
+  {
+    "slug": "thesaurierung",
+    "begriff": "Thesaurierung",
+    "kategorie": "ETFs & Fonds",
+    "kurz": "Bei der Thesaurierung werden Erträge eines Fonds automatisch wieder angelegt, statt an die Anlegerinnen und Anleger ausgezahlt zu werden.",
+    "lang": "Thesaurierung bedeutet, dass ein Fonds seine Erträge wie Dividenden oder Zinsen nicht auszahlt, sondern direkt wieder investiert. Dadurch steigt das Fondsvermögen, ohne dass du eine Auszahlung auf deinem Konto siehst. Das kann den Zinseszins-Effekt unterstützen, führt aber auch dazu, dass du die Erträge nicht als laufendes Geld zur Verfügung hast. Steuerlich werden auch thesaurierte Erträge erfasst, selbst wenn sie nicht auf deinem Konto landen.",
+    "beispiel": "Ein thesaurierender Fonds verwendet die erhaltenen Dividenden, um weitere Aktien zu kaufen; du siehst davon nichts auf deinem Konto, sondern nur den höheren Wert deiner Fondsanteile.",
+    "verwandt": [
+      "ausschuettung",
+      "zinseszins",
+      "etf",
+      "dividende"
+    ],
+    "stolperfalle": "Achtung: Thesaurierung bedeutet nicht, dass du die Erträge nicht versteuern musst, denn auch sie können steuerpflichtig sein."
+  },
+  {
+    "slug": "tracking-difference",
+    "begriff": "Tracking Difference",
+    "kategorie": "ETFs & Fonds",
+    "kurz": "Die Tracking Difference ist der Unterschied zwischen der Wertentwicklung eines Indexfonds und der Wertentwicklung des Index, den er nachbildet.",
+    "lang": "Die Tracking Difference zeigt, wie weit die Rendite eines ETF, also eines börsengehandelten Indexfonds, pro Jahr von der Rendite seines Index abweicht. Sie entsteht vor allem durch die laufenden Kosten, durch Steuern und durch die Art, wie der ETF den Index nachbildet. Eine kleine Abweichung bedeutet, dass der ETF seinen Index eng begleitet; sie kann in einzelnen Jahren auch positiv ausfallen, etwa durch Erträge aus der Wertpapierleihe. Die Tracking Difference ist nicht dasselbe wie der Tracking Error, der die Schwankung dieser Abweichung beschreibt.",
+    "beispiel": "Steigt der Index in einem Jahr um 8 Prozent und der ETF nur um 7,8 Prozent, beträgt die Tracking Difference 0,2 Prozentpunkte.",
+    "verwandt": [
+      "ter",
+      "etf",
+      "index",
+      "msci-world"
+    ],
+    "stolperfalle": "Achtung: Eine kleine Tracking Difference in einem Jahr garantiert nicht, dass sie auch künftig klein bleibt."
+  },
+  {
+    "slug": "volatilitaet",
+    "begriff": "Volatilität",
+    "kategorie": "Risiko",
+    "kurz": "Volatilität beschreibt, wie stark der Kurs eines Wertpapiers innerhalb eines Zeitraums schwankt.",
+    "lang": "Volatilität ist ein Maß dafür, wie stark ein Kurs um seinen Durchschnitt herum schwankt. Ein Wertpapier mit hoher Volatilität bewegt sich im Auf und Ab oft kräftig, eines mit niedriger Volatilität eher ruhig. Eine hohe Volatilität erhöht das Risiko, dass du in einem schlechten Moment verkaufst und Verluste realisierst. Sie sagt aber nichts über die künftige Richtung eines Kurses aus.",
+    "beispiel": "Eine Aktie, die an einem Tag um 4 Prozent steigt und am nächsten um 5 Prozent fällt, ist volatiler als eine, die nur um 0,2 Prozent schwankt.",
+    "verwandt": [
+      "risiko",
+      "rendite",
+      "diversifikation",
+      "bid-ask-spread"
+    ],
+    "stolperfalle": "Achtung: Niedrige Volatilität bedeutet nicht automatisch geringes Risiko, denn auch ein ruhiger Kurs kann dauerhaft fallen."
+  },
+  {
+    "slug": "zinseszins",
+    "begriff": "Zinseszins",
+    "kategorie": "Grundlagen",
+    "kurz": "Zinseszins ist der Zins, den du zusätzlich auf bereits gutgeschriebene Zinsen bekommst.",
+    "lang": "Beim Sparen auf einem Konto mit Zinsen werden die Zinsen nach jedem Jahr gutgeschrieben. Im nächsten Jahr verzinsen sich nicht nur dein ursprüngliches Geld, sondern auch die bereits gutgeschriebenen Zinsen. Dadurch wächst dein Guthaben über die Jahre schneller, als es bei einfacher Verzinsung der Fall wäre. Je früher du anfängst und je länger du das Geld liegen lässt, desto stärker wirkt dieser Effekt.",
+    "beispiel": "Aus 1000 Euro werden bei 3 Prozent Zinsen im ersten Jahr 1030 Euro, und im zweiten Jahr verzinsen sich bereits 1030 Euro, sodass daraus 1060,90 Euro werden.",
+    "verwandt": [
+      "rendite",
+      "sparplan",
+      "inflation",
+      "thesaurierung"
+    ],
+    "stolperfalle": "Achtung: Der Zinseszinseffekt wirkt in beide Richtungen, denn auch Schuldzinsen können sich durch Zinseszins erhöhen."
+  }
+]

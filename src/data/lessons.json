@@ -1,0 +1,411 @@
+[
+  {
+    "id": "boerse-basics",
+    "titel": "Börse Basics",
+    "beschreibung": "Dein Einstieg in die Welt der Börse: Du erfährst, was dort passiert, wie Kurse entstehen und wie eine Order in dein Depot gelangt.",
+    "lektionen": [
+      {
+        "id": "boerse-basics-1",
+        "titel": "Was ist die Börse?",
+        "dauer_min": 5,
+        "text": "Wenn du in den Nachrichten von der Börse hörst, klingt das oft nach einem geheimen Ort, an dem schnell viel Geld verdient oder verloren wird. Tatsächlich ist die Börse ein Marktplatz: Hier werden Wertpapiere wie Aktien, Anleihen und ETFs gehandelt. Früher trafen sich Händler persönlich in einem Saal, heute läuft der Handel überwiegend elektronisch.\n\nAn der Börse kommen Käufer und Verkäufer zusammen. Die Käufer wollen ein Wertpapier möglichst günstig erwerben, die Verkäufer wollen einen möglichst hohen Preis erzielen. Aus diesem Wechselspiel von Angebot und Nachfrage entstehen die Kurse. Ist eine Aktie bei vielen beliebt, steigt der Preis oft; will kaum jemand sie haben, sinkt er.\n\nDie Börse ist kein Ort, an dem Geld aus dem Nichts entsteht. Wenn deine Aktie im Wert steigt, hat jemand anderes sie zu einem höheren Preis gekauft, als du damals bezahlt hast. Genauso kann dein Einsatz schrumpfen, wenn die Kurse fallen. Auch ein guter Tag an der Börse sagt nichts über morgen aus, und im schlimmsten Fall droht bei einzelnen Wertpapieren ein Totalverlust.\n\nViele Anlegerinnen und Anleger nutzen die Börse, um langfristig für das Alter oder für größere Ziele vorzusorgen. Sie kaufen nicht jeden Tag, sondern legen regelmäßig Geld an und lassen es über Jahre arbeiten. Dabei hilft ihnen ein Depot, also ein Verwahrkonto für Wertpapiere, und ein Plan, der zu ihrer Lebenssituation passt.\n\nFür den Start reicht es, drei Dinge zu verstehen: was du kaufst, wie der Preis entsteht und welche Risiken damit verbunden sind. Die nächsten Lektionen führen dich genau durch diese Punkte. Denk daran: Inhalte auf Finanzpfad dienen der Bildung und sind keine Anlageberatung; Entscheidungen triffst du eigenverantwortlich.",
+        "merksatz": "Die Börse ist ein Marktplatz, an dem Angebot und Nachfrage die Kurse bestimmen. Niemand garantiert dir dort Gewinne.",
+        "mini_quiz": {
+          "frage": "Warum steigt der Kurs einer Aktie oft, wenn viele Menschen sie kaufen möchten?",
+          "optionen": [
+            "Weil die Börse den Preis dann automatisch nach oben korrigiert.",
+            "Weil das Unternehmen dann sofort mehr Gewinn macht.",
+            "Weil die Nachfrage größer als das Angebot ist und Käufer höhere Preise zu zahlen bereit sind.",
+            "Weil der Staat die Kurse an guten Tagen nach oben anpasst."
+          ],
+          "korrekt": 2,
+          "erklaerung": "Kurse entstehen aus Angebot und Nachfrage. Wenn mehr Menschen kaufen wollen als verkaufen möchten, sind Käufer eher bereit, höhere Preise zu zahlen, und der Kurs steigt. Das sagt aber nichts über die künftige Entwicklung aus."
+        },
+        "begriffe": [
+          "boerse",
+          "aktie",
+          "anleihe",
+          "etf",
+          "depot"
+        ]
+      },
+      {
+        "id": "boerse-basics-2",
+        "titel": "Wie entsteht ein Aktienkurs?",
+        "dauer_min": 6,
+        "text": "Der Kurs einer Aktie ist der Preis, zu dem sie gerade an der Börse gehandelt wird. Er entsteht nicht durch eine Behörde und auch nicht durch das Unternehmen selbst. Stattdessen treffen Angebot und Nachfrage aufeinander: Wer verkaufen will, nennt einen Preis, wer kaufen will, ebenfalls. Passt beides zusammen, kommt ein Geschäft zustande.\n\nDabei gibt es nicht immer nur einen einzigen Preis. Zu jedem Wertpapier werden ein Geldkurs und ein Briefkurs gestellt. Der Geldkurs ist der Preis, zu dem du verkaufen kannst, der Briefkurs der Preis, zu dem du kaufen kannst. Die Spanne dazwischen heißt Bid-Ask-Spread und ist ein Kostenfaktor, der besonders bei selten gehandelten Papieren größer ausfallen kann.\n\nViele Menschen schauen auf den Gewinn eines Unternehmens. Steigt der Gewinn oder die Erwartung an die Zukunft, sind mehr Anlegerinnen und Anleger bereit, einen höheren Preis zu zahlen. Auch Nachrichten über die Wirtschaft, die Zinsentwicklung oder die Stimmung im Markt können den Kurs bewegen. Kurzfristig spielt oft die Psychologie eine größere Rolle, als viele denken.\n\nFür die Einordnung eines Unternehmens hilft die Marktkapitalisierung, also der Börsenwert. Sie ergibt sich aus dem Aktienkurs mal der Anzahl aller ausgegebenen Aktien. Ein hoher Wert bedeutet aber nicht, dass die Aktie günstig oder sicher ist. Er sagt nur, wie viel das Unternehmen an der Börse insgesamt wert ist.\n\nKurse können stark schwanken, und aus einem hohen Kurs kann schnell ein niedrigerer werden. Wer eine Aktie kauft, trägt das Risiko von Verlusten bis hin zum Totalverlust. Ein Kurs ist deshalb immer eine Momentaufnahme und keine Garantie für die Zukunft. Die Inhalte hier dienen der Bildung und sind keine Anlageberatung.",
+        "merksatz": "Ein Aktienkurs ist der Preis, den Käufer und Verkäufer gerade aushandeln. Er spiegelt Erwartungen und Stimmung wider, nicht nur nackte Zahlen.",
+        "mini_quiz": {
+          "frage": "Warum kann der Kurs einer Aktie steigen, obwohl sich am Unternehmen selbst nichts geändert hat?",
+          "optionen": [
+            "Weil sich die Erwartungen der Anlegerinnen und Anleger verändert haben und sie nun höhere Preise zu zahlen bereit sind.",
+            "Weil die Börse die Kurse nur nach oben anpasst.",
+            "Weil das Unternehmen dann automatisch mehr Aktien ausgibt.",
+            "Weil der Kurs von einer Behörde festgelegt wird."
+          ],
+          "korrekt": 0,
+          "erklaerung": "Kurse entstehen aus Angebot und Nachfrage und werden von Erwartungen, Nachrichten und Stimmung beeinflusst. Ändern sich die Erwartungen, kann sich der Kurs bewegen, ohne dass sich die Gewinne des Unternehmens im selben Moment ändern."
+        },
+        "begriffe": [
+          "aktie",
+          "boerse",
+          "bid-ask-spread",
+          "marktkapitalisierung",
+          "risiko"
+        ]
+      },
+      {
+        "id": "boerse-basics-3",
+        "titel": "Von der Order ins Depot",
+        "dauer_min": 6,
+        "text": "Bis du eine Aktie oder einen ETF wirklich besitzt, sind einige Schritte nötig. Zuerst brauchst du ein Depot bei einer Bank oder einem Broker, also einem Vermittler für Wertpapiergeschäfte. Dort wird dein Wertpapierbestand verwahrt, und du kannst Orders aufgeben.\n\nEine Order ist der Auftrag, ein Wertpapier zu kaufen oder zu verkaufen. Du entscheidest, ob es eine Marketorder sein soll, die zum nächstmöglichen Kurs ausgeführt wird, oder eine Limitorder, die nur bis zu einem Preis ausgeführt wird, den du vorher festlegst. Eine Limitorder schützt dich vor einem unerwartet hohen Kaufpreis, kann aber unausgeführt bleiben, wenn der Kurs das Limit nie erreicht.\n\nBevor die Order ausgeführt wird, prüft dein Broker unter anderem, ob genug Geld auf dem Verrechnungskonto ist und ob es an der Börse einen passenden Handelspartner gibt. An der Börse treffen dann Kauf- und Verkaufsauftrag aufeinander. Der Preis, zu dem das geschieht, kann sich vom zuletzt angezeigten Kurs unterscheiden, besonders bei einer Marketorder.\n\nBeim Kauf fällt auch der Bid-Ask-Spread an, also die Spanne zwischen Geldkurs und Briefkurs. Dazu kommen die Gebühren deines Brokers. Diese Kosten klingen klein, summieren sich aber über viele Trades. Deshalb lohnt es sich, vorher zu rechnen, wie viel nach dem Kauf wirklich in deinem Depot landet.\n\nNach der Ausführung erscheinen die Wertpapiere in deinem Depot. Sie gehören dir und werden getrennt vom Vermögen der Bank verwahrt. Wertpapiere sind allerdings nicht durch die Einlagensicherung geschützt, und ihr Wert kann fallen, bis hin zum Totalverlust. Diese Lektion ist ein Bildungsbeitrag und keine Anlageberatung.",
+        "merksatz": "Eine Order ist dein Auftrag, die Ausführung ist der tatsächliche Handel. Prüfe vorher Kosten, Preisgrenze und Risiko.",
+        "mini_quiz": {
+          "frage": "Du möchtest eine Aktie kaufen und auf keinen Fall mehr als 40 Euro je Aktie bezahlen. Welche Order passt zu diesem Wunsch?",
+          "optionen": [
+            "Eine Marketorder, weil sie immer den besten Preis findet.",
+            "Eine Limitorder mit einem Limit von 40 Euro.",
+            "Eine Order ohne Preisangabe, denn die Börse hält den Preis automatisch bei 40 Euro.",
+            "Eine Sparplanorder, denn Sparpläne haben feste Preise."
+          ],
+          "korrekt": 1,
+          "erklaerung": "Eine Limitorder wird nur zu dem Preis oder günstiger ausgeführt. Wird der Kurs nie bei 40 Euro oder darunter gehandelt, bleibt die Order unausgeführt, und du zahlst eben nichts."
+        },
+        "begriffe": [
+          "depot",
+          "order",
+          "bid-ask-spread",
+          "boerse",
+          "etf"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aktien",
+    "titel": "Aktien",
+    "beschreibung": "Was du wirklich besitzt, wenn du eine Aktie kaufst: Unternehmen, Kurse, Chancen und vor allem die Risiken.",
+    "lektionen": [
+      {
+        "id": "aktien-1",
+        "titel": "Was ist eine Aktie?",
+        "dauer_min": 5,
+        "text": "Eine Aktie ist ein Anteil am Eigentum eines Unternehmens. Wenn du eine Aktie kaufst, gehört dir ein winziger Teil der Firma, ähnlich wie ein Stück eines großen Kuchens. Du bist dann Miteigentümerin oder Miteigentümer und nicht nur Kundin oder Kunde.\n\nAls Miteigentümerin oder Miteigentümer hast du bestimmte Rechte. Du darfst auf der Hauptversammlung, dem Treffen der Eigentümer, abstimmen und hast Anspruch auf einen Teil des Gewinns, den das Unternehmen ausschüttet. Diese Gewinnausschüttung heißt Dividende. Sie ist freiwillig: Zahlt ein Unternehmen keine Dividende oder kürzt sie, musst du das als Eigentümerin oder Eigentümer hinnehmen.\n\nDer Wert deiner Aktie hängt davon ab, wie sich das Unternehmen entwickelt und wie die Menschen seine Zukunft einschätzen. Gute Nachrichten können den Kurs steigen lassen, enttäuschende Zahlen oder eine schwache Wirtschaftslage können ihn nach unten ziehen. Wie groß das Unternehmen an der Börse ist, zeigt die Marktkapitalisierung: Aktienkurs mal Anzahl der ausgegebenen Aktien.\n\nAktien können über lange Zeit Erträge bringen, doch sie sind keine sichere Anlage. Der Kurs kann stark schwanken, und im schlimmsten Fall verlierst du dein eingesetztes Geld ganz, etwa wenn das Unternehmen insolvent wird. Einzelne Aktien bergen ein höheres Risiko als breit gestreute Anlagen, weil ein einzelnes Unternehmen besonders stark einbrechen kann. Wer breit streut, verteilt sein Geld auf viele Unternehmen und lässt so einzelne Rückschläge weniger stark durchschlagen.\n\nFür Anfängerinnen und Anfänger ist es wichtig, zuerst die Grundlagen zu verstehen, bevor sie Geld in einzelne Unternehmen stecken. Diese Lektion ist ein Bildungsbeitrag und keine Anlageberatung. Entscheidungen triffst du eigenverantwortlich.",
+        "merksatz": "Mit einer Aktie bist du Miteigentümerin oder Miteigentümer eines Unternehmens. Dein Geld ist dort nicht sicher, sondern schwankt mit dem Unternehmen und dem Markt.",
+        "mini_quiz": {
+          "frage": "Was bedeutet es, wenn du eine Aktie besitzt?",
+          "optionen": [
+            "Du hast dem Unternehmen einen Kredit gegeben und bekommst feste Zinsen.",
+            "Du bist gesetzlich gegen Kursverluste abgesichert.",
+            "Du musst das Unternehmen im Alltag mitfinanzieren.",
+            "Du besitzt einen Anteil am Unternehmen und hast Anspruch auf eine mögliche Dividende."
+          ],
+          "korrekt": 3,
+          "erklaerung": "Mit einer Aktie bist du Miteigentümerin oder Miteigentümer des Unternehmens. Eine Dividende wird nur gezahlt, wenn das Unternehmen Gewinn macht und die Hauptversammlung zustimmt; einen festen Zins oder eine Rückzahlungsgarantie gibt es nicht."
+        },
+        "begriffe": [
+          "aktie",
+          "dividende",
+          "marktkapitalisierung",
+          "boerse",
+          "risiko"
+        ]
+      },
+      {
+        "id": "aktien-2",
+        "titel": "Ein Unternehmen verstehen",
+        "dauer_min": 7,
+        "text": "Bevor du eine Aktie kaufst, lohnt sich ein Blick auf das Unternehmen dahinter. Stell dir ein Unternehmen wie einen Betrieb vor, der etwas herstellt oder eine Dienstleistung anbietet und damit Geld verdienen will. Als Aktionärin oder Aktionär bist du an diesem Betrieb beteiligt.\n\nEinen ersten Eindruck bekommst du aus dem Geschäftsmodell: Womit verdient die Firma ihr Geld? Wer sind die Kundinnen und Kunden? Ist das Geschäft stabil oder stark von der Konjunktur abhängig? Ein Unternehmen, das von wenigen Großkunden abhängt, trägt ein anderes Risiko als eines mit vielen kleinen Kunden.\n\nInteressant sind auch Umsatz und Gewinn. Der Umsatz ist das Geld, das ein Unternehmen mit seinen Produkten einnimmt; der Gewinn bleibt nach Abzug aller Kosten übrig. Einen Teil davon kann das Unternehmen als Dividende ausschütten. Ein wachsender Gewinn ist ein gutes Zeichen, doch entscheidend ist, ob dieses Wachstum auch künftig möglich ist. Vergangene Zahlen sind dafür ein Anhaltspunkt, aber keine Garantie.\n\nNeben den Zahlen helfen Schulden und Wettbewerb bei der Einschätzung. Hat ein Unternehmen viele Schulden, belasten Zinszahlungen den Gewinn, besonders wenn die Zinsen steigen. Starke Wettbewerber können Preise und Gewinnmargen unter Druck setzen. Auch die Größe des Unternehmens spielt eine Rolle; sie wird über die Marktkapitalisierung gemessen.\n\nEine Aktie zu verstehen heißt nicht, den Kurs von morgen vorherzusagen. Selbst ein bekanntes Unternehmen kann enttäuschen, und eine Aktie kann trotz guter Zahlen an Wert verlieren. Diese Lektion ist ein Bildungsbeitrag und keine Anlageberatung. Sie soll dir helfen, Fragen zu stellen, nicht, Kaufentscheidungen abzunehmen.",
+        "merksatz": "Ein Unternehmen ist mehr als ein Aktienkurs. Schau auf Geschäftsmodell, Gewinn, Schulden und Wettbewerb und bleib bescheiden bei Prognosen.",
+        "mini_quiz": {
+          "frage": "Ein Unternehmen verkauft mehr Produkte als im Vorjahr, macht aber weniger Gewinn. Woran kann das zum Beispiel liegen?",
+          "optionen": [
+            "Die Kosten sind stärker gestiegen als der Umsatz.",
+            "Aktienkurse dürfen nicht steigen, wenn der Umsatz wächst.",
+            "Ein höherer Umsatz bedeutet immer einen höheren Gewinn.",
+            "Die Börse hat den Gewinn falsch berechnet."
+          ],
+          "korrekt": 0,
+          "erklaerung": "Der Gewinn ist das, was nach Abzug aller Kosten vom Umsatz übrig bleibt. Wachsen die Kosten schneller als der Umsatz, kann der Gewinn sinken, obwohl mehr verkauft wurde."
+        },
+        "begriffe": [
+          "aktie",
+          "dividende",
+          "marktkapitalisierung",
+          "risiko"
+        ]
+      },
+      {
+        "id": "aktien-3",
+        "titel": "Einzelaktien: Chancen und Risiken",
+        "dauer_min": 7,
+        "text": "Eine Einzelaktie ist der direkte Anteil an einem einzigen Unternehmen. Wer gezielt in einzelne Aktien investiert, hofft darauf, dass genau dieses Unternehmen besonders erfolgreich wird. Als Eigentümerin oder Eigentümer kannst du von steigenden Kursen und Dividenden profitieren. Diesen Chancen stehen jedoch erhebliche Risiken gegenüber.\n\nDas größte Risiko ist die fehlende Streuung, auch Diversifikation genannt. Wenn dein gesamtes Geld in einer einzigen Aktie steckt und das Unternehmen in Schwierigkeiten gerät, trifft dich das unmittelbar. Ein einzelnes Unternehmen kann durch einen Skandal, einen misslungenen Produktstart oder eine Insolvenz sehr stark an Wert verlieren; im schlechtesten Fall ist dein Einsatz ganz weg. Bei einer breiten Streuung über viele Unternehmen verteilt sich dieses Risiko dagegen auf mehr Schultern.\n\nEinzelaktien schwanken oft stärker als ein breiter Markt. Wie stark ein Kurs schwankt, wird mit der Volatilität beschrieben. Manche Anlegerinnen und Anleger halten starke Schwankungen für eine Chance, weil ein kräftiger Kursanstieg schneller zu Buche schlägt. Doch Schwankungen lassen sich nicht zuverlässig vorhersagen. Wer in einem ungünstigen Moment verkaufen muss, macht aus einem vorübergehenden Kursrückgang leicht einen dauerhaften Verlust.\n\nHinzu kommt die Zeit, die du für die Auswahl und Beobachtung brauchst. Du musst Geschäftsberichte lesen, Nachrichten einordnen und deine Entscheidungen überdenken. Wer diese Arbeit nicht leisten möchte, ist mit einem breit gestreuten ETF möglicherweise besser aufgestellt. Das ist keine Empfehlung, sondern ein Hinweis darauf, dass der Aufwand zu deinen Möglichkeiten passen sollte.\n\nEinzelaktien können dein Depot bereichern, gehören aber nur mit Geld hinein, dessen vollständigen Verlust du verkraften könntest. Diese Lektion ist ein Bildungsbeitrag und keine Anlageberatung. Entscheidungen triffst du eigenverantwortlich und mit Bedacht.",
+        "merksatz": "Einzelaktien bieten die Chance auf besondere Erträge, verlangen aber Zeit, Wissen und die Fähigkeit, Verluste auszuhalten. Streuung bleibt auch hier ein wichtiger Schutz.",
+        "mini_quiz": {
+          "frage": "Warum ist das Risiko, mit einer Einzelaktie Geld zu verlieren, oft höher als bei einem breit gestreuten ETF?",
+          "optionen": [
+            "Weil Einzelaktien an der Börse nicht gehandelt werden können.",
+            "Weil ETFs immer eine feste Rendite zahlen.",
+            "Weil ein einzelnes Unternehmen unvorhersehbar einbrechen kann, während sich bei breiter Streuung Verluste auf viele Unternehmen verteilen.",
+            "Weil Einzelaktien staatlich versichert sind."
+          ],
+          "korrekt": 2,
+          "erklaerung": "Bei einer Einzelaktie hängt dein Ergebnis an einem einzigen Unternehmen. Bei einem breit gestreuten ETF verteilt sich dein Geld auf viele Firmen, sodass der Einbruch eines einzelnen Unternehmens weniger stark ins Gewicht fällt. Ausgeschlossen ist ein Verlust deshalb aber nicht."
+        },
+        "begriffe": [
+          "aktie",
+          "dividende",
+          "risiko",
+          "diversifikation",
+          "volatilitaet"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "etfs",
+    "titel": "ETFs",
+    "beschreibung": "Börsengehandelte Indexfonds verständlich erklärt: wie sie funktionieren, worauf du beim Auswählen achtest und was das für dein Risiko bedeutet.",
+    "lektionen": [
+      {
+        "id": "etfs-1",
+        "titel": "Was ist ein ETF?",
+        "dauer_min": 5,
+        "text": "ETF steht für Exchange Traded Fund, auf Deutsch etwa börsengehandelter Fonds. Ein ETF ist eine besondere Form eines Fonds: Er sammelt Geld vieler Anlegerinnen und Anleger und bildet damit einen Index nach. Du kannst seine Anteile wie Aktien an der Börse kaufen und verkaufen.\n\nEin Index ist ein Börsenbarometer, das die Entwicklung einer Gruppe von Wertpapieren zusammenfasst. Der DAX zum Beispiel steht für 40 große deutsche Unternehmen, der MSCI World für mehr als tausend Firmen aus entwickelten Ländern. Ein ETF auf den MSCI World kauft also viele dieser Aktien in einem festen Verhältnis. So bist du mit einem einzigen Kauf an hunderten Unternehmen beteiligt.\n\nWeil die Zusammensetzung eines Index festen Regeln folgt, muss beim ETF niemand täglich einzelne Aktien auswählen. Man spricht deshalb von passivem Anlegen. Das macht ETFs in der Regel günstiger als Fonds, bei denen ein Team aktiv entscheidet. Die laufenden Kosten eines ETFs werden mit der TER angegeben, der Total Expense Ratio.\n\nETFs gibt es für Aktien, Anleihen und andere Anlagearten. Manche sind breit über die ganze Welt gestreut, andere konzentrieren sich auf eine Region oder eine Branche. Ein weltweiter Aktien-ETF ist ebenfalls kein sicherer Hafen: Kurse können fallen, und auch hier ist ein Verlust bis hin zum Totalverlust möglich. Wie hoch das Risiko ist, hängt unter anderem davon ab, welche Anlageart der ETF abbildet.\n\nViele Menschen nutzen ETFs mit einem Sparplan, also mit regelmäßigen gleichbleibenden Beträgen. Für wen und in welcher Höhe das passt, hängt von der persönlichen Situation ab. Diese Lektion ist ein Bildungsbeitrag und keine Anlageberatung.",
+        "merksatz": "Ein ETF bündelt viele Wertpapiere in einem einzigen Fonds und bildet meist einen Index nach. Auch ETFs können an Wert verlieren.",
+        "mini_quiz": {
+          "frage": "Warum kann ein ETF auf den MSCI World als breit gestreut gelten?",
+          "optionen": [
+            "Weil er nur Aktien aus Deutschland enthält.",
+            "Weil er Anteile an sehr vielen Unternehmen aus verschiedenen Ländern bündelt.",
+            "Weil er garantiert keine Verluste macht.",
+            "Weil ein ETF automatisch jeden Tag neue Aktien kauft."
+          ],
+          "korrekt": 1,
+          "erklaerung": "Ein ETF auf den MSCI World bildet einen Index mit mehr als tausend Unternehmen aus vielen entwickelten Ländern nach. Dadurch verteilt sich dein Geld auf viele Firmen. Das senkt das Risiko eines Einzelunternehmens, schützt aber nicht vor einem fallenden Gesamtmarkt."
+        },
+        "begriffe": [
+          "etf",
+          "index",
+          "boerse",
+          "dax",
+          "msci-world"
+        ]
+      },
+      {
+        "id": "etfs-2",
+        "titel": "So funktioniert ein ETF",
+        "dauer_min": 6,
+        "text": "Hinter einem ETF steht eine Fondsgesellschaft, die das Geld der Anlegerinnen und Anleger einsammelt und nach den Regeln eines Index anlegt. Der ETF kauft also nicht willkürlich irgendwelche Aktien, sondern die im Index enthaltenen Wertpapiere in einer bestimmten Gewichtung. Große Unternehmen sind in vielen Indizes stärker vertreten als kleine.\n\nDamit die Anteile an der Börse handelbar sind, gibt es sogenannte Market Maker. Das sind Händler, die laufend An- und Verkaufspreise für den ETF stellen. So kannst du Anteile während der Handelszeiten erwerben oder verkaufen, ohne selbst direkt mit dem Fonds zu handeln. Der Preis des ETFs schwankt dabei mit dem Wert der enthaltenen Wertpapiere.\n\nBei der Nachbildung gibt es zwei Wege. Bei der physischen Replikation kauft der ETF tatsächlich die Aktien des Index. Bei der synthetischen Replikation kommt ein Tauschgeschäft mit einer Bank zum Einsatz, das die Wertentwicklung des Index abbilden soll. Beide Wege haben eigene Risiken; ein synthetischer ETF trägt zusätzlich das Risiko, dass der Tauschpartner ausfällt.\n\nDie laufenden Kosten werden mit der TER angegeben und dem Fondsvermögen entnommen. Wie nah ein ETF an seinem Index bleibt, zeigt die Tracking Difference: die Abweichung der ETF-Rendite von der Indexrendite, meist in Prozentpunkten pro Jahr. Eine kleine Abweichung ist ein Qualitätsmerkmal, aber keine Garantie für die Zukunft.\n\nOb ein ETF Dividenden ausschüttet oder thesauriert, also automatisch wieder anlegt, steht in den Fondsunterlagen. Auch ein gut nachgebildeter ETF bleibt dem Marktrisiko ausgesetzt: Fällt der Index, fällt in der Regel auch der ETF. Diese Lektion ist ein Bildungsbeitrag und keine Anlageberatung.",
+        "merksatz": "Ein ETF bildet die Regeln eines Index nach, nicht mehr und nicht weniger. Kosten und Nachbildungsart entscheiden mit darüber, wie eng das gelingt.",
+        "mini_quiz": {
+          "frage": "Ein ETF bildet einen Index nach, bleibt aber Jahr für Jahr etwas hinter dessen Wertentwicklung zurück. Was ist dafür eine plausible Erklärung?",
+          "optionen": [
+            "Der ETF hat vergessen, die Aktien des Index zu kaufen.",
+            "Der Index wird täglich neu erfunden.",
+            "ETFs dürfen grundsätzlich nicht mehr als die Hälfte des Index halten.",
+            "Die laufenden Kosten und andere Abweichungen bei der Nachbildung zehren an der Rendite."
+          ],
+          "korrekt": 3,
+          "erklaerung": "Kosten wie die TER, Steuern und die Art der Nachbildung führen dazu, dass die ETF-Rendite leicht von der Indexrendite abweicht. Diese Abweichung wird als Tracking Difference beschrieben."
+        },
+        "begriffe": [
+          "etf",
+          "index",
+          "ter",
+          "tracking-difference",
+          "thesaurierung"
+        ]
+      },
+      {
+        "id": "etfs-3",
+        "titel": "ETFs auswählen – ohne Kaufempfehlung",
+        "dauer_min": 7,
+        "text": "Wie bei jedem Produkt lohnt sich auch bei ETFs ein Blick auf die Details. Eine Empfehlung für einen bestimmten ETF kann und will dieser Kurs nicht geben. Stattdessen lernst du Kriterien kennen, mit denen du selbst vergleichen kannst. Welches Gewicht du welchem Kriterium gibst, hängt von deinem Ziel und deiner Risikobereitschaft ab.\n\nDas erste Kriterium ist die Streuung: Welchen Index bildet der ETF nach? Ein weltweiter Aktien-ETF verteilt dein Geld auf viele Länder und Unternehmen, ein Länder-ETF nur auf einen kleinen Ausschnitt. Danach folgen die Kosten: Die TER zeigt die laufenden Kosten pro Jahr, und die Tracking Difference zeigt, wie eng der ETF seinen Index begleitet. Ein niedriger TER-Wert allein macht einen ETF noch nicht zur besten Wahl.\n\nAuch das Fondsvolumen ist wichtig. Ein sehr kleiner Fonds kann bei schwierigen Marktlagen eher geschlossen werden oder seine Anteile schwerer handelbar machen. Bei der Replikation stehen physische und synthetische ETFs zur Wahl; manche Anlegerinnen und Anleger bevorzugen die einfachere physische Variante. Wer den ETF in einem Sparplan nutzt, sollte prüfen, ob er sparplanfähig ist und ab welcher Summe.\n\nBei der Ausschüttung hast du die Wahl zwischen ausschüttenden und thesaurierenden ETFs. Ausschüttende ETFs zahlen Erträge regelmäßig aus, thesaurierende ETFs legen sie automatisch wieder an. Beide sind möglich; achte darauf, ob du regelmäßige Auszahlungen möchtest oder lieber kontinuierlich reinvestierst. Wer beim nachhaltigen Investieren auf Umwelt und Soziales achten möchte, findet zudem ETFs, die Nachhaltigkeitskriterien anwenden; prüfe hier genau, welche Ausschlüsse und Ziele der Fonds nennt.\n\nAm Ende steht keine richtige Antwort für alle, sondern eine Auswahl, die zu dir passt und deren Risiken du verstehst. Auch der beste Kriterienkatalog schützt nicht vor Kursverlusten. Diese Lektion ist ein Bildungsbeitrag und keine Anlageberatung.",
+        "merksatz": "Eine gute Auswahl beginnt mit Fragen, nicht mit einem Tipp. Prüfe Streuung, Kosten, Fondsvolumen, Replikation, Ausschüttung und Nachhaltigkeit und bleib dir deiner Risiken bewusst.",
+        "mini_quiz": {
+          "frage": "Du vergleichst zwei ETFs auf denselben Index. ETF A hat eine TER von 0,50 Prozent, ETF B eine TER von 0,15 Prozent. Welche Schlussfolgerung ist am ehesten gerechtfertigt?",
+          "optionen": [
+            "ETF B ist zunächst günstiger, aber auch Fondsvolumen, Tracking Difference und Replikation sollten geprüft werden.",
+            "ETF B ist automatisch die bessere Wahl.",
+            "ETF A ist immer riskanter.",
+            "Die TER ist die einzige Kostenart, die bei ETFs anfällt."
+          ],
+          "korrekt": 0,
+          "erklaerung": "Die TER ist ein wichtiger Kostenfaktor, aber nicht das einzige Kriterium. Auch ein günstiger ETF kann eine ungünstige Tracking Difference haben, sehr klein sein oder synthetisch nachbilden. Deshalb lohnt der Gesamtblick."
+        },
+        "begriffe": [
+          "etf",
+          "ter",
+          "tracking-difference",
+          "ausschuettung",
+          "nachhaltiges-investieren"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fonds",
+    "titel": "Fonds",
+    "beschreibung": "Von der Idee der gemeinsamen Geldanlage bis zu Kosten und aktiver versus passiver Verwaltung: Fonds Schritt für Schritt erklärt.",
+    "lektionen": [
+      {
+        "id": "fonds-1",
+        "titel": "Was ist ein Fonds?",
+        "dauer_min": 5,
+        "text": "Ein Fonds ist eine Sammlung von Wertpapieren, die von einer Fondsgesellschaft für viele Anlegerinnen und Anleger verwaltet wird. Statt einzelne Aktien oder Anleihen zu kaufen, erwirbst du Anteile an diesem gemeinsamen Topf. Dein Geld wird dann nach einem festgelegten Plan investiert.\n\nDer Grundgedanke ist einfach: Viele kleine Beträge ergeben zusammen eine große Summe. So kann die Fondsgesellschaft breit streuen und auch viele verschiedene Wertpapiere kaufen. Für dich bedeutet das, dass du bereits mit einem kleinen Betrag an vielen Unternehmen oder Schuldnern beteiligt sein kannst. Du musst also nicht selbst jede einzelne Aktie auswählen und beobachten. Diese Streuung, auch Diversifikation genannt, ist der wichtigste Vorteil eines Fonds.\n\nFonds gibt es für verschiedene Anlagearten. Ein Aktienfonds investiert hauptsächlich in Aktien, ein Anleihenfonds in Anleihen, also in Kredite an Staaten oder Unternehmen. Es gibt auch Mischfonds, die beides kombinieren. Bei einem ETF handelt es sich um eine besondere Fondsvariante: Er wird an der Börse gehandelt und bildet meist einen Index nach.\n\nDie Fondsgesellschaft verwaltet das Geld und berechnet dafür laufende Kosten. Bei aktiv gemanagten Fonds entscheidet ein Team, welche Wertpapiere gekauft oder verkauft werden; bei passiven Fonds, etwa ETFs, gibt der Index die Auswahl vor. Die Wertentwicklung eines Fonds hängt vom Markt und von den Entscheidungen des Managements ab.\n\nEin Fonds schützt nicht vor Verlusten. Die Kurse können fallen, und im schlimmsten Fall droht ein Totalverlust des angelegten Geldes. Auch ein breit gestreuter Fonds kann an Wert verlieren, wenn die Märkte insgesamt fallen. Diese Lektion ist ein Bildungsbeitrag und keine Anlageberatung.",
+        "merksatz": "Ein Fonds bündelt das Geld vieler Menschen und legt es nach Regeln in vielen Wertpapieren an. Die Streuung ist sein Kern, eine Gewinngarantie ist er nicht.",
+        "mini_quiz": {
+          "frage": "Was ist der grundlegende Unterschied zwischen einem Fonds und einer einzelnen Aktie?",
+          "optionen": [
+            "Ein Fonds bringt immer eine garantierte Rendite, eine Aktie nicht.",
+            "Ein Fonds kann nicht an der Börse gehandelt werden.",
+            "Ein Fonds bündelt das Geld vieler Anlegerinnen und Anleger und legt es in vielen Wertpapieren an, eine Aktie ist ein Anteil an einem einzelnen Unternehmen.",
+            "Ein Fonds gehört immer einer einzigen Person."
+          ],
+          "korrekt": 2,
+          "erklaerung": "Ein Fonds bündelt viele Einzahlungen und streut sie über verschiedene Wertpapiere. Eine Aktie steht dagegen für einen Anteil an genau einem Unternehmen. Beide können an Wert verlieren."
+        },
+        "begriffe": [
+          "fonds",
+          "etf",
+          "aktie",
+          "anleihe",
+          "diversifikation"
+        ]
+      },
+      {
+        "id": "fonds-2",
+        "titel": "Aktiv oder passiv?",
+        "dauer_min": 6,
+        "text": "Bei Fonds gibt es zwei grundsätzliche Herangehensweisen: aktiv und passiv. Aktiv bedeutet, dass ein Fondsmanagement selbst entscheidet, welche Wertpapiere gekauft und verkauft werden. Passiv bedeutet, dass ein Fonds einen vorgegebenen Index nachbildet und dessen Regeln automatisch folgt. Beide Ansätze verfolgen dasselbe Ziel: dein Geld am Kapitalmarkt anzulegen.\n\nAktive Fonds setzen darauf, dass ein Team den Markt besser einschätzt als andere und dadurch eine höhere Rendite erzielt. Dafür analysieren die Managerinnen und Manager Unternehmen, Märkte und Wirtschaftsdaten. Das kostet Zeit und Geld, und die höheren Kosten schlagen sich in der TER nieder, also in den laufenden Kosten des Fonds.\n\nPassive Fonds, meist ETFs, verzichten auf diese Einzelauswahl. Sie kaufen die Wertpapiere des Index in der vorgegebenen Gewichtung. Dadurch sind sie meist günstiger und transparenter, weil du genau weißt, was im Fonds steckt. Ein Nachteil ist, dass passive Fonds Schwächen des Index nicht ausgleichen: Fällt der ganze Markt, fällt der ETF mit. Wie eng die Nachbildung gelingt, beschreibt die Tracking Difference, also die Abweichung von der Indexentwicklung.\n\nOb aktiv oder passiv besser ist, lässt sich nicht pauschal sagen. Manche aktive Fonds schlagen ihren Vergleichsindex, andere bleiben dahinter zurück, und ob das auch künftig gelingt, ist offen. Die vergangene Wertentwicklung ist dafür kein verlässlicher Hinweis. Wer sich für einen Fonds interessiert, sollte deshalb Kosten, Strategie und Risiken in Ruhe vergleichen.\n\nFür beide Formen gilt: Anlegen birgt Risiken, und ein Verlust bis hin zum Totalverlust ist möglich. Diese Lektion ist ein Bildungsbeitrag und keine Anlageberatung.",
+        "merksatz": "Aktiv heißt, dass jemand selbst entscheidet, passiv heißt, dass ein Index die Regeln vorgibt. Weder das eine noch das andere ist automatisch besser.",
+        "mini_quiz": {
+          "frage": "Worin liegt der wesentliche Unterschied zwischen einem aktiv verwalteten Fonds und einem ETF?",
+          "optionen": [
+            "Ein ETF wird nicht an der Börse gehandelt.",
+            "Ein aktiver Fonds wird von einem Team verwaltet, das die Auswahl selbst trifft, während ein ETF meist einen Index nachbildet.",
+            "Ein aktiver Fonds hat immer niedrigere Kosten.",
+            "Ein ETF garantiert eine höhere Rendite."
+          ],
+          "korrekt": 1,
+          "erklaerung": "Aktiv heißt, dass Menschen die Wertpapiere auswählen und laufend anpassen. Passiv heißt, dass ein Index die Auswahl bestimmt; die meisten ETFs arbeiten passiv."
+        },
+        "begriffe": [
+          "fonds",
+          "etf",
+          "index",
+          "ter",
+          "tracking-difference"
+        ]
+      },
+      {
+        "id": "fonds-3",
+        "titel": "Kosten, die du kennen solltest",
+        "dauer_min": 6,
+        "text": "Kosten sind bei Geldanlagen ein stiller Begleiter: Sie fallen oft nicht spektakulär auf, schmälern aber über Jahre die Rendite. Bei Fonds gibt es verschiedene Kostenarten. Manche zahlst du direkt beim Kauf, andere werden laufend dem Fondsvermögen entnommen und tauchen deshalb nicht als eigener Posten auf deinem Konto auf.\n\nDie wichtigste laufende Kennzahl ist die TER, also die Total Expense Ratio. Sie gibt an, welcher Anteil des Fondsvermögens pro Jahr für die Verwaltung des Fonds abgezogen wird. Eine TER von 0,20 Prozent bedeutet bei 1000 Euro angelegtem Geld rechnerisch etwa 2 Euro Kosten im Jahr. Bei einem aktiv verwalteten Fonds kann die TER deutlich höher liegen als bei einem ETF.\n\nBeim Kauf kann zusätzlich ein Ausgabeaufschlag anfallen. Das ist ein Aufschlag auf den Preis, den du an die Fondsgesellschaft oder den Vertrieb zahlst. Bei ETFs und über Börsen handelt man meist ohne Ausgabeaufschlag, dafür fallen Ordergebühren deines Brokers an. Auch der Bid-Ask-Spread zwischen Kauf- und Verkaufspreis kostet dich etwas.\n\nWeniger sichtbar sind die Kosten deiner eigenen Aktivität. Wer häufig kauft und verkauft, zahlt viele Gebühren und verliert außerdem den Zinseszinseffekt, weil das Geld häufiger nicht investiert ist. Ein langfristiger Vergleich lohnt sich: Schon ein Unterschied von 0,5 Prozentpunkten pro Jahr kann über Jahrzehnte einen spürbaren Unterschied machen.\n\nBei der Auswahl solltest du deshalb nicht nur auf die TER schauen, sondern alle Kosten zusammen betrachten und die Rendite immer nach Kosten beurteilen. Garantierte Erträge gibt es auch hier nicht, und Verluste bis hin zum Totalverlust sind möglich. Diese Lektion ist ein Bildungsbeitrag und keine Anlageberatung.",
+        "merksatz": "Kosten wirken still, aber über Jahre spürbar. Vergleiche deshalb die Gesamtkosten und beurteile die Rendite immer nach Kosten.",
+        "mini_quiz": {
+          "frage": "Zwei ETFs auf denselben Index: Der eine hat eine TER von 0,10 Prozent, der andere von 0,45 Prozent. Was bedeutet das für dich?",
+          "optionen": [
+            "Der teurere ETF ist immer die bessere Wahl, weil er mehr leistet.",
+            "Die TER fällt nur einmal beim Kauf an.",
+            "Die TER hat keinerlei Einfluss auf die Rendite.",
+            "Der günstigere ETF belastet die Rendite rein rechnerisch weniger, trotzdem sollten weitere Kosten und Kriterien geprüft werden."
+          ],
+          "korrekt": 3,
+          "erklaerung": "Die TER wird laufend aus dem Fondsvermögen entnommen und mindert damit die Rendite. Ein niedrigerer Wert ist zunächst ein Vorteil, ersetzt aber nicht den Blick auf Ausgabeaufschlag, Ordergebühren, Spread und die Qualität der Nachbildung."
+        },
+        "begriffe": [
+          "fonds",
+          "etf",
+          "ter",
+          "bid-ask-spread",
+          "zinseszins"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "risiko-diversifikation",
+    "titel": "Risiko & Diversifikation",
+    "beschreibung": "Risiken erkennen, klug streuen und eine Anlagestrategie finden, die zu deinem Leben passt.",
+    "lektionen": [
+      {
+        "id": "risiko-diversifikation-1",
+        "titel": "Risiko verstehen",
+        "dauer_min": 5,
+        "text": "Risiko klingt nach einem unguten Gefühl, ist aber etwas sehr Konkretes: Es beschreibt die Möglichkeit, dass du mit einer Geldanlage Geld verlierst. Das kann ein kleiner Verlust sein, ein großer Teil des Einsatzes oder im schlimmsten Fall der Totalverlust, also der vollständige Verlust deines angelegten Geldes. Wer sein Geld anlegt, muss dieses Risiko ernst nehmen.\n\nRisiko hat viele Gesichter. Da ist das Marktrisiko: Fallen die Kurse insgesamt, betrifft das fast alle Aktien. Da ist das Einzelrisiko: Ein bestimmtes Unternehmen gerät in Schwierigkeiten, während es dem Markt sonst gut geht. Bei Anleihen kann der Schuldner ausfallen, und bei allen Anlagen nagt die Inflation an der Kaufkraft deines Geldes.\n\nEng mit dem Risiko verbunden ist die Volatilität. Sie beschreibt, wie stark der Kurs eines Wertpapiers um seinen Durchschnitt herum schwankt. Eine Aktie, die kräftig rauf und runter geht, ist volatiler als eine ruhige Anleihe. Hohe Volatilität ist unangenehm, weil sie dich in Versuchung führt, in einem schlechten Moment zu verkaufen.\n\nBesonders riskant sind Hebelprodukte und Derivate. Ein Derivat ist ein Finanzinstrument, dessen Wert von einem anderen Wert abhängt, etwa von einer Aktie oder einem Index. Mit einem Hebel kannst du mit kleinem Einsatz auf große Preisbewegungen setzen; Gewinne und Verluste fallen dann überproportional aus. Solche Produkte können sehr schnell zum Totalverlust führen und eignen sich für Anfängerinnen und Anfänger in der Regel nicht.\n\nRisiko und Rendite gehören zusammen. Höhere erwartete Erträge lassen sich in der Regel nur mit höherem Risiko erreichen; eine sichere Geldanlage mit hoher Rendite gibt es nicht. Vergangene Renditen sind keine Garantie für die Zukunft. Deshalb ist die entscheidende Frage nicht, wie du das Risiko ganz vermeidest, sondern wie viel Risiko du tragen kannst, ohne dein Ziel aus den Augen zu verlieren.\n\nAchte auf deinen Anlagehorizont: Je länger du Zeit hast, desto eher kannst du kurze Tiefs aussitzen. Geld, das du bald brauchst, gehört dagegen nicht in schwankungsanfällige Anlagen. Diese Lektion ist ein Bildungsbeitrag und keine Anlageberatung.",
+        "merksatz": "Risiko heißt, dass dein Geld weniger wert werden kann, im Extremfall bis zum Totalverlust. Je höher die erhoffte Rendite, desto mehr Risiko musst du in der Regel tragen.",
+        "mini_quiz": {
+          "frage": "Du brauchst dein Auto in sechs Monaten dringend und willst dafür Geld anlegen. Warum sind stark schwankende Aktien dafür meist ungeeignet?",
+          "optionen": [
+            "Weil der Kurs bis dahin fallen könnte und du dann im schlechten Moment verkaufen müsstest.",
+            "Weil Aktien immer nur im Ausland gehandelt werden.",
+            "Weil Aktien keine Rendite bringen können.",
+            "Weil Aktien nur für alte Menschen geeignet sind."
+          ],
+          "korrekt": 0,
+          "erklaerung": "Je kürzer der Anlagehorizont, desto weniger Zeit bleibt, um Kursrückgänge auszusitzen. Müsstest du in einem Tief verkaufen, würde aus einem vorübergehenden Verlust ein dauerhafter."
+        },
+        "begriffe": [
+          "risiko",
+          "rendite",
+          "volatilitaet",
+          "hebel",
+          "derivat"
+        ]
+      },
+      {
+        "id": "risiko-diversifikation-2",
+        "titel": "Warum Streuung hilft",
+        "dauer_min": 6,
+        "text": "Stell dir einen Eierkorb vor: Wer alle Eier in denselben Korb legt und stolpert, hat plötzlich keins mehr. In der Geldanlage ist es ähnlich. Wer sein gesamtes Vermögen in eine einzige Aktie steckt, ist davon abhängig, dass genau dieses Unternehmen erfolgreich bleibt. Geht es schief, trifft es dich mit voller Wucht. Denn dann hängt dein finanzielles Wohl an einem einzigen Unternehmen.\n\nDiversifikation, also Streuung, ist die Antwort auf dieses Problem. Du verteilst dein Geld auf viele verschiedene Unternehmen, Länder und Anlagearten. Fällt eine Aktie, macht das im Gesamtbild weniger aus. Besonders wirksam ist die Streuung über Branchen und Regionen, die sich unterschiedlich entwickeln. Wichtig ist, dass die Anlagen nicht alle von denselben Entwicklungen abhängen.\n\nFür Anfängerinnen und Anfänger bieten sich breit gestreute ETFs als einfacher Weg an, um viele Unternehmen mit einem einzigen Kauf abzudecken. Ein weltweiter Aktien-ETF enthält hunderte Firmen aus verschiedenen Ländern. Wichtig zu wissen: Auch ein solcher ETF kann fallen, wenn der gesamte Markt schwächelt. Streuung senkt das Risiko einzelner Unternehmen, beseitigt aber nicht das Marktrisiko.\n\nStreuung funktioniert nicht nur innerhalb einer Anlageart. Auch die Mischung aus Aktien, Anleihen und einem Notgroschen auf dem Tagesgeldkonto gehört zu einem durchdachten Portfolio. Wie viel du wovon hältst, hängt von deinen Zielen, deinem Zeithorizont und deiner Risikobereitschaft ab.\n\nMit der Zeit verschieben sich die Anteile deiner Anlagen, weil sich die Kurse unterschiedlich entwickeln. Rebalancing bedeutet, die ursprüngliche Aufteilung gelegentlich wiederherzustellen. So bleibt dein Portfolio so gestreut, wie du es geplant hast. Diese Lektion ist ein Bildungsbeitrag und keine Anlageberatung.",
+        "merksatz": "Streuung verteilt Risiken auf viele Schultern, statt alles auf eine Karte zu setzen. Sie senkt einzelne Risiken, schützt aber nicht vor einem fallenden Gesamtmarkt.",
+        "mini_quiz": {
+          "frage": "Du besitzt Aktien von zehn Unternehmen, die alle Strom erzeugen. Warum ist das keine gute Streuung?",
+          "optionen": [
+            "Weil zehn Aktien grundsätzlich zu wenige sind, um überhaupt an der Börse gehandelt zu werden.",
+            "Weil Stromunternehmen keine Dividenden zahlen dürfen.",
+            "Weil alle Unternehmen von denselben Branchenrisiken betroffen sein können und die Kurse deshalb gemeinsam fallen könnten.",
+            "Weil Streuung nur mit Anleihen funktioniert."
+          ],
+          "korrekt": 2,
+          "erklaerung": "Streuung wirkt vor allem, wenn die Anlagen nicht alle gleichzeitig von denselben Entwicklungen abhängen. Zehn Unternehmen aus einer Branche können durch einen einzigen Preisschock gemeinsam unter Druck geraten."
+        },
+        "begriffe": [
+          "diversifikation",
+          "etf",
+          "portfolio",
+          "rebalancing",
+          "risiko"
+        ]
+      },
+      {
+        "id": "risiko-diversifikation-3",
+        "titel": "Deine persönliche Anlagestrategie",
+        "dauer_min": 7,
+        "text": "Eine Anlagestrategie ist kein geheimer Trick, sondern eine Antwort auf einfache Fragen: Wofür lege ich Geld an, wann brauche ich es, und wie viel Schwankung halte ich aus? Wer diese Fragen für sich beantwortet, trifft Entscheidungen ruhiger und lässt sich nicht von jeder Kursbewegung treiben.\n\nDer erste Baustein sind dein Ziel und dein Zeithorizont. Geld für ein neues Auto in zwei Jahren braucht eine andere Lösung als Geld für die Rente in zwanzig Jahren. Kurzfristige Ziele vertragen kaum Schwankungen und gehören eher auf ein Tagesgeldkonto. Für langfristige Ziele können schwankungsanfälligere Anlagen sinnvoll sein, wenn du Rückgänge aussitzen kannst.\n\nDer zweite Baustein ist dein Notgroschen. Bevor du anfängst zu investieren, solltest du eine Reserve für unerwartete Ausgaben haben, damit du im Notfall nicht bei fallenden Kursen verkaufen musst. Als Orientierung gelten drei bis sechs Monatsausgaben. Der Notgroschen soll vor allem sicher und schnell verfügbar sein; die Inflation nagt langfristig an seiner Kaufkraft, weshalb er nicht als Renditeanlage gedacht ist. Der dritte Baustein ist deine Risikobereitschaft: Wie würdest du reagieren, wenn dein Depot innerhalb eines Jahres zwanzig Prozent an Wert verliert?\n\nDer vierte Baustein ist die Umsetzung. Viele Menschen starten mit einem Sparplan, also mit regelmäßigen gleichbleibenden Beträgen. So verteilen sich die Käufe über die Zeit, und du musst nicht den perfekten Einstiegszeitpunkt treffen. Ein breit gestreutes Portfolio aus wenigen Bausteinen lässt sich leichter im Blick behalten als eine lange Liste einzelner Wetten.\n\nSchließlich gehört zur Strategie, sie gelegentlich zu überprüfen. Hat sich dein Leben verändert, dürfen sich auch dein Portfolio und deine Sparrate anpassen. Diese Lektion ist ein Bildungsbeitrag und keine Anlageberatung; sie kann dir Fragen erleichtern, aber keine persönliche Beratung ersetzen.",
+        "merksatz": "Eine gute Strategie passt zu deinem Leben: Sie kennt dein Ziel, deinen Zeithorizont und deine Belastbarkeit. Überprüfe sie in Ruhe und lass dich nicht von kurzfristigen Kursschwankungen treiben.",
+        "mini_quiz": {
+          "frage": "Du planst in zwölf Monaten eine größere Reparatur und hast noch keinen Notgroschen. Was ist eine sinnvolle Überlegung?",
+          "optionen": [
+            "Du solltest das Geld trotzdem vollständig in eine einzelne Aktie stecken, weil die Rendite dann höher sein kann.",
+            "Du solltest zuerst eine leicht verfügbare Reserve aufbauen, bevor du Geld in schwankungsanfällige Anlagen steckst.",
+            "Du brauchst keinen Notgroschen, weil Aktien jederzeit zum gleichen Preis verkauft werden können.",
+            "Du solltest einen Kredit aufnehmen, um zusätzlich Aktien zu kaufen."
+          ],
+          "korrekt": 1,
+          "erklaerung": "Ein Notgroschen sorgt dafür, dass du unerwartete Ausgaben bezahlen kannst, ohne Anlagen in einem ungünstigen Moment zu verkaufen. Wie hoch die Reserve sein sollte, hängt von deinen monatlichen Ausgaben ab."
+        },
+        "begriffe": [
+          "risiko",
+          "portfolio",
+          "notgroschen",
+          "sparplan",
+          "inflation"
+        ]
+      }
+    ]
+  }
+]

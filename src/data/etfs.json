@@ -249,7 +249,7 @@
     "risiko": 2,
     "rendite_5j_pa": 0.2,
     "tracking_difference": 0.12,
-    "beschreibung": "Der ETF bildet den Bloomberg Euro Government Bond Index nach und enthält Staatsanleihen aus der Eurozone. Die Anleihen stammen von Ländern mit unterschiedlicher Bonität und Laufzeit. Als Anleihen-ETF reagiert er stärker auf Zinsänderungen als auf Aktienkurse und ist daher niedriger im Risiko eingestuft."
+    "beschreibung": "Der ETF bildet den Bloomberg Euro Treasury Bond Index nach und enthält Staatsanleihen aus der Eurozone. Die Anleihen stammen von Ländern mit unterschiedlicher Bonität und Laufzeit. Als Anleihen-ETF reagiert er stärker auf Zinsänderungen als auf Aktienkurse und ist daher niedriger im Risiko eingestuft."
   },
   {
     "id": "ishares-core-euro-corporate-bond",
@@ -291,7 +291,7 @@
     "risiko": 1,
     "rendite_5j_pa": 1.8,
     "tracking_difference": 0.08,
-    "beschreibung": "Der ETF bildet den ICE US Treasury 0-1 Year Bond Index nach und hält kurzlaufende US-Staatsanleihen mit einer Restlaufzeit von höchstens einem Jahr. Durch die kurze Laufzeit reagieren die Kurse nur wenig auf Zinsänderungen. Das macht ihn zu einem Baustein mit geringen Kursschwankungen, eingestuft mit Risiko 1."
+    "beschreibung": "Der ETF bildet den ICE US Treasury Short Bond Index nach und hält kurzlaufende US-Staatsanleihen mit einer Restlaufzeit von höchstens einem Jahr. Durch die kurze Laufzeit reagieren die Kurse nur wenig auf Zinsänderungen. Das macht ihn zu einem Baustein mit geringen Kursschwankungen, eingestuft mit Risiko 1."
   },
   {
     "id": "ishares-euro-green-bond",
@@ -312,6 +312,6 @@
     "risiko": 2,
     "rendite_5j_pa": 0.6,
     "tracking_difference": 0.25,
-    "beschreibung": "Der ETF bildet den Bloomberg MSCI Euro Green Bond Index nach und investiert in Anleihen, die Projekte mit ökologischem Nutzen finanzieren. Emittenten sind unter anderem Staaten, Banken und Unternehmen aus der Eurozone. Der Fonds verbindet damit Nachhaltigkeit mit den typischen Eigenschaften von Anleihen."
+    "beschreibung": "Der ETF investiert in grüne Anleihen aus der Eurozone, die Projekte mit ökologischem Nutzen finanzieren. Emittenten sind unter anderem Staaten, Banken und Unternehmen. Der Fonds verbindet damit Nachhaltigkeit mit den typischen Eigenschaften von Anleihen."
   }
 ]
