@@ -23,10 +23,10 @@ export function formatProzent(value: number, fractionDigits = 1) {
   }).format(value)} %`;
 }
 
-/** Historische Wertentwicklung pro Jahr – immer mit "p. a." und ohne Garantie. */
+/** Historische Wertentwicklung pro Jahr – bewusst ohne Abkürzung und ohne Garantie. */
 export function formatRendite(value: number) {
   const sign = value > 0 ? "+" : "";
-  return `${sign}${formatProzent(value, 1)} p. a.`;
+  return `${sign}${formatProzent(value, 1)} pro Jahr`;
 }
 
 /** Fondsvolumen kompakt: 79500 -> "79,5 Mrd. €", 1500 -> "1.500 Mio. €". */
@@ -58,4 +58,3 @@ export function formatDatum(iso: string) {
 export function clamp(value: number, min: number, max: number) {
   return Math.min(Math.max(value, min), max);
 }
-

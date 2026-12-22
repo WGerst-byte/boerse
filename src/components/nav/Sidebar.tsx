@@ -2,12 +2,83 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ShieldCheck } from "lucide-react";
+import { ArrowRight, CheckCircle2 } from "lucide-react";
 
 import { Brand } from "@/components/Brand";
+import { useStoreHydrated } from "@/components/StoreHydrator";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { dashboardItem, isNavActive, sidebarGroups } from "@/components/nav/nav-items";
+import { Progress } from "@/components/ui/progress";
+import { Skeleton } from "@/components/ui/skeleton";
+import { lessons, totalLessons } from "@/lib/content";
+import { useProgressStore } from "@/lib/store";
 import { cn } from "@/lib/utils";
+
+function SidebarProgress() {
+  const hydrated = useStoreHydrated();
+  const completedLessonIds = useProgressStore(
+    (state) => state.completedLessonIds,
+  );
+
+  if (!hydrated) {
+    return (
+      <div className="rounded-xl border border-border/70 bg-muted/40 p-3.5">
+        <Skeleton className="h-4 w-36" />
+        <Skeleton className="mt-3 h-2 w-full" />
+        <Skeleton className="mt-3 h-4 w-28" />
+      </div>
+    );
+  }
+
+  const validIds = new Set(lessons.map((lektion) => lektion.id));
+  const completedCount = completedLessonIds.filter((id) =>
+    validIds.has(id),
+  ).length;
+  const percent =
+    totalLessons > 0 ? Math.round((completedCount / totalLessons) * 100) : 0;
+  const nextLesson = lessons.find(
+    (lektion) => !completedLessonIds.includes(lektion.id),
+  );
+  const allDone = completedCount >= totalLessons;
+  const href = allDone
+    ? "/quiz"
+    : nextLesson
+      ? `/lernen/${nextLesson.modulId}?lektion=${nextLesson.id}`
+      : "/lernen";
+
+  return (
+    <div className="rounded-xl border border-border/70 bg-muted/40 p-3.5">
+      <div className="flex items-center justify-between gap-2">
+        <span className="flex items-center gap-1.5 text-xs font-semibold text-foreground">
+          <CheckCircle2
+            className="h-3.5 w-3.5 text-blue-600 dark:text-blue-400"
+            aria-hidden="true"
+          />
+          Dein Lernfortschritt
+        </span>
+        <span className="text-[11px] font-medium tabular-nums text-muted-foreground">
+          {completedCount}/{totalLessons}
+        </span>
+      </div>
+      <Progress
+        value={percent}
+        className="mt-2.5"
+        aria-label={`Lernfortschritt: ${completedCount} von ${totalLessons} Lektionen`}
+      />
+      <Link
+        href={href}
+        className="mt-1 inline-flex min-h-11 items-center gap-1.5 rounded-lg text-xs font-semibold text-blue-700 transition-colors hover:text-blue-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring dark:text-blue-300 dark:hover:text-blue-200"
+      >
+        {allDone
+          ? "Weiter zum Quiz"
+          : completedCount === 0
+            ? "Erste Lektion starten"
+            : "Weiterlernen"}
+        <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+      </Link>
+    </div>
+  );
+}
 
 export function Sidebar() {
   const pathname = usePathname();
@@ -83,28 +154,16 @@ export function Sidebar() {
       </nav>
 
       <div className="shrink-0 space-y-3 border-t border-border/60 p-4">
-        <div className="rounded-xl border border-border/70 bg-muted/50 p-3.5">
-          <div className="flex items-start gap-2.5">
-            <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-emerald-50 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300">
-              <ShieldCheck className="h-4 w-4" aria-hidden="true" />
-            </span>
-            <div>
-              <p className="text-xs font-semibold text-foreground">
-                Deine Daten bleiben bei dir
-              </p>
-              <p className="mt-1 text-[11px] leading-relaxed text-muted-foreground">
-                Profil, Fortschritt und Watchlist werden nur lokal in deinem
-                Browser gespeichert.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div className="flex items-center justify-between px-1">
-          <span className="text-xs text-muted-foreground">Darstellung</span>
+        <SidebarProgress />
+        <div className="flex items-center justify-between gap-2 px-1">
+          <span className="text-[11px] leading-tight text-muted-foreground">
+            Lokal gespeichert.
+            <br />
+            Kein Konto nötig.
+          </span>
           <ThemeToggle />
         </div>
       </div>
     </aside>
   );
 }
-
