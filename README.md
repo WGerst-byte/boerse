@@ -7,12 +7,15 @@
 ![Next.js](https://img.shields.io/badge/Next.js-14.2-000000?logo=nextdotjs&logoColor=white)
 [![CI](https://github.com/WGerst-byte/boerse/actions/workflows/ci.yml/badge.svg)](https://github.com/WGerst-byte/boerse/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/WGerst-byte/boerse?display_name=tag&sort=semver)](https://github.com/WGerst-byte/boerse/releases/tag/v1.0.0)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-finanzpfad--jet.vercel.app-10B981?logo=vercel&logoColor=white)](https://finanzpfad-jet.vercel.app)
 
 **Finanzwissen, das Schritt für Schritt trägt.**
 
 Finanzpfad ist eine deutschsprachige Web-App zur Finanzbildung für Anfänger:innen. Sie verbindet ein persönliches Anlegerprofil mit verständlichen Lerninhalten, einem nachvollziehbaren ETF-Vergleich, einem Finanzlexikon, einem Quiz und einer lokalen Watchlist. Es gibt kein Backend, keine Anmeldung, keine Analytics und keine echten Marktdaten.
 
 **Repository:** [github.com/WGerst-byte/boerse](https://github.com/WGerst-byte/boerse) (öffentlich)
+
+**Live-Demo:** [finanzpfad-jet.vercel.app](https://finanzpfad-jet.vercel.app) – gehostet im kostenlosen Vercel-Hobby-Tarif (persönliches, nicht-kommerzielles Projekt).
 
 > **Wichtig:** Inhalte dienen ausschließlich Bildungszwecken. Dies ist keine Finanzberatung und keine Empfehlung zum Kauf oder Verkauf von Wertpapieren. Investitionen sind mit Risiken verbunden – bis hin zum Totalverlust. Entscheidungen triffst du eigenverantwortlich.
 
@@ -282,7 +285,7 @@ Das Repository ist für eine Veröffentlichung auf GitHub vorbereitet:
 - **CI:** [`.github/workflows/ci.yml`](.github/workflows/ci.yml) führt auf Ubuntu mit Node 22 LTS Lint, Typprüfung, 67 Unit-Tests, Production-Build, Playwright-Installation und die 15 E2E-Tests aus; der Playwright-Report wird als Artifact hochgeladen. Der Workflow läuft bei Push/PR gegen `main` und manuell. Der erste Lauf auf `main` war erfolgreich; der Status-Badge ist oben eingebunden.
 - **Automatische Updates:** [`.github/dependabot.yml`](.github/dependabot.yml) schlägt monatlich gebündelte npm-Minor-/Patch-Updates und GitHub-Actions-Updates vor; Major-Sprünge des festgelegten Stacks werden bewusst nicht automatisch als PR erzeugt.
 - **Community:** [CONTRIBUTING.md](CONTRIBUTING.md) (Setup, Qualitätsregeln, Finanzethik, PR-Workflow), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), [SECURITY.md](SECURITY.md) (vertrauliche Meldung, Geltungsbereich, bekannte Abhängigkeits-Advisories), Bug-/Feature-Formulare unter `.github/ISSUE_TEMPLATE/` und ein Pull-Request-Template.
-- **Veröffentlichung & Deployment:** Das Repository ist öffentlich unter [WGerst-byte/boerse](https://github.com/WGerst-byte/boerse) verfügbar. Release [`v1.0.0`](https://github.com/WGerst-byte/boerse/releases/tag/v1.0.0) ist veröffentlicht; `main` ist per Branch-Protection-Regel geschützt und Private Vulnerability Reporting ist aktiviert. Der Leitfaden [docs/GITHUB_VEROEFFENTLICHUNG.md](docs/GITHUB_VEROEFFENTLICHUNG.md) dokumentiert die Einrichtung und die noch optionalen Schritte (Vercel-Deployment, Umgang mit Dependabot-PRs, optionale Umbenennung).
+- **Veröffentlichung & Deployment:** Das Repository ist öffentlich unter [WGerst-byte/boerse](https://github.com/WGerst-byte/boerse) verfügbar. Release [`v1.0.0`](https://github.com/WGerst-byte/boerse/releases/tag/v1.0.0) ist veröffentlicht; `main` ist per Branch-Protection-Regel geschützt und Private Vulnerability Reporting ist aktiviert. Die App läuft live unter [finanzpfad-jet.vercel.app](https://finanzpfad-jet.vercel.app) (Vercel Hobby). Der Leitfaden [docs/GITHUB_VEROEFFENTLICHUNG.md](docs/GITHUB_VEROEFFENTLICHUNG.md) dokumentiert die Einrichtung und die noch optionalen Schritte (Umgang mit Dependabot-PRs, optionale Umbenennung, Kostenhinweise).
 - **Lizenz:** Der Code und die selbst erstellten Inhalte stehen unter der [MIT-Lizenz](LICENSE). Marken und Produktnamen Dritter sind davon ausgenommen (siehe oben).
 - **Sicherheitsstatus:** Bitte vor einem öffentlichen Produktivbetrieb die Hinweise in [SECURITY.md](SECURITY.md) beachten. Das Projekt ist als Bildungsangebot, Portfolio-Demo und lokal betriebene App geeignet; es ist keine Anlageberatung.
 

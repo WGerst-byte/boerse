@@ -14,14 +14,14 @@
 | About / Topics / Social Preview | ✅ Beschreibung, 10 Topics und eigenes Vorschaubild aktiv |
 | Branch-Schutz | ✅ Regel für `main` aktiv (`protected: true`) |
 | Security-Optionen | ✅ Private Vulnerability Reporting aktiviert; Dependabot alerts/security updates aktiv |
-| Vercel-Deployment | optional (Schritt 6) |
+| Vercel-Deployment | ✅ live unter [finanzpfad-jet.vercel.app](https://finanzpfad-jet.vercel.app) (Hobby-Tarif) |
 
 **Hinweis zur Entstehung:** Beim ersten Veröffentlichungsversuch wurde versehentlich das leere Ersatz-Repository als `boerse` veröffentlicht. Der vollständige Stand wurde danach lokal mit dem Initial-Commit des Online-Repositories zusammengeführt (Merge-Commit `28c3b5d`) und per normalem Push – **ohne Force-Push** – übertragen. Der alte leere Ordner liegt als Backup unter `C:\Users\Walter\Downloads\boerse-leer-backup`.
 
-> **Hinweis:** Die Schritte 1–5 sind bereits durchgeführt und bleiben hier als
+> **Hinweis:** Die Schritte 1–6 sind bereits durchgeführt und bleiben hier als
 > Referenz bzw. für eine spätere Wiederholung dokumentiert. Aktuell optional
-> sind nur noch das Vercel-Deployment (Schritt 6) und der Umgang mit den
-> Dependabot-PRs.
+> sind nur noch der Umgang mit den Dependabot-PRs und die Umbenennung des
+> Repositories.
 
 ## 1. Doku-Update hochladen
 
@@ -110,14 +110,20 @@ Der lokale Tag `v1.0.0` zeigt auf den finalen Doku-Commit. Der Online-Tag wird b
 
 **Wichtig:** Die bekannten Next.js-14-Advisories sind in [SECURITY.md](../SECURITY.md) dokumentiert. Vor einem öffentlichen Produktivbetrieb mit fremden Nutzer:innen sollte ein Upgrade auf eine unterstützte Next.js-Major-Version erfolgen.
 
-## 6. Deployment mit Vercel (optional)
+## 6. Deployment mit Vercel – ✅ erledigt
+
+**Live-URL:** <https://finanzpfad-jet.vercel.app> · **Projekt:** `finanzpfad-jet` im Vercel-Team `wgerst-byte's projects` (Hobby-Tarif, kostenlos).
+
+Der Name `finanzpfad.vercel.app` war bereits einem anderen Projekt zugeordnet, daher heißt das Projekt `finanzpfad-jet`. Das Deployment erfolgte über die Vercel-GitHub-Integration; der erste Build dauerte 58 Sekunden. Der Live-Smoke-Test aller 12 Kernrouten war erfolgreich (HTTP 200, Disclaimer vorhanden, keine Konsolen-/Seitenfehler, Suche inkl. Synonym-Hinweis funktioniert). Pushes auf `main` werden automatisch neu deployt.
+
+Die folgenden Schritte beschreiben, wie das Deployment eingerichtet wurde bzw. wie du es bei Bedarf wiederholst:
 
 1. Auf [vercel.com/new](https://vercel.com/new) mit GitHub anmelden und das Repository `WGerst-byte/boerse` importieren.
 2. Framework Preset: **Next.js**; Build Command `npm run build`; Install Command `npm ci`; Output `.next`.
 3. Node.js-Version: **22.x**.
 4. **Keine Environment Variables** nötig – es gibt kein Backend, keine Datenbank, keine Secrets.
 5. **Deploy** klicken.
-6. Nach erfolgreichem Deploy die Vercel-URL im GitHub-**About**-Bereich als **Website** eintragen.
+6. Nach erfolgreichem Deploy die Vercel-URL im GitHub-**About**-Bereich als **Website** eintragen: `https://finanzpfad-jet.vercel.app`.
 
 Alternativer Node-Host:
 
@@ -128,6 +134,14 @@ npm run start -- -p "$PORT"
 ```
 
 Hinweis: Die App speichert Profil, Watchlist und Fortschritt nur im Browser (localStorage). Es werden keine Nutzerdaten an einen Server übertragen.
+
+### Kosten (Vercel Hobby)
+
+- Der Hobby-Tarif ist laut Vercel **kostenlos** und für persönliche, nicht-kommerzielle Projekte gedacht; es gibt keinen Abrechnungszyklus und keine automatische Überziehungsrechnung.
+- Inklusivkontingent pro Monat u. a.: 100 GB Fast Data Transfer, 1.000.000 CDN Requests, 1.000.000 Function Invocations, 4 CPU-Stunden. Diese App ist größtenteils statisch; nur `/suchen` wird serverseitig gerendert. Für eine Demo mit normalem Publikum reicht das weit.
+- Wird das Kontingent überschritten, pausiert Vercel die Nutzung in der Regel, bis der 30-Tage-Zeitraum abgelaufen ist – es entstehen dadurch keine automatischen Kosten. Wer kommerziell nutzt oder deutlich mehr Traffic erwartet, braucht den Pro-Tarif (kostenpflichtig).
+- Eine eigene Domain (z. B. `finanzpfad.de`) kostet zusätzlich beim Domain-Anbieter; die `*.vercel.app`-Adresse ist kostenlos.
+- Offizielle Quellen: [Vercel Hobby Plan](https://vercel.com/docs/plans/hobby) · [Fair Use Guidelines](https://vercel.com/docs/limits/fair-use-guidelines) · [Vercel-Preise](https://vercel.com/pricing).
 
 ## 7. Täglicher Workflow & optionale Umbenennung
 

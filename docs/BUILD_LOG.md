@@ -140,6 +140,12 @@ Stand und die noch offenen Einstellungen stehen im Leitfaden
 - **Branch-Schutz & Security:** Branch-Protection-Regel für `main` aktiv
   (`protected: true`); Private Vulnerability Reporting aktiviert; Dependabot
   alerts/security updates aktiv (vier PRs offen, CI jeweils grün).
-- **Noch optional:** Vercel-Deployment, Umgang mit den Dependabot-PRs und
-  optionale Umbenennung des Repositories. Die Anleitung dazu steht im
-  Leitfaden.
+- **Noch optional:** Umgang mit den Dependabot-PRs und optionale Umbenennung
+  des Repositories. Die Anleitung dazu steht im Leitfaden.
+- **Vercel-Deployment:** Die App ist live unter
+  <https://finanzpfad-jet.vercel.app> (Vercel Hobby, Projektname
+  `finanzpfad-jet`; `finanzpfad.vercel.app` war bereits vergeben). Der Deploy
+  dauerte 58 Sekunden. Live-Smoke-Test: alle 12 Kernrouten HTTP 200,
+  Footer-Disclaimer vorhanden, 0 Konsolen-/Seitenfehler, Suche und
+  Synonym-Hinweis funktionieren. Zukünftige Pushes auf `main` deployen
+  automatisch, sofern die Vercel-GitHub-Integration aktiv bleibt.
